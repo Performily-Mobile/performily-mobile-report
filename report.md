@@ -354,8 +354,6 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 - [Video About-the-Team](#video-about-the-team)
 - [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
-- [Anexos](#anexos)
-  - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
 
 <div style="page-break-after: always;"></div>
 
@@ -7186,7 +7184,7 @@ El Video About-the-Product está dirigido a los visitantes del Landing Page que 
 
 *Nota.* Elaboración propia.
 
-- Archivo: upc-pre-202620-1acc0238-4951-performily-about-the-product-av2.mp4
+- Archivo: upc-pre-202620-1acc0238-4951-performily-about-the-product-tb2.mp4
 - URL de OneDrive: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410478_upc_edu_pe/IQAsWAx918PmTL4_6A_n8vvTAWKdSNqABnK9DZqNoMhsGL4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=mmZUG4
 - URL de YouTube: https://youtu.be/ahgtxH866cE
 - Duración: 02:19 min
