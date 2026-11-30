@@ -6717,7 +6717,91 @@ En la sección de perfil, destacó positivamente la presentación de los datos p
 
 **Entrevistas de validación de la versión final (TB2)**
 
-(completar después de las entrevistas: por cada entrevista, el nombre, la edad, el distrito, el segmento, una captura del video con el nombre `validacion-tb2-NN.png` en `assets/Chapter-4/`, el enlace al video en el OneDrive del curso con el minuto de inicio y la duración, y un resumen de las apreciaciones del entrevistado sobre las tareas de la versión final)
+**Segmento 1: Personal de Recursos Humanos**
+
+**Entrevista:**
+
+Nombre: Jimena Vázquez
+
+Edad: 22 años 
+
+Distrito: Chorrillos
+
+Link de la entrevista: 
+https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQBlLyMvEozCSb5_mWjv9cAuAYWaEGxth7Yek9zcckl4iF0?e=sazY5s&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifSwicGxheWJhY2tPcHRpb25zIjp7fX0%3D
+
+Timing donde inicia la entrevista: 0:00
+
+Duración completa de la entrevista: 3 minutos 43 segundos
+
+**Figura 186:** *Captura de la entrevista de validación al segmento de Recursos Humanos, entrevista*
+
+![Entrevista de validación - de Recursos Humanos](assets\Chapter-4\validacion-s2-01.png)
+
+*Nota.* Cuadro del video de la sesión de validación. Elaboración propia.
+
+**Resumen de la entrevista:**
+
+La entrevistada, Jimena Vázquez, trabaja como analista del área de Recursos Humanos en la empresa multinacional Manpower. Durante la evaluación de la aplicación web Flowboard, consideró que la información presentada en el apartado de colaboradores es relevante y suficiente para las actividades de Recursos Humanos, destacando la organización de los datos personales, puestos, áreas y jefes directos. Señaló que esta información permite identificar rápidamente a los responsables y facilita la gestión de los colaboradores.
+Respecto al módulo de solicitudes, valoró positivamente la posibilidad de aprobar solicitudes de manera rápida, especialmente aquellas relacionadas con vacaciones, ya que considera que permite agilizar los procesos administrativos. En el apartado de asistencia, destacó la correcta organización de la información sobre faltas y tardanzas; sin embargo, sugirió incorporar una opción para registrar justificaciones médicas.
+En cuanto a la navegación, manifestó que la aplicación es intuitiva y visualmente atractiva, incluso para usuarios que la utilizan por primera vez. Indicó que las pestañas permiten acceder fácilmente a información sobre colaboradores, áreas, responsables, vacaciones y nóminas. Finalmente, consideró que los íconos, emojis y botones son comprensibles y contribuyen a identificar las funcionalidades. También destacó que los títulos complementan adecuadamente los elementos visuales cuando algún ícono podría generar dudas. En general, tuvo una percepción positiva de Flowboard y consideró que su organización facilita las tareas habituales del área de Recursos Humanos.
+
+**Segmento 2: Colaboradores**
+
+**Entrevista 1:**
+
+Nombre: Gustavo Adolfo Arlozapo Mazonco
+
+Edad: 25 años
+
+Distrito: Chorrillos
+
+Link de la entrevista:
+https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQBlLyMvEozCSb5_mWjv9cAuAYWaEGxth7Yek9zcckl4iF0?e=XBpate&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifSwicGxheWJhY2tPcHRpb25zIjp7InN0YXJ0VGltZUluU2Vjb25kcyI6MjI0LjE3fX0%3D
+
+
+Timing donde inicia la entrevista: 3:44
+
+Duración completa de la entrevista: 4 minutos 58 segundos
+
+**Figura 187:** *Captura de la entrevista de validación al segmento de colaboradores, entrevista 1*
+
+![Entrevista de validación 1 - de colaboradores](assets\Chapter-4\validacion-s2-02.png)
+
+*Nota.* Cuadro del video de la sesión de validación. Elaboración propia.
+
+**Resumen de la entrevista:**
+El entrevistado, Gustavo Adolfo Arlozapo Mazonco, de 25 años y residente del distrito de Chorrillos, trabaja en el área de atención al cliente en cajeros de Tottus. Durante la entrevista, comentó que utiliza plataformas digitales constantemente y que prefiere el celular como dispositivo principal por su comodidad. Actualmente, solicita permisos y vacaciones de manera presencial a su jefe directo, mientras que el control de asistencia se realiza mediante una tarjeta física con sellos. Asimismo, indicó que la información de su contrato, puesto y jefe directo se le proporciona al momento de su contratación. Entre las principales dificultades de sus procesos laborales, mencionó que los sistemas utilizados ocasionalmente se bloquean, lo que genera retrasos y estrés durante la atención a los clientes. Por ello, considera que la privacidad de los datos personales y la velocidad de respuesta son características fundamentales para confiar en una plataforma laboral.
+Durante la evaluación de la aplicación móvil de Flowboard, valoró positivamente la facilidad para crear solicitudes de vacaciones, destacando que el proceso es directo y permite llegar rápidamente a la función deseada. También consideró que la pantalla principal presenta información relevante, como los días disponibles de vacaciones, las solicitudes pendientes y los registros de asistencia, de manera clara y organizada. Asimismo, manifestó que recibir notificaciones sobre la aprobación o rechazo de solicitudes sería muy útil para mantenerse informado y tomar decisiones oportunas.
+Respecto a la usabilidad y accesibilidad, destacó el tamaño adecuado de los textos y botones, la claridad de los íconos y el uso de colores para diferenciar estados. Consideró que la navegación es intuitiva y que las funcionalidades están bien distribuidas; sin embargo, señaló que un usuario nuevo podría tener algunas dificultades iniciales para identificar dónde realizar determinadas acciones. Por ello, sugirió incorporar un tutorial introductorio que explique paso a paso las secciones y funcionalidades de la aplicación.
+
+
+**Entrevista 2:**
+
+Nombre: Camila Alcántara
+
+Edad: 20 años
+
+Distrito: Chorrillos
+
+Link de la entrevista:
+https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQBlLyMvEozCSb5_mWjv9cAuAYWaEGxth7Yek9zcckl4iF0?e=NqLxKg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifSwicGxheWJhY2tPcHRpb25zIjp7InN0YXJ0VGltZUluU2Vjb25kcyI6NTIyLjA0fX0%3D
+
+Timing donde inicia la entrevista: 8:42
+
+Duración completa de la entrevista: 4 minutos 43 segundos
+
+**Figura 188:** *Captura de la entrevista de validación al segmento de colaboradores, entrevista 2*
+
+![Entrevista de validación 2 - de colaboradores](assets\Chapter-4\validacion-s2-03.png)
+
+*Nota.* Cuadro del video de la sesión de validación. Elaboración propia.
+
+**Resumen de la entrevista:**
+La entrevistada, Camila Alcántara, de 20 años y residente del distrito de Chorrillos, trabaja como reponedora de almacén en Metro. Durante la entrevista, comentó que no utiliza frecuentemente plataformas digitales en su trabajo, debido a que sus actividades son principalmente prácticas, y que su dispositivo de uso habitual es el celular con sistema operativo Android. Actualmente, solicita permisos y vacaciones acercándose presencialmente a Recursos Humanos o buscando al supervisor de turno para completar formularios físicos. Indicó que estos procedimientos suelen retrasarse debido a sus horarios de trabajo y a la dificultad para coincidir con los responsables. Asimismo, registra su asistencia mediante un reloj biométrico, pero no tiene acceso directo a sus registros, por lo que debe solicitar reportes impresos para consultar sus horas acumuladas o tardanzas. Respecto a sus datos laborales, mencionó que generalmente solo puede consultarlos en la copia física de su contrato y que cualquier corrección debe solicitarse presencialmente. Considera que los procesos en papel generan pérdida de tiempo, especialmente durante sus minutos de refrigerio. Por ello, considera importante que una plataforma sea oficial, permita identificarse mediante un código personal y proporcione comprobantes de las solicitudes realizadas, además de mostrar correctamente los horarios y descuentos.
+Durante la evaluación de la aplicación móvil de Flowboard, pudo interactuar con el módulo de solicitudes y completar el proceso de registro de una solicitud de vacaciones, incluyendo fechas y motivo. Consideró que realizar este procedimiento desde una pantalla pequeña fue cómodo y sencillo. También manifestó que recibir notificaciones cuando una solicitud sea aprobada o rechazada sería bastante necesario para mantenerse informada sobre su estado.
+En cuanto a la usabilidad y arquitectura de información, destacó que la navegación entre pantallas es clara e intuitiva, y que los botones, textos e íconos tienen un tamaño adecuado para utilizarse desde un celular. Sin embargo, señaló que para personas con dificultades visuales sería conveniente permitir aumentar el tamaño de las letras. Asimismo, sugirió evitar que la pantalla presente demasiada información para no saturar visualmente al usuario.
+
 
 ### 4.3.3. Evaluaciones según heurísticas
 
