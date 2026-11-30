@@ -6805,7 +6805,7 @@ En cuanto a la usabilidad y arquitectura de información, destacó que la navega
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-Las Figuras 186 a 189 presentan las evidencias visuales utilizadas para evaluar la solución según las heurísticas de usabilidad seleccionadas.
+Las Figuras 189 a 192 presentan las evidencias visuales utilizadas para evaluar la solución según las heurísticas de usabilidad seleccionadas.
 
 **UX Heuristics & Principles Evaluation**
 **Usability - Inclusive Design - Information Architecture**
@@ -6870,7 +6870,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Problema:** La aplicación toma el usuario y el rol de valores fijos, porque el bounded context IAM se implementa en el Sprint 2. El dispositivo siempre abre con el mismo usuario de Recursos Humanos, no es posible cambiar de usuario y ninguna información está protegida por credenciales.
 
-**Figura 186:** *Aplicación abierta directamente en la vista de Recursos Humanos*
+**Figura 189:** *Aplicación abierta directamente en la vista de Recursos Humanos*
 
 ![Problema 1](assets/Chapter-4/heuristica-p3.png)
 
@@ -6885,7 +6885,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Problema:** Para asignar un beneficio o revisar un espacio de trabajo, el usuario de Recursos Humanos debe abrir “Más” y luego la opción correspondiente. Es una tarea recurrente que queda a dos niveles de profundidad y que el usuario no descubre si no explora el menú.
 
-**Figura 187:** *Menú Más de Recursos Humanos*
+**Figura 190:** *Menú Más de Recursos Humanos*
 
 ![Problema 2](assets/Chapter-4/heuristica-p4.png)
 
@@ -6900,7 +6900,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Problema:** Cuando el API no responde, la mayoría de pantallas muestra “No se pudo conectar con el servidor” con un botón Reintentar, sin explicar si el problema es la conexión del celular o el servicio. Solo el saldo de vacaciones conserva los últimos datos sincronizados; el resto de pantallas queda vacío.
 
-**Figura 188:** *Mensaje de error de conexión*
+**Figura 191:** *Mensaje de error de conexión*
 
 ![Problema 3](assets/Chapter-4/heuristica-p5.png)
 
@@ -6915,7 +6915,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Problema:** En el gráfico del histórico, los días con nivel deficiente o peligroso se pintan de otro color. La leyenda indica el significado, pero una persona con dificultad para distinguir colores no puede saber qué barra corresponde a cada nivel.
 
-**Figura 189:** *Gráfico del histórico ambiental*
+**Figura 192:** *Gráfico del histórico ambiental*
 
 ![Problema 4](assets/Chapter-4/heuristica-p7.png)
 
@@ -6996,7 +6996,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 **Problema:**
 En la app Flutter, tres opciones que aparecen en la navegación llevan a una pantalla que solo dice "Esta sección todavía no está integrada en la app". Estas opciones son la pestaña "Inicio" del colaborador, la opción "Bienestar" del menú "Más" de Recursos Humanos y el botón de notificaciones del panel de Recursos Humanos. En la app nativa estas mismas secciones sí funcionan. El usuario ve la opción y la toca, pero no puede hacer nada con ella, y en el caso del colaborador "Inicio" es la primera pestaña que ve al ingresar.
 
-**Figura 190:** *Pantalla "todavía no integrada" en la app Flutter*
+**Figura 193:** *Pantalla "todavía no integrada" en la app Flutter*
 
 ![Pantalla "todavía no integrada" en la app Flutter](assets/Chapter-4/heuristica-s2-p1.png)
 
@@ -7013,7 +7013,7 @@ Terminar estas tres pantallas en Flutter siguiendo lo que ya existe en la app na
 **Problema:**
 Al tocar "Olvidé mi contraseña", las dos apps explican que Recursos Humanos genera una contraseña temporal y que llega al correo corporativo. Pero el recuadro "Contacto de Recursos Humanos" solo dice "Solicita el contacto oficial a tu organización", sin correo, teléfono ni botón para escribir. Un colaborador que no puede ingresar no sabe a quién pedir la contraseña temporal, así que no puede resolver el problema por sí solo.
 
-**Figura 191:** *Pantalla Recuperar acceso*
+**Figura 194:** *Pantalla Recuperar acceso*
 
 ![Pantalla Recuperar acceso](assets/Chapter-4/heuristica-s2-p2.png)
 
@@ -7030,7 +7030,7 @@ Mostrar un contacto real configurable por organización, por ejemplo un correo d
 **Problema:**
 En el pie del inicio de sesión aparece "ES / EN", que se ve como un selector de idioma. En la app nativa es solo un texto con un ícono: no se puede tocar y no pasa nada. En la app Flutter sí se puede tocar, pero abre un aviso que dice que la traducción al inglés todavía no está disponible. Algo que parece una función y no lo es hace dudar al usuario de si la app funciona bien.
 
-**Figura 192:** *Selector ES / EN del inicio de sesión*
+**Figura 195:** *Selector ES / EN del inicio de sesión*
 
 ![Selector ES / EN del inicio de sesión](assets/Chapter-4/heuristica-s2-p3.png)
 
@@ -7047,7 +7047,7 @@ Mientras no exista la traducción, quitar el selector del login y dejar el idiom
 **Problema:**
 En el inicio de sesión de las dos apps hay un botón "Ingresar con huella digital" que está deshabilitado, y en "Cuenta y seguridad" hay un interruptor "Desbloqueo con huella" también deshabilitado (con el texto "Disponible cuando se integre la autenticación biométrica"). En la app Flutter el botón del login explica esto en un tooltip, pero en la nativa no hay ninguna explicación. Son controles que ocupan espacio y no se pueden usar. La verificación biométrica sí funciona en la app Flutter, pero solo para abrir las boletas propias, por lo que el usuario encuentra la huella habilitada en una pantalla y deshabilitada en otras.
 
-**Figura 193:** *Opción de huella digital deshabilitada*
+**Figura 196:** *Opción de huella digital deshabilitada*
 
 ![Opción de huella digital deshabilitada](assets/Chapter-4/heuristica-s2-p4.png)
 
@@ -7064,7 +7064,7 @@ Ocultar el botón del login y el interruptor de "Cuenta y seguridad" hasta imple
 **Problema:**
 La app nativa le da al colaborador las pestañas Inicio, Solicitudes, Asistencia, Boletas y Más. La app Flutter le da Inicio, Solicitudes, Asistencia, Boletas y Perfil. El README de la app Flutter dice que tiene las mismas funciones y el mismo diseño que la nativa, pero la última pestaña es distinta. En la nativa, el perfil, los beneficios, el saldo de vacaciones, el organigrama y las notificaciones están dentro de "Más", y en Flutter no queda claro dónde encontrarlos. Un usuario que cambia de una app a la otra tiene que volver a aprender dónde está cada cosa.
 
-**Figura 194:** *Barra inferior del colaborador en ambas aplicaciones*
+**Figura 197:** *Barra inferior del colaborador en ambas aplicaciones*
 
 ![Barra inferior del colaborador en ambas aplicaciones](assets/Chapter-4/heuristica-s2-p5-1.png)
 
@@ -7083,7 +7083,7 @@ Dejar la misma barra en las dos apps. Lo más simple es que Flutter use "Más" c
 **Problema:**
 El personal de Recursos Humanos también es colaborador y debe marcar su entrada y salida. Pero la pestaña "Asistencia" de su barra inferior es la del equipo, y su asistencia personal está en "Más › Mi asistencia" (sección "Mi cuenta"). Es una acción que se hace todos los días y necesita entrar a un segundo nivel para hacerla. Además, el nombre "Asistencia" en la barra no deja claro que no es la propia.
 
-**Figura 195:** *Opción Mi asistencia dentro de Más*
+**Figura 198:** *Opción Mi asistencia dentro de Más*
 
 ![Opción Mi asistencia dentro de Más](assets/Chapter-4/heuristica-s2-p6-1.png)
 ![Opción Mi asistencia dentro de Más](assets/Chapter-4/heuristica-s2-p6-2.png)
@@ -7158,7 +7158,7 @@ Antes de la validación final, el equipo revisó en qué estado quedaron al cier
 
 El Video App Validation documenta las sesiones de prueba de las aplicaciones con usuarios de los dos segmentos objetivo, personal de Recursos Humanos y colaboradores. En cada sesión el usuario realiza las tareas definidas en la sección 4.3.1 sobre la versión del Sprint 2 y comenta su experiencia; los hallazgos se evalúan con el formato de evaluación según heurísticas de la sección 4.3.3.
 
-**Figura 196:** *Cuadro representativo del Video App Validation*
+**Figura 199:** *Cuadro representativo del Video App Validation*
 
 ![Video App Validation](assets/Chapter-4/app-validation-av2.png)
 
@@ -7180,7 +7180,7 @@ El Video App Validation documenta las sesiones de prueba de las aplicaciones con
 
 El Video About-the-Product está dirigido a los visitantes del Landing Page que quieren conocer el modelo de negocio y las características principales de Flowboard, y a los usuarios de las aplicaciones que quieren saber qué tareas pueden resolver con ellas. Presenta el problema de la gestión de recursos humanos en organizaciones en crecimiento, la propuesta de valor para el personal de Recursos Humanos y para los colaboradores, y un recorrido por las funcionalidades principales de la aplicación. Incluye el testimonio de (completar: nombre y segmento de cada entrevistado cuyo testimonio aparece en el video).
 
-**Figura 197:** *Cuadro representativo del Video About-the-Product*
+**Figura 200:** *Cuadro representativo del Video About-the-Product*
 
 ![Video About-the-Product](assets/Chapter-4/about-the-product-av2.png)
 
@@ -7206,7 +7206,7 @@ El Video About-the-Team resume el proceso de trabajo del equipo Performily duran
 
 
 
-**Figura 198:** *Cuadro representativo del Video About-the-Team*
+**Figura 201:** *Cuadro representativo del Video About-the-Team*
 
 ![Video About-the-Team](assets/Chapter-4/about-the-team-av2.png)
 
