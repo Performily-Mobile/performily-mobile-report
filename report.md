@@ -1,5 +1,9 @@
+<style>
+  img { max-width: 100%; max-height: 820px; page-break-inside: avoid; break-inside: avoid; }
+</style>
+
 <p align="center">
-  <img src="assets\Chapter-1\logo-upc.png" alt="Universidad Peruana de Ciencias Aplicadas" width="80">
+  <img src="assets/Chapter-1/logo-upc.png" alt="Universidad Peruana de Ciencias Aplicadas" width="80">
 </p>
 
 <h3 align="center">Universidad Peruana de Ciencias Aplicadas</h3>
@@ -107,7 +111,12 @@
 | v1.29 | 12/11/2026 | Diaz Villalba, Diego Alonso | Services Documentation Evidence for Sprint Review con los endpoints nuevos y modificados del Sprint 2 documentados con OpenAPI y Swagger UI. |
 | v1.30 | 12/11/2026 | Vasquez Llave, Oscar Lizandro | Software Deployment Evidence for Sprint Review del Sprint 2: variables de entorno de JWT, migraciones con Flyway y endpoint de salud del API en Render. |
 | v1.31 | 12/11/2026 | Diaz Villalba, Diego Alonso | Team Collaboration Insights during Sprint del Sprint 2 con los commits por integrante y los analíticos de los tres repositorios. |
-| v1.32 | 12/11/2026 | Diaz Villalba, Diego Alonso | Evaluaciones según heurísticas de la versión del Sprint 2 de la aplicación nativa y de la aplicación Flutter, con ocho problemas identificados, su severidad y sus recomendaciones. |
+| v1.32 | 12/11/2026 | Diaz Villalba, Diego Alonso | Evaluaciones según heurísticas de la versión del Sprint 2 de la aplicación nativa y de la aplicación Flutter, con seis problemas identificados, su severidad y sus recomendaciones. |
+| v2.0 | 29/11/2026 | Diaz Villalba, Diego Alonso | Inicio de la entrega TB2. Corrección de los comentarios del docente sobre el AV2: resolución del conflicto de integración que rompía la tabla del Student Outcome, tamaño homogéneo de las fotografías de los integrantes, alto máximo de las imágenes para que no se corten entre páginas y depuración del texto de plantilla del Video About-the-Product. Rutas de imágenes con "/" y columna Sprint en el Product Backlog. |
+| v2.1 | 29/11/2026 | Diaz Villalba, Diego Alonso | Sprint 3: Sprint Planning 3, Aspect Leaders and Collaborators y Sprint Backlog 3 con su tablero en Trello. |
+| v2.2 | 29/11/2026 | Diaz Villalba, Diego Alonso | Development Evidence y Testing Suite Evidence for Sprint Review del Sprint 3, con los Unit Tests de la aplicación Flutter y los criterios de aceptación en Gherkin de Request y Workspace. |
+| v2.3 | 29/11/2026 | Diaz Villalba, Diego Alonso | Execution, Services Documentation, Software Deployment Evidence y Team Collaboration Insights del Sprint 3, y pasos de Firebase App Distribution en la sección 4.1.4. |
+| v2.4 | 29/11/2026 | Diaz Villalba, Diego Alonso | Seguimiento de los problemas de la evaluación heurística del Sprint 2, versión final de las conclusiones con el roadmap, Glosario, Bibliografía organizada por categorías y Anexo A de videos de exposición. |
 
 <div style="page-break-after: always;"></div>
 
@@ -127,15 +136,19 @@ Para la entrega del **AV2**, el informe se amplió con la sección 4.2.2 corresp
 
 La implementación del Sprint 2 mantuvo la organización por bounded context según la matriz de la sección 4.2.2.2: Ávila De La Cruz, Darío Fabián lideró IAM y Attendance, Diaz Villalba, Diego Alonso lideró Request y el despliegue, Vasquez Llave, Oscar Lizandro lideró la base de la aplicación Flutter, Workspace y el Dashboard, Galvez Meza, Salym Pool lideró Benefits y Esquicha Alcántara, Diego Alonso lideró Payroll.
 
+Para la entrega del **TB2**, el informe se amplió con la sección 4.2.3 correspondiente al Sprint 3, el seguimiento de los problemas de la evaluación heurística del Sprint 2, el Glosario y la versión final de las conclusiones, la bibliografía y los anexos. Además, se atendieron los comentarios del docente sobre el AV2: se resolvió el conflicto de integración que rompía la tabla del Student Outcome, se homologó el tamaño de las fotografías de los integrantes, se limitó el alto de las imágenes para que no se corten entre páginas y se depuró el texto de plantilla de la sección del Video About-the-Product. Diaz Villalba, Diego Alonso elaboró estas correcciones y la sección del Sprint 3 a partir del historial de los repositorios de software.
+
+La implementación del Sprint 3 se organizó según la matriz de la sección 4.2.3.2: Vasquez Llave, Oscar Lizandro lideró las secciones pendientes de la aplicación Flutter (Wellbeing, la vista del colaborador y las notificaciones) y el rediseño de ambas aplicaciones, y Diaz Villalba, Diego Alonso lideró las pruebas automatizadas y el despliegue en Firebase App Distribution.
+
 **Figura 1:** *Analíticos de colaboración y commits del repositorio del informe*
 
-![Analíticos de colaboración del repositorio del informe](assets\Chapter-1\commit-informe.png)
+![Analíticos de colaboración del repositorio del informe](assets/Chapter-1/commit-informe.png)
 
 *Nota.* Actividad de colaboración y registro de commits del repositorio del informe. Elaboración propia.
 
 **Figura 2:** *Analíticos de colaboración y commits del repositorio del equipo*
 
-![Analíticos de colaboración del repositorio del equipo](assets\Chapter-1\commit-equipo.png)
+![Analíticos de colaboración del repositorio del equipo](assets/Chapter-1/commit-equipo.png)
 
 *Nota.* Distribución de contribuciones y commits realizados por los integrantes. Elaboración propia.
 
@@ -153,13 +166,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :---- | :---- | :---- |
-<<<<<<< HEAD
-| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Ávila De La Cruz, Darío Fabián**<br>**AV1:** Estudió las buenas prácticas de conducción de entrevistas de investigación y las aplicó en el registro de entrevistas a los dos segmentos objetivo. Aprendió a construir User Personas, User Task Matrix, User Journey Maps y Empathy Maps en UXPressia, herramienta que no había utilizado antes, y derivó cada característica de los arquetipos del análisis estadístico de las entrevistas registradas. Incorporó además la técnica de Impact Mapping para vincular los objetivos de negocio con las historias de usuario.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Attendance, comprendiendo la integración de sus reglas de negocio, servicios, persistencia y pantallas de consulta de asistencia.<br><br>**Diaz Villalba, Diego Alonso**<br>**AV1:** Adquirió el manejo de la técnica de Big Picture EventStorming y la aplicó para modelar el dominio del problema junto con el equipo. Estudió la redacción de criterios de aceptación bajo la estructura Gherkin y la aplicó en las User Stories, incluidas las Technical Stories del RESTful API. Aprendió a modelar arquitectura de software con C4 Model en Structurizr, elaborando los diagramas de contexto, contenedores y despliegue de la solución.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Request, aplicando sus reglas de negocio en el API y construyendo las interfaces para la creación, seguimiento y aprobación de solicitudes.<br><br>**Esquicha Alcántara, Diego Alonso**<br>**AV1:** Estudió el enfoque estratégico de Domain-Driven Design y aplicó las técnicas de Candidate Context Discovery y Domain Message Flows Modeling para identificar y delimitar los siete bounded contexts del dominio. Aprendió a elaborar Bounded Context Canvases siguiendo el proceso iterativo de definición, destilación de reglas de negocio, análisis de capacidades, captura de dependencias y crítica de diseño. Incorporó además los patrones tácticos de agregados, entidades y objetos de valor en las capas de dominio, interfaz y aplicación.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Payroll, implementando la gestión de boletas de pago y sus vistas de consulta y descarga para los usuarios.<br><br>**Galvez Meza, Salym Pool**<br>**AV1:** Aprendió a construir un Competitive Analysis Landscape y un análisis FODA orientado a la competencia para sustentar la propuesta de valor del producto. Estudió la definición de un Ubiquitous Language y lo consolidó con los términos del negocio en inglés y su glosa en español. Adquirió el manejo de la notación de diagramas de clases UML con especificación de scope y multiplicidad, y de diagramas de diseño de base de datos con constraints, aplicándolos a los siete bounded contexts.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló los bounded contexts Wellbeing y Benefits, implementando la gestión de indicadores ambientales, beneficios y saldo de vacaciones, junto con sus respectivas interfaces.<br><br>**Vasquez Llave, Oscar Lizandro**<br>**AV1:** Estudió y aplicó la técnica de las 5W y 2H para delimitar el problema, y el Lean UX Process de la tercera edición para elaborar el Problem Statement bajo la plantilla de brand new initiative, los cinco tipos de Assumptions, los Hypothesis Statements y el Lean UX Canvas. Investigó de forma autónoma las alternativas de desarrollo móvil nativo y cross-platform, y sustentó con literatura académica la elección del stack declarado en las restricciones tecnológicas del proyecto.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Workspace, implementando la gestión de colaboradores, áreas, posiciones, documentos y organigrama, así como sus pantallas de administración y autogestión.<br><br> | **AV1:** El equipo verificó que el desarrollo de una solución móvil bajo Domain-Driven Design exige incorporar conocimientos que no formaban parte de su formación previa, y que ese aprendizaje debe ocurrir antes de escribir la primera línea de código. Las técnicas de Lean UX, EventStorming, C4 Model y el modelado táctico se estudiaron de forma autónoma a partir de fuentes especializadas y se aplicaron de inmediato sobre el dominio del proyecto, lo que permitió validar la comprensión en un contexto real en lugar de quedarse en la teoría. El equipo concluye que la actualización de conocimientos resulta más efectiva cuando se organiza alrededor de un artefacto concreto que debe producirse, porque obliga a resolver las ambigüedades que una lectura superficial deja pasar.<br><br>**TB1:** El desarrollo de los bounded contexts permitió aplicar los conocimientos de arquitectura, programación backend, persistencia y diseño frontend en funcionalidades completas. El equipo concluye que dividir el trabajo por contextos facilita la especialización y, al mismo tiempo, exige mantener contratos, reglas de negocio y criterios de interfaz coherentes para integrar el producto.<br> |
-| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Ávila De La Cruz, Darío Fabián**<br>**AV1:** Reconoció que los arquetipos construidos por inferencia carecen de sustento, lo que lo llevó a rehacer el análisis de entrevistas con porcentajes y a trazar cada característica de los User Personas hasta su origen en las respuestas registradas. Identificó la necesidad de mantenerse actualizado en métodos de investigación de usuarios para que los hallazgos sostengan las decisiones de producto.<br>**TB1:** Reconoció que implementar Attendance exige seguir aprendiendo sobre sincronización de marcaciones, cálculo de estados y presentación de información laboral de forma consistente entre backend y frontend.<br><br>**Diaz Villalba, Diego Alonso**<br>**AV1:** Al modelar la arquitectura reconoció que su conocimiento previo de diagramas se limitaba a UML, y asumió el estudio de C4 Model como un nivel de abstracción distinto y complementario. Identificó que la evolución de las herramientas de modelado exige una actualización continua para poder comunicar decisiones de arquitectura a audiencias técnicas y no técnicas.<br>**TB1:** Reconoció que Request requiere aprender continuamente sobre workflows, validaciones, notificaciones y coordinación entre los roles solicitante y aprobador para mantener una experiencia coherente.<br><br>**Esquicha Alcántara, Diego Alonso**<br>**AV1:** Reconoció que la seguridad de la información que expone la solución no se resuelve con conocimientos generales, y asumió el estudio de los controles del OWASP Mobile Application Security Verification Standard para sustentar las decisiones de almacenamiento cifrado y autenticación del contexto de identidad. Identificó que el desarrollo seguro demanda una actualización permanente frente a la aparición de nuevas vulnerabilidades.<br>**TB1:** Reconoció que Payroll requiere mantenerse actualizado en protección de documentos, control de acceso y manejo de información sensible durante todo el ciclo de desarrollo.<br><br>**Galvez Meza, Salym Pool**<br>**AV1:** Reconoció que el diseño de la persistencia no puede derivarse de forma mecánica del modelo de dominio, y estudió cómo un agregado se traduce en tablas, constraints y relaciones sin perder sus invariantes. Identificó que la separación entre el esquema del servidor y el esquema local del dispositivo es una decisión de diseño propia del desarrollo móvil que debe seguir estudiando.<br>**TB1:** Reconoció que Wellbeing y Benefits requieren aprender de manera continua sobre integración de mediciones, clasificación de indicadores, reglas de saldo y visualización accesible de datos para los usuarios.<br><br>**Vasquez Llave, Oscar Lizandro**<br>**AV1:** Reconoció que el requisito de incorporar un feature de aprendizaje autónomo exige evaluar tecnologías no abordadas en clase con criterio propio, y no adoptar la primera alternativa disponible. Investigó las opciones de autenticación biométrica en Android y en Flutter, contrastó sus diferencias técnicas y documentó la justificación de la elección, asumiendo que esa capacidad de evaluar e integrar tecnología nueva será permanente en su ejercicio profesional.<br>**TB1:** Reconoció que Workspace exige actualizarse continuamente en gestión de perfiles, jerarquías, documentos y sincronización de datos para sostener una experiencia consistente entre la administración y la autogestión.<br><br> | **AV1:** El equipo constató que el alcance del proyecto obligó a cada integrante a identificar por sí mismo qué le faltaba saber antes de poder avanzar, y que ese diagnóstico fue tan determinante como el estudio posterior. Las decisiones que se tomaron sin conocimiento suficiente, como la primera versión del análisis de entrevistas o la delimitación inicial del dominio, tuvieron que rehacerse, lo que evidenció el costo de suponer en lugar de aprender. El equipo concluye que el aprendizaje permanente no es una recomendación general sino una condición operativa del desarrollo de software, porque el stack, las técnicas de modelado y los estándares de seguridad cambian a un ritmo que ninguna formación inicial puede cubrir por completo.<br><br>**TB1:** La implementación confirmó que el aprendizaje continúa durante la construcción y no termina con el diseño. El equipo concluye que cada bounded context presenta retos propios de dominio, integración y experiencia de usuario, por lo que la actualización permanente y la revisión entre integrantes son necesarias para entregar funcionalidades backend y frontend confiables.<br> |
-=======
-| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Ávila De La Cruz, Darío Fabián**<br>**AV1:** Estudió las buenas prácticas de conducción de entrevistas de investigación y las aplicó en el registro de entrevistas a los dos segmentos objetivo. Aprendió a construir User Personas, User Task Matrix, User Journey Maps y Empathy Maps en UXPressia, herramienta que no había utilizado antes, y derivó cada característica de los arquetipos del análisis estadístico de las entrevistas registradas. Incorporó además la técnica de Impact Mapping para vincular los objetivos de negocio con las historias de usuario.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Attendance, comprendiendo la integración de sus reglas de negocio, servicios, persistencia y pantallas de consulta de asistencia. En el informe estudió los sistemas de organización, etiquetado, búsqueda y navegación de la Information Architecture y los aplicó al mapa de navegación de la aplicación, además de elaborar los wireflows de los seis user goals. También aprendió a evaluar con heurísticas de Usability, Inclusive Design e Information Architecture usando una escala de severidad, y la aplicó al registro y análisis de las entrevistas de validación.<br>**AV2:** Para implementar el bounded context IAM aprendió a configurar Spring Security con autenticación por token JWT, la revocación de tokens al cerrar sesión y la creación de cuentas a partir de los eventos del ciclo de vida del colaborador. Incorporó Flyway para versionar el esquema de la base de datos y, en la aplicación nativa, aprendió a guardar la sesión en almacenamiento cifrado y a enviar el token con un interceptor. Además, aprendió Flutter y Dart para portar Attendance a la aplicación multiplataforma.<br><br>**Diaz Villalba, Diego Alonso**<br>**AV1:** Adquirió el manejo de la técnica de Big Picture EventStorming y la aplicó para modelar el dominio del problema junto con el equipo. Estudió la redacción de criterios de aceptación bajo la estructura Gherkin y la aplicó en las User Stories, incluidas las Technical Stories del RESTful API. Aprendió a modelar arquitectura de software con C4 Model en Structurizr, elaborando los diagramas de contexto, contenedores y despliegue de la solución.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Request, aplicando sus reglas de negocio en el API y construyendo las interfaces para la creación, seguimiento y aprobación de solicitudes. En el informe aprendió a documentar los endpoints del RESTful API con OpenAPI y Swagger UI, a fijar el entorno de desarrollo y las convenciones del equipo (GitFlow, Conventional Commits y Semantic Versioning) y a desplegar el API con Docker en Render y MySQL en Aiven, y el Landing Page en GitHub Pages.<br>**AV2:** Aprendió a implementar paginación, filtrado y ordenamiento en el RESTful API con value objects de paginación e índices en la base de datos, y a consumir esas respuestas paginadas en la aplicación nativa. Aprendió Flutter y Dart para portar Request e IAM a la aplicación multiplataforma, incluido el almacenamiento seguro de la sesión con flutter_secure_storage. También aplicó la evaluación según heurísticas sobre la versión del Sprint 2 de ambas aplicaciones.<br><br>**Esquicha Alcántara, Diego Alonso**<br>**AV1:** Estudió el enfoque estratégico de Domain-Driven Design y aplicó las técnicas de Candidate Context Discovery y Domain Message Flows Modeling para identificar y delimitar los siete bounded contexts del dominio. Aprendió a elaborar Bounded Context Canvases siguiendo el proceso iterativo de definición, destilación de reglas de negocio, análisis de capacidades, captura de dependencias y crítica de diseño. Incorporó además los patrones tácticos de agregados, entidades y objetos de valor en las capas de dominio, interfaz y aplicación.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Payroll, implementando la gestión de boletas de pago y sus vistas de consulta y descarga para los usuarios. En el informe elaboró los wireframes de las 83 pantallas de 360 x 800dp y los mock-ups sobre el sistema de diseño en Figma, y organizó la evidencia de commits de los tres repositorios del Sprint 1.<br>**AV2:** Aprendió Flutter y Dart para portar el bounded context Payroll a la aplicación multiplataforma, respetando la misma arquitectura por capas de la aplicación nativa: carga y validación de boletas, publicación del periodo, estado de pago por área y consulta de boletas propias. Como feature de aprendizaje autónomo, aprendió a usar el paquete local_auth para verificar la identidad del colaborador con huella, rostro o el bloqueo del dispositivo antes de mostrar su remuneración. En el informe consolidó la evidencia del Sprint 2 y organizó el Sprint Backlog 2 en Trello.<br><br>**Galvez Meza, Salym Pool**<br>**AV1:** Aprendió a construir un Competitive Analysis Landscape y un análisis FODA orientado a la competencia para sustentar la propuesta de valor del producto. Estudió la definición de un Ubiquitous Language y lo consolidó con los términos del negocio en inglés y su glosa en español. Adquirió el manejo de la notación de diagramas de clases UML con especificación de scope y multiplicidad, y de diagramas de diseño de base de datos con constraints, aplicándolos a los siete bounded contexts.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló los bounded contexts Wellbeing y Benefits, implementando la gestión de indicadores ambientales, beneficios y saldo de vacaciones, junto con sus respectivas interfaces. En el informe aprendió a descomponer las User Stories en tasks por capa para armar el Sprint Backlog, a escribir pruebas unitarias con JUnit sobre las reglas de negocio de mayor riesgo y a redactar Acceptance Tests en Gherkin. También elaboró los user flows, el prototipo navegable en Figma y el diseño de las sesiones de validación.<br>**AV2:** Aprendió Flutter y Dart para portar el bounded context Benefits a la aplicación multiplataforma, incluida una caché local del saldo de vacaciones para mostrarlo aunque falle la conexión. En el RESTful API aprendió a exponer un endpoint de salud que verifica la conexión con la base de datos y responde a GET y HEAD, de modo que el servicio desplegado pueda monitorearse.<br><br>**Vasquez Llave, Oscar Lizandro**<br>**AV1:** Estudió y aplicó la técnica de las 5W y 2H para delimitar el problema, y el Lean UX Process de la tercera edición para elaborar el Problem Statement bajo la plantilla de brand new initiative, los cinco tipos de Assumptions, los Hypothesis Statements y el Lean UX Canvas. Investigó de forma autónoma las alternativas de desarrollo móvil nativo y cross-platform, y sustentó con literatura académica la elección del stack declarado en las restricciones tecnológicas del proyecto.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Workspace, implementando la gestión de colaboradores, áreas, posiciones, documentos y organigrama, así como sus pantallas de administración y autogestión. En el informe consolidó el sistema de diseño sobre Material Design 3 (tipografía, colores con verificación de contraste WCAG 2.1 y retícula de 8dp), construyó y publicó el Landing Page con selector de idioma y navegación accesible, y planificó el Sprint 1 con la matriz de líderes y colaboradores.<br>**AV2:** Aprendió a estructurar una aplicación Flutter desde cero: inyección de dependencias, proveedor de sesión, navegación por rol con una pila independiente por pestaña y un sistema de diseño propio, que sirvió de base al resto del equipo. Portó Workspace y el panel de Recursos Humanos a Flutter. En la aplicación nativa completó la vista del colaborador con su panel de inicio y la pestaña de boletas, y unificó los componentes compartidos del sistema de diseño.<br><br> | **AV1:** El equipo verificó que el desarrollo de una solución móvil bajo Domain-Driven Design exige incorporar conocimientos que no formaban parte de su formación previa, y que ese aprendizaje debe ocurrir antes de escribir la primera línea de código. Las técnicas de Lean UX, EventStorming, C4 Model y el modelado táctico se estudiaron de forma autónoma a partir de fuentes especializadas y se aplicaron de inmediato sobre el dominio del proyecto, lo que permitió validar la comprensión en un contexto real en lugar de quedarse en la teoría. El equipo concluye que la actualización de conocimientos resulta más efectiva cuando se organiza alrededor de un artefacto concreto que debe producirse, porque obliga a resolver las ambigüedades que una lectura superficial deja pasar.<br><br>**TB1:** El desarrollo de los bounded contexts permitió aplicar los conocimientos de arquitectura, programación backend, persistencia y diseño frontend en funcionalidades completas. El equipo concluye que dividir el trabajo por contextos facilita la especialización y, al mismo tiempo, exige mantener contratos, reglas de negocio y criterios de interfaz coherentes para integrar el producto. La elaboración de los Capítulos III y IV mostró que repartir el informe por secciones obliga a cada integrante a aprender la técnica antes de documentarla: Information Architecture, wireframes y mock-ups, Swagger UI, JUnit y Gherkin se estudiaron y se aplicaron sobre el producto real. El equipo concluye que documentar lo que se construyó confirma qué se entendió y qué falta por aprender.<br><br>**AV2:** El Sprint 2 obligó al equipo a aprender una segunda tecnología móvil, Flutter con Dart, y a aplicarla de inmediato sobre los mismos bounded contexts ya validados en la aplicación nativa. Al mismo tiempo, la incorporación de IAM con JWT y de la paginación exigió estudiar seguridad y diseño de APIs. El equipo concluye que portar una solución ya entendida a una nueva tecnología es una forma efectiva de aprenderla, porque el dominio y las reglas de negocio ya están claros y el esfuerzo se concentra en la herramienta nueva.<br> |
-| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Ávila De La Cruz, Darío Fabián**<br>**AV1:** Reconoció que los arquetipos construidos por inferencia carecen de sustento, lo que lo llevó a rehacer el análisis de entrevistas con porcentajes y a trazar cada característica de los User Personas hasta su origen en las respuestas registradas. Identificó la necesidad de mantenerse actualizado en métodos de investigación de usuarios para que los hallazgos sostengan las decisiones de producto.<br>**TB1:** Reconoció que implementar Attendance exige seguir aprendiendo sobre sincronización de marcaciones, cálculo de estados y presentación de información laboral de forma consistente entre backend y frontend. Las entrevistas de validación le mostraron que observaciones como reducir los textos secundarios o evitar términos técnicos solo aparecen al probar el producto con usuarios, por lo que reconoce que la evaluación con usuarios y con heurísticas debe repetirse en cada Sprint.<br>**AV2:** Reconoció que agregar seguridad por token cambia el contrato de todos los endpoints y obliga a ajustar ambas aplicaciones, por lo que debe seguir estudiando autenticación, autorización y manejo de sesiones expiradas. También reconoció que pasar de Kotlin a Flutter exige aprender un nuevo lenguaje y otro modelo de estado sin perder las reglas de negocio ya validadas.<br><br>**Diaz Villalba, Diego Alonso**<br>**AV1:** Al modelar la arquitectura reconoció que su conocimiento previo de diagramas se limitaba a UML, y asumió el estudio de C4 Model como un nivel de abstracción distinto y complementario. Identificó que la evolución de las herramientas de modelado exige una actualización continua para poder comunicar decisiones de arquitectura a audiencias técnicas y no técnicas.<br>**TB1:** Reconoció que Request requiere aprender continuamente sobre workflows, validaciones, notificaciones y coordinación entre los roles solicitante y aprobador para mantener una experiencia coherente. Reconoció que el despliegue exige estudiar las reglas de cada plataforma antes de usarla: la exigencia de llave primaria en Aiven se descubrió tarde y obligó a corregir el esquema, así que seguirá aprendiendo sobre infraestructura y entrega continua.<br>**AV2:** Reconoció que la paginación cambió la forma en que las aplicaciones consumen los listados y que los cambios transversales del API deben planificarse antes de que las aplicaciones los usen. La evaluación heurística del Sprint 2 le mostró problemas que no se veían al programar, como pantallas sin integrar o una recuperación de acceso sin contacto real, por lo que seguirá evaluando el producto en cada Sprint.<br><br>**Esquicha Alcántara, Diego Alonso**<br>**AV1:** Reconoció que la seguridad de la información que expone la solución no se resuelve con conocimientos generales, y asumió el estudio de los controles del OWASP Mobile Application Security Verification Standard para sustentar las decisiones de almacenamiento cifrado y autenticación del contexto de identidad. Identificó que el desarrollo seguro demanda una actualización permanente frente a la aparición de nuevas vulnerabilidades.<br>**TB1:** Reconoció que Payroll requiere mantenerse actualizado en protección de documentos, control de acceso y manejo de información sensible durante todo el ciclo de desarrollo. Reconoció que mantener la coherencia entre los wireframes, los mock-ups y la aplicación implementada exige seguir aprendiendo del sistema de diseño y de la accesibilidad, porque el diseño se ajusta al pasar a código.<br>**AV2:** Reconoció que llevar una misma funcionalidad a otra plataforma exige aprender sus propios patrones sin cambiar las reglas de negocio, y que la verificación biométrica debe seguir estudiándose para extenderla al inicio de sesión. Al revisar la calificación del TB1 reconoció que la evidencia en dispositivo físico y la concordancia con los User Flows son tan importantes como el código, y que debe seguir aprendiendo a demostrar lo que construye.<br><br>**Galvez Meza, Salym Pool**<br>**AV1:** Reconoció que el diseño de la persistencia no puede derivarse de forma mecánica del modelo de dominio, y estudió cómo un agregado se traduce en tablas, constraints y relaciones sin perder sus invariantes. Identificó que la separación entre el esquema del servidor y el esquema local del dispositivo es una decisión de diseño propia del desarrollo móvil que debe seguir estudiando.<br>**TB1:** Reconoció que Wellbeing y Benefits requieren aprender de manera continua sobre integración de mediciones, clasificación de indicadores, reglas de saldo y visualización accesible de datos para los usuarios. Reconoció que escribir pruebas y user flows exige seguir aprendiendo, porque cada regla de negocio nueva (saldo de vacaciones, umbrales ambientales) cambia los casos que hay que cubrir y las condiciones que decide el sistema.<br>**AV2:** Reconoció que un servicio desplegado necesita monitorearse para saber si está disponible, y que el uso sin conexión de una aplicación móvil exige decidir qué datos guardar localmente y por cuánto tiempo. Seguirá aprendiendo sobre disponibilidad, caché local y sincronización para completar Wellbeing en Flutter en el Sprint 3.<br><br>**Vasquez Llave, Oscar Lizandro**<br>**AV1:** Reconoció que el requisito de incorporar un feature de aprendizaje autónomo exige evaluar tecnologías no abordadas en clase con criterio propio, y no adoptar la primera alternativa disponible. Investigó las opciones de autenticación biométrica en Android y en Flutter, contrastó sus diferencias técnicas y documentó la justificación de la elección, asumiendo que esa capacidad de evaluar e integrar tecnología nueva será permanente en su ejercicio profesional.<br>**TB1:** Reconoció que Workspace exige actualizarse continuamente en gestión de perfiles, jerarquías, documentos y sincronización de datos para sostener una experiencia consistente entre la administración y la autogestión. Reconoció que el Landing Page debe evolucionar con la retroalimentación de los usuarios (menos texto secundario, un botón claro para solicitar una demo) y que debe seguir aprendiendo sobre accesibilidad y SEO para mejorarlo.<br>**AV2:** Reconoció que la base de una aplicación condiciona el trabajo de todo el equipo, por lo que debe seguir aprendiendo sobre arquitectura de aplicaciones Flutter y sistemas de diseño reutilizables. También reconoció que mantener la misma navegación en la aplicación nativa y en la aplicación Flutter exige revisar ambas de forma continua, como mostró la evaluación heurística del Sprint 2.<br><br> | **AV1:** El equipo constató que el alcance del proyecto obligó a cada integrante a identificar por sí mismo qué le faltaba saber antes de poder avanzar, y que ese diagnóstico fue tan determinante como el estudio posterior. Las decisiones que se tomaron sin conocimiento suficiente, como la primera versión del análisis de entrevistas o la delimitación inicial del dominio, tuvieron que rehacerse, lo que evidenció el costo de suponer en lugar de aprender. El equipo concluye que el aprendizaje permanente no es una recomendación general sino una condición operativa del desarrollo de software, porque el stack, las técnicas de modelado y los estándares de seguridad cambian a un ritmo que ninguna formación inicial puede cubrir por completo.<br><br>**TB1:** La implementación confirmó que el aprendizaje continúa durante la construcción y no termina con el diseño. El equipo concluye que cada bounded context presenta retos propios de dominio, integración y experiencia de usuario, por lo que la actualización permanente y la revisión entre integrantes son necesarias para entregar funcionalidades backend y frontend confiables. Las entrevistas de validación y la evaluación heurística de la versión del Sprint 1 (cuatro problemas, de severidad 1 a 3) mostraron que el aprendizaje continúa después de entregar una versión, porque los usuarios detectan lo que el equipo ya no ve. El equipo concluye que revisar el producto con usuarios y con heurísticas en cada Sprint es parte del aprendizaje permanente.<br><br>**AV2:** La revisión de la calificación del TB1 y la evaluación heurística de la versión del Sprint 2 mostraron que siempre queda algo por mejorar: evidenciar la aplicación en un dispositivo físico, cumplir los User Flows de mayor prioridad y terminar las pantallas pendientes en Flutter. El equipo concluye que el aprendizaje permanente incluye revisar cada entrega contra lo que se espera de ella y llevar lo aprendido al siguiente Sprint, por lo que en el Sprint 3 completará Wellbeing en Flutter, las notificaciones y la distribución por Firebase App Distribution.<br> |
->>>>>>> main
+| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Ávila De La Cruz, Darío Fabián**<br>**AV1:** Estudió las buenas prácticas de conducción de entrevistas de investigación y las aplicó en el registro de entrevistas a los dos segmentos objetivo. Aprendió a construir User Personas, User Task Matrix, User Journey Maps y Empathy Maps en UXPressia, herramienta que no había utilizado antes, y derivó cada característica de los arquetipos del análisis estadístico de las entrevistas registradas. Incorporó además la técnica de Impact Mapping para vincular los objetivos de negocio con las historias de usuario.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Attendance, comprendiendo la integración de sus reglas de negocio, servicios, persistencia y pantallas de consulta de asistencia. En el informe estudió los sistemas de organización, etiquetado, búsqueda y navegación de la Information Architecture y los aplicó al mapa de navegación de la aplicación, además de elaborar los wireflows de los seis user goals. También aprendió a evaluar con heurísticas de Usability, Inclusive Design e Information Architecture usando una escala de severidad, y la aplicó al registro y análisis de las entrevistas de validación.<br>**AV2:** Para implementar el bounded context IAM aprendió a configurar Spring Security con autenticación por token JWT, la revocación de tokens al cerrar sesión y la creación de cuentas a partir de los eventos del ciclo de vida del colaborador. Incorporó Flyway para versionar el esquema de la base de datos y, en la aplicación nativa, aprendió a guardar la sesión en almacenamiento cifrado y a enviar el token con un interceptor. Además, aprendió Flutter y Dart para portar Attendance a la aplicación multiplataforma.<br>**Diaz Villalba, Diego Alonso**<br>**AV1:** Adquirió el manejo de la técnica de Big Picture EventStorming y la aplicó para modelar el dominio del problema junto con el equipo. Estudió la redacción de criterios de aceptación bajo la estructura Gherkin y la aplicó en las User Stories, incluidas las Technical Stories del RESTful API. Aprendió a modelar arquitectura de software con C4 Model en Structurizr, elaborando los diagramas de contexto, contenedores y despliegue de la solución.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Request, aplicando sus reglas de negocio en el API y construyendo las interfaces para la creación, seguimiento y aprobación de solicitudes. En el informe aprendió a documentar los endpoints del RESTful API con OpenAPI y Swagger UI, a fijar el entorno de desarrollo y las convenciones del equipo (GitFlow, Conventional Commits y Semantic Versioning) y a desplegar el API con Docker en Render y MySQL en Aiven, y el Landing Page en GitHub Pages.<br>**AV2:** Aprendió a implementar paginación, filtrado y ordenamiento en el RESTful API con value objects de paginación e índices en la base de datos, y a consumir esas respuestas paginadas en la aplicación nativa. Aprendió Flutter y Dart para portar Request e IAM a la aplicación multiplataforma, incluido el almacenamiento seguro de la sesión con flutter_secure_storage. También aplicó la evaluación según heurísticas sobre la versión del Sprint 2 de ambas aplicaciones.<br>**TB2:** Aprendió a escribir pruebas automatizadas en Flutter con `flutter_test`: Unit Tests de los value objects y las entidades de Request y Workspace, y pruebas de los casos de uso con fakes escritos a mano, que permiten comprobar cada flujo sin llamar al API. También aprendió a escribir los criterios de aceptación en archivos `.feature` de Gherkin enlazados a las pruebas que los cubren, con 141 pruebas y 77 escenarios en total, y a distribuir la aplicación con Firebase App Distribution.<br><br>**Esquicha Alcántara, Diego Alonso**<br>**AV1:** Estudió el enfoque estratégico de Domain-Driven Design y aplicó las técnicas de Candidate Context Discovery y Domain Message Flows Modeling para identificar y delimitar los siete bounded contexts del dominio. Aprendió a elaborar Bounded Context Canvases siguiendo el proceso iterativo de definición, destilación de reglas de negocio, análisis de capacidades, captura de dependencias y crítica de diseño. Incorporó además los patrones tácticos de agregados, entidades y objetos de valor en las capas de dominio, interfaz y aplicación.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Payroll, implementando la gestión de boletas de pago y sus vistas de consulta y descarga para los usuarios. En el informe elaboró los wireframes de las 83 pantallas de 360 x 800dp y los mock-ups sobre el sistema de diseño en Figma, y organizó la evidencia de commits de los tres repositorios del Sprint 1.<br>**AV2:** Aprendió Flutter y Dart para portar el bounded context Payroll a la aplicación multiplataforma, respetando la misma arquitectura por capas de la aplicación nativa: carga y validación de boletas, publicación del periodo, estado de pago por área y consulta de boletas propias. Como feature de aprendizaje autónomo, aprendió a usar el paquete local_auth para verificar la identidad del colaborador con huella, rostro o el bloqueo del dispositivo antes de mostrar su remuneración. En el informe consolidó la evidencia del Sprint 2 y organizó el Sprint Backlog 2 en Trello.<br>**Galvez Meza, Salym Pool**<br>**AV1:** Aprendió a construir un Competitive Analysis Landscape y un análisis FODA orientado a la competencia para sustentar la propuesta de valor del producto. Estudió la definición de un Ubiquitous Language y lo consolidó con los términos del negocio en inglés y su glosa en español. Adquirió el manejo de la notación de diagramas de clases UML con especificación de scope y multiplicidad, y de diagramas de diseño de base de datos con constraints, aplicándolos a los siete bounded contexts.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló los bounded contexts Wellbeing y Benefits, implementando la gestión de indicadores ambientales, beneficios y saldo de vacaciones, junto con sus respectivas interfaces. En el informe aprendió a descomponer las User Stories en tasks por capa para armar el Sprint Backlog, a escribir pruebas unitarias con JUnit sobre las reglas de negocio de mayor riesgo y a redactar Acceptance Tests en Gherkin. También elaboró los user flows, el prototipo navegable en Figma y el diseño de las sesiones de validación.<br>**AV2:** Aprendió Flutter y Dart para portar el bounded context Benefits a la aplicación multiplataforma, incluida una caché local del saldo de vacaciones para mostrarlo aunque falle la conexión. En el RESTful API aprendió a exponer un endpoint de salud que verifica la conexión con la base de datos y responde a GET y HEAD, de modo que el servicio desplegado pueda monitorearse.<br>**Vasquez Llave, Oscar Lizandro**<br>**AV1:** Estudió y aplicó la técnica de las 5W y 2H para delimitar el problema, y el Lean UX Process de la tercera edición para elaborar el Problem Statement bajo la plantilla de brand new initiative, los cinco tipos de Assumptions, los Hypothesis Statements y el Lean UX Canvas. Investigó de forma autónoma las alternativas de desarrollo móvil nativo y cross-platform, y sustentó con literatura académica la elección del stack declarado en las restricciones tecnológicas del proyecto.<br>**TB1:** Para la elaboración del backend y frontend, desarrolló el bounded context Workspace, implementando la gestión de colaboradores, áreas, posiciones, documentos y organigrama, así como sus pantallas de administración y autogestión. En el informe consolidó el sistema de diseño sobre Material Design 3 (tipografía, colores con verificación de contraste WCAG 2.1 y retícula de 8dp), construyó y publicó el Landing Page con selector de idioma y navegación accesible, y planificó el Sprint 1 con la matriz de líderes y colaboradores.<br>**AV2:** Aprendió a estructurar una aplicación Flutter desde cero: inyección de dependencias, proveedor de sesión, navegación por rol con una pila independiente por pestaña y un sistema de diseño propio, que sirvió de base al resto del equipo. Portó Workspace y el panel de Recursos Humanos a Flutter. En la aplicación nativa completó la vista del colaborador con su panel de inicio y la pestaña de boletas, y unificó los componentes compartidos del sistema de diseño.<br>**TB2:** Aprendió a construir en Flutter un sistema de apariencia configurable, con paletas, fondos y tarjetas de vidrio guardados en el dispositivo, a proteger las boletas con `local_auth` y a armar un centro de notificaciones con los casos de uso de varios bounded contexts. En la aplicación nativa aplicó un sistema de diseño compartido y el ingreso con huella con credenciales cifradas por una llave ligada a la biometría, y configuró un workflow de GitHub Actions para compilar la versión de iOS.<br><br> | **AV1:** El equipo verificó que el desarrollo de una solución móvil bajo Domain-Driven Design exige incorporar conocimientos que no formaban parte de su formación previa, y que ese aprendizaje debe ocurrir antes de escribir la primera línea de código. Las técnicas de Lean UX, EventStorming, C4 Model y el modelado táctico se estudiaron de forma autónoma a partir de fuentes especializadas y se aplicaron de inmediato sobre el dominio del proyecto, lo que permitió validar la comprensión en un contexto real en lugar de quedarse en la teoría. El equipo concluye que la actualización de conocimientos resulta más efectiva cuando se organiza alrededor de un artefacto concreto que debe producirse, porque obliga a resolver las ambigüedades que una lectura superficial deja pasar.<br><br>**TB1:** El desarrollo de los bounded contexts permitió aplicar los conocimientos de arquitectura, programación backend, persistencia y diseño frontend en funcionalidades completas. El equipo concluye que dividir el trabajo por contextos facilita la especialización y, al mismo tiempo, exige mantener contratos, reglas de negocio y criterios de interfaz coherentes para integrar el producto. La elaboración de los Capítulos III y IV mostró que repartir el informe por secciones obliga a cada integrante a aprender la técnica antes de documentarla: Information Architecture, wireframes y mock-ups, Swagger UI, JUnit y Gherkin se estudiaron y se aplicaron sobre el producto real. El equipo concluye que documentar lo que se construyó confirma qué se entendió y qué falta por aprender.<br><br>**AV2:** El Sprint 2 obligó al equipo a aprender una segunda tecnología móvil, Flutter con Dart, y a aplicarla de inmediato sobre los mismos bounded contexts ya validados en la aplicación nativa. Al mismo tiempo, la incorporación de IAM con JWT y de la paginación exigió estudiar seguridad y diseño de APIs. El equipo concluye que portar una solución ya entendida a una nueva tecnología es una forma efectiva de aprenderla, porque el dominio y las reglas de negocio ya están claros y el esfuerzo se concentra en la herramienta nueva.<br><br>**TB2:** El Sprint 3 llevó al equipo a incorporar prácticas que no había usado en los Sprints anteriores: pruebas automatizadas en la aplicación Flutter, criterios de aceptación en Gherkin guardados junto al código y un workflow de compilación en GitHub Actions. El equipo concluye que cerrar un producto no es solo agregar funcionalidades, sino asegurar con pruebas y con consistencia lo que ya se construyó.<br> |
+| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Ávila De La Cruz, Darío Fabián**<br>**AV1:** Reconoció que los arquetipos construidos por inferencia carecen de sustento, lo que lo llevó a rehacer el análisis de entrevistas con porcentajes y a trazar cada característica de los User Personas hasta su origen en las respuestas registradas. Identificó la necesidad de mantenerse actualizado en métodos de investigación de usuarios para que los hallazgos sostengan las decisiones de producto.<br>**TB1:** Reconoció que implementar Attendance exige seguir aprendiendo sobre sincronización de marcaciones, cálculo de estados y presentación de información laboral de forma consistente entre backend y frontend. Las entrevistas de validación le mostraron que observaciones como reducir los textos secundarios o evitar términos técnicos solo aparecen al probar el producto con usuarios, por lo que reconoce que la evaluación con usuarios y con heurísticas debe repetirse en cada Sprint.<br>**AV2:** Reconoció que agregar seguridad por token cambia el contrato de todos los endpoints y obliga a ajustar ambas aplicaciones, por lo que debe seguir estudiando autenticación, autorización y manejo de sesiones expiradas. También reconoció que pasar de Kotlin a Flutter exige aprender un nuevo lenguaje y otro modelo de estado sin perder las reglas de negocio ya validadas.<br>**Diaz Villalba, Diego Alonso**<br>**AV1:** Al modelar la arquitectura reconoció que su conocimiento previo de diagramas se limitaba a UML, y asumió el estudio de C4 Model como un nivel de abstracción distinto y complementario. Identificó que la evolución de las herramientas de modelado exige una actualización continua para poder comunicar decisiones de arquitectura a audiencias técnicas y no técnicas.<br>**TB1:** Reconoció que Request requiere aprender continuamente sobre workflows, validaciones, notificaciones y coordinación entre los roles solicitante y aprobador para mantener una experiencia coherente. Reconoció que el despliegue exige estudiar las reglas de cada plataforma antes de usarla: la exigencia de llave primaria en Aiven se descubrió tarde y obligó a corregir el esquema, así que seguirá aprendiendo sobre infraestructura y entrega continua.<br>**AV2:** Reconoció que la paginación cambió la forma en que las aplicaciones consumen los listados y que los cambios transversales del API deben planificarse antes de que las aplicaciones los usen. La evaluación heurística del Sprint 2 le mostró problemas que no se veían al programar, como pantallas sin integrar o una recuperación de acceso sin contacto real, por lo que seguirá evaluando el producto en cada Sprint.<br>**TB2:** Reconoció que las pruebas solo protegen lo que cubren y que en un equipo deben correr de forma automática en cada Pull Request, por lo que seguirá aprendiendo sobre integración continua con GitHub Actions y sobre pruebas de widgets y de integración en Flutter.<br><br>**Esquicha Alcántara, Diego Alonso**<br>**AV1:** Reconoció que la seguridad de la información que expone la solución no se resuelve con conocimientos generales, y asumió el estudio de los controles del OWASP Mobile Application Security Verification Standard para sustentar las decisiones de almacenamiento cifrado y autenticación del contexto de identidad. Identificó que el desarrollo seguro demanda una actualización permanente frente a la aparición de nuevas vulnerabilidades.<br>**TB1:** Reconoció que Payroll requiere mantenerse actualizado en protección de documentos, control de acceso y manejo de información sensible durante todo el ciclo de desarrollo. Reconoció que mantener la coherencia entre los wireframes, los mock-ups y la aplicación implementada exige seguir aprendiendo del sistema de diseño y de la accesibilidad, porque el diseño se ajusta al pasar a código.<br>**AV2:** Reconoció que llevar una misma funcionalidad a otra plataforma exige aprender sus propios patrones sin cambiar las reglas de negocio, y que la verificación biométrica debe seguir estudiándose para extenderla al inicio de sesión. Al revisar la calificación del TB1 reconoció que la evidencia en dispositivo físico y la concordancia con los User Flows son tan importantes como el código, y que debe seguir aprendiendo a demostrar lo que construye.<br>**Galvez Meza, Salym Pool**<br>**AV1:** Reconoció que el diseño de la persistencia no puede derivarse de forma mecánica del modelo de dominio, y estudió cómo un agregado se traduce en tablas, constraints y relaciones sin perder sus invariantes. Identificó que la separación entre el esquema del servidor y el esquema local del dispositivo es una decisión de diseño propia del desarrollo móvil que debe seguir estudiando.<br>**TB1:** Reconoció que Wellbeing y Benefits requieren aprender de manera continua sobre integración de mediciones, clasificación de indicadores, reglas de saldo y visualización accesible de datos para los usuarios. Reconoció que escribir pruebas y user flows exige seguir aprendiendo, porque cada regla de negocio nueva (saldo de vacaciones, umbrales ambientales) cambia los casos que hay que cubrir y las condiciones que decide el sistema.<br>**AV2:** Reconoció que un servicio desplegado necesita monitorearse para saber si está disponible, y que el uso sin conexión de una aplicación móvil exige decidir qué datos guardar localmente y por cuánto tiempo. Seguirá aprendiendo sobre disponibilidad, caché local y sincronización para completar Wellbeing en Flutter en el Sprint 3.<br>**TB2:** (completar: reflexión sobre el aprendizaje permanente en el TB2)<br><br>**Vasquez Llave, Oscar Lizandro**<br>**AV1:** Reconoció que el requisito de incorporar un feature de aprendizaje autónomo exige evaluar tecnologías no abordadas en clase con criterio propio, y no adoptar la primera alternativa disponible. Investigó las opciones de autenticación biométrica en Android y en Flutter, contrastó sus diferencias técnicas y documentó la justificación de la elección, asumiendo que esa capacidad de evaluar e integrar tecnología nueva será permanente en su ejercicio profesional.<br>**TB1:** Reconoció que Workspace exige actualizarse continuamente en gestión de perfiles, jerarquías, documentos y sincronización de datos para sostener una experiencia consistente entre la administración y la autogestión. Reconoció que el Landing Page debe evolucionar con la retroalimentación de los usuarios (menos texto secundario, un botón claro para solicitar una demo) y que debe seguir aprendiendo sobre accesibilidad y SEO para mejorarlo.<br>**AV2:** Reconoció que la base de una aplicación condiciona el trabajo de todo el equipo, por lo que debe seguir aprendiendo sobre arquitectura de aplicaciones Flutter y sistemas de diseño reutilizables. También reconoció que mantener la misma navegación en la aplicación nativa y en la aplicación Flutter exige revisar ambas de forma continua, como mostró la evaluación heurística del Sprint 2.<br>**TB2:** Reconoció que mantener la misma experiencia en dos aplicaciones exige un sistema de diseño compartido y revisar la consistencia en cada cambio, y que funciones como la biometría dependen de permisos y configuraciones de cada plataforma que debe seguir estudiando.<br><br> | **AV1:** El equipo constató que el alcance del proyecto obligó a cada integrante a identificar por sí mismo qué le faltaba saber antes de poder avanzar, y que ese diagnóstico fue tan determinante como el estudio posterior. Las decisiones que se tomaron sin conocimiento suficiente, como la primera versión del análisis de entrevistas o la delimitación inicial del dominio, tuvieron que rehacerse, lo que evidenció el costo de suponer en lugar de aprender. El equipo concluye que el aprendizaje permanente no es una recomendación general sino una condición operativa del desarrollo de software, porque el stack, las técnicas de modelado y los estándares de seguridad cambian a un ritmo que ninguna formación inicial puede cubrir por completo.<br><br>**TB1:** La implementación confirmó que el aprendizaje continúa durante la construcción y no termina con el diseño. El equipo concluye que cada bounded context presenta retos propios de dominio, integración y experiencia de usuario, por lo que la actualización permanente y la revisión entre integrantes son necesarias para entregar funcionalidades backend y frontend confiables. Las entrevistas de validación y la evaluación heurística de la versión del Sprint 1 (cuatro problemas, de severidad 1 a 3) mostraron que el aprendizaje continúa después de entregar una versión, porque los usuarios detectan lo que el equipo ya no ve. El equipo concluye que revisar el producto con usuarios y con heurísticas en cada Sprint es parte del aprendizaje permanente.<br><br>**AV2:** La revisión de la calificación del TB1 y la evaluación heurística de la versión del Sprint 2 mostraron que siempre queda algo por mejorar: evidenciar la aplicación en un dispositivo físico, cumplir los User Flows de mayor prioridad y terminar las pantallas pendientes en Flutter. El equipo concluye que el aprendizaje permanente incluye revisar cada entrega contra lo que se espera de ella y llevar lo aprendido al siguiente Sprint, por lo que en el Sprint 3 completará Wellbeing en Flutter, las notificaciones y la distribución por Firebase App Distribution.<br><br>**TB2:** La evaluación heurística del Sprint 2 y los comentarios del docente sobre el AV2 mostraron que los detalles de presentación, como una sección vacía, un control que no funciona o una imagen cortada, afectan la percepción del producto tanto como sus funcionalidades. El equipo reconoce que debe seguir aprendiendo sobre pruebas, integración continua y distribución de aplicaciones para trabajar como en un entorno profesional.<br> |
 
 <div style="page-break-after: always;"></div>
 
@@ -326,14 +334,25 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       - [4.2.2.7. Services Documentation Evidence for Sprint Review](#4227-services-documentation-evidence-for-sprint-review)
       - [4.2.2.8. Software Deployment Evidence for Sprint Review](#4228-software-deployment-evidence-for-sprint-review)
       - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
+    - [4.2.3. Sprint 3](#423-sprint-3)
+      - [4.2.3.1. Sprint Planning 3](#4231-sprint-planning-3)
+      - [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
+      - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
+      - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
+      - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
+      - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
+      - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
+      - [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
+      - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
     - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
 - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
-- [Video About-the-Product](#video-about-the-product)
 - [Video App Validation](#video-app-validation)
+- [Video About-the-Product](#video-about-the-product)
 - [Video About-the-Team](#video-about-the-team)
+- [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
   - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
@@ -525,31 +544,31 @@ Los perfiles profesionales de los cinco integrantes se presentan mediante las Fi
 
 **Figura 3:** *Perfil de Darío Ávila De La Cruz*
 
-![Perfil de Darío Ávila De La Cruz](assets\Chapter-1\perfil-dario.png)
+<p align="center"><img src="assets/Chapter-1/perfil-dario.png" alt="Perfil de Darío Ávila De La Cruz" width="180" height="180" style="object-fit: cover;"></p>
 
 *Nota.* Fotografía de perfil del integrante Darío Ávila De La Cruz. Elaboración propia.
 
 **Figura 4:** *Perfil de Salym Galvez Meza*
 
-![Perfil de Salym Galvez Meza](assets\Chapter-1\perfil-salym.png)
+<p align="center"><img src="assets/Chapter-1/perfil-salym.png" alt="Perfil de Salym Galvez Meza" width="180" height="180" style="object-fit: cover;"></p>
 
 *Nota.* Fotografía de perfil del integrante Salym Galvez Meza. Elaboración propia.
 
 **Figura 5:** *Perfil de Diego Alonso Esquicha Alcántara*
 
-![Perfil de Diego Alonso Esquicha Alcántara](assets\Chapter-1\perfil-esquicha.png)
+<p align="center"><img src="assets/Chapter-1/perfil-esquicha.png" alt="Perfil de Diego Alonso Esquicha Alcántara" width="180" height="180" style="object-fit: cover;"></p>
 
 *Nota.* Fotografía de perfil del integrante Diego Alonso Esquicha Alcántara. Elaboración propia.
 
 **Figura 6:** *Perfil de Oscar Lizandro Vasquez Llave*
 
-![Perfil de Oscar Lizandro Vasquez Llave](assets\Chapter-1\perfil-oscar.png)
+<p align="center"><img src="assets/Chapter-1/perfil-oscar.png" alt="Perfil de Oscar Lizandro Vasquez Llave" width="180" height="180" style="object-fit: cover;"></p>
 
 *Nota.* Fotografía de perfil del integrante Oscar Lizandro Vasquez Llave. Elaboración propia.
 
 **Figura 7:** *Perfil de Diego Alonso Diaz Villalba*
 
-![Perfil de Diego Alonso Diaz Villalba](assets\Chapter-1\perfil-diego.png)
+<p align="center"><img src="assets/Chapter-1/perfil-diego.png" alt="Perfil de Diego Alonso Diaz Villalba" width="180" height="180" style="object-fit: cover;"></p>
 
 *Nota.* Fotografía de perfil del integrante Diego Alonso Diaz Villalba. Elaboración propia.
 
@@ -872,7 +891,7 @@ La identidad visual de Flowboard y las referencias visuales de los competidores 
 | Competitive Analysis Landscape |  |  |  |  |  |
 | :---- | :---- | ----- | ----- | ----- | ----- |
 | ¿Por qué llevar a cabo este análisis? | El presente Competitive Analysis Landscape tiene como finalidad conocer las principales soluciones móviles que compiten en el mercado de gestión de recursos humanos. El análisis permite comparar sus propuestas de valor, funcionalidades, segmentos, modelos comerciales y canales de distribución para identificar oportunidades de diferenciación para Flowboard. |  |  |  |  |
-| Nombres de los competidores |  | **Figura 8:** *Identidad visual de Flowboard*<br><br>![Identidad visual de Flowboard](assets\Chapter-2\logo-flowboard.png)<br><br>*Nota.* Referencia visual de la propuesta de Flowboard utilizada en el análisis competitivo. Elaboración propia. | **Figura 9:** *Identidad visual de Buk*<br><br>![Identidad visual de Buk](assets\Chapter-2\logo-buk.png)<br><br>*Nota.* Referencia visual de la plataforma Buk utilizada para la comparación competitiva. Fuente: Buk. | **Figura 10:** *Identidad visual de Factorial*<br><br>![Identidad visual de Factorial](assets\Chapter-2\logo-factorial.png)<br><br>*Nota.* Referencia visual de la plataforma Factorial utilizada para la comparación competitiva. Fuente: Factorial. | **Figura 11:** *Identidad visual de Sesame HR*<br><br>![Identidad visual de Sesame HR](assets\Chapter-2\logo-sesamehr.png)<br><br>*Nota.* Referencia visual de la plataforma Sesame HR utilizada para la comparación competitiva. Fuente: Sesame HR. |
+| Nombres de los competidores |  | **Figura 8:** *Identidad visual de Flowboard*<br><br>![Identidad visual de Flowboard](assets/Chapter-2/logo-flowboard.png)<br><br>*Nota.* Referencia visual de la propuesta de Flowboard utilizada en el análisis competitivo. Elaboración propia. | **Figura 9:** *Identidad visual de Buk*<br><br>![Identidad visual de Buk](assets/Chapter-2/logo-buk.png)<br><br>*Nota.* Referencia visual de la plataforma Buk utilizada para la comparación competitiva. Fuente: Buk. | **Figura 10:** *Identidad visual de Factorial*<br><br>![Identidad visual de Factorial](assets/Chapter-2/logo-factorial.png)<br><br>*Nota.* Referencia visual de la plataforma Factorial utilizada para la comparación competitiva. Fuente: Factorial. | **Figura 11:** *Identidad visual de Sesame HR*<br><br>![Identidad visual de Sesame HR](assets/Chapter-2/logo-sesamehr.png)<br><br>*Nota.* Referencia visual de la plataforma Sesame HR utilizada para la comparación competitiva. Fuente: Sesame HR. |
 | Perfil | Overview | Solución móvil para gestionar el vínculo laboral en organizaciones en crecimiento. Centraliza la información del colaborador, asistencia, beneficios, remuneración referencial y solicitudes. Está compuesta por una aplicación Android nativa, una aplicación cross-platform y un RESTful API. | Plataforma integral de gestión de personas disponible mediante web y aplicación móvil. Centraliza planillas, asistencia, documentos, beneficios, vacaciones, selección y desarrollo organizacional. | Plataforma de recursos humanos y gestión empresarial disponible mediante web y aplicación móvil. Integra información del personal, control horario, ausencias, documentos, turnos, gastos y procesos de talento. | Plataforma multidispositivo de recursos humanos orientada a la gestión del tiempo y la experiencia del empleado. Permite gestionar asistencia, vacaciones, turnos, documentos y comunicación interna. |
 |  | Ventaja competitiva ¿Qué valor ofrece a los clientes? | Prioriza la experiencia móvil de colaboradores que no disponen de una computadora corporativa. Permite consultar información laboral y seguir solicitudes desde Android, contempla conectividad intermitente y protege información sensible mediante autenticación biométrica. | Ofrece una solución integral adaptada a la legislación peruana. Incluye planillas, asistencia y desarrollo organizacional dentro de un ecosistema consolidado, con soporte e implementación local. | Reúne procesos de recursos humanos, tiempo, talento y gastos en una plataforma modular. Su aplicación móvil incluye control horario, turnos, notificaciones y autenticación biométrica. | Destaca por una experiencia móvil intuitiva y por sus diferentes métodos de registro de asistencia. Facilita el autoservicio, la comunicación y la aprobación rápida de vacaciones y ausencias. |
 | Perfil de Marketing | Mercado objetivo | Organizaciones formales de Lima Metropolitana y Callao con entre 50 y 500 colaboradores, especialmente aquellas con personal operativo o sin acceso permanente a una computadora corporativa. | Empresas peruanas y latinoamericanas de diferentes tamaños que buscan centralizar y automatizar integralmente sus procesos de recursos humanos y planillas. | Pequeñas y medianas empresas que requieren digitalizar y ampliar progresivamente la gestión de recursos humanos, tiempo, talento y gastos. | Pequeñas, medianas y grandes empresas con equipos presenciales, híbridos o móviles que necesitan administrar horarios, asistencia y comunicación desde diferentes dispositivos. |
@@ -1037,7 +1056,7 @@ Duración completa de la entrevista: 4 minutos 54 segundos
 
 **Figura 12:** *Captura de la entrevista del segmento de Recursos Humanos, entrevista 1*
 
-![Entrevista de Recursos Humanos, entrevista 1](assets\Chapter-2\entrevista-1.PNG)
+![Entrevista de Recursos Humanos, entrevista 1](assets/Chapter-2/entrevista-1.PNG)
 
 *Nota.* Captura del video de la entrevista de validación. Elaboración propia.
 
@@ -1063,7 +1082,7 @@ Duración completa de la entrevista: 4 minutos 49 segundos
 
 **Figura 13:** *Captura de la entrevista del segmento de Recursos Humanos, entrevista 2*
 
-![Entrevista de Recursos Humanos, entrevista 2](assets\Chapter-2\entrevista-2.PNG)
+![Entrevista de Recursos Humanos, entrevista 2](assets/Chapter-2/entrevista-2.PNG)
 
 *Nota.* Captura del video de la entrevista de validación. Elaboración propia.
 
@@ -1089,7 +1108,7 @@ Duración completa de la entrevista: 4 minutos 41 segundos
 
 **Figura 14:** *Captura de la entrevista del segmento de Recursos Humanos, entrevista 3*
 
-![Entrevista de Recursos Humanos, entrevista 3](assets\Chapter-2\entrevista-3.PNG)
+![Entrevista de Recursos Humanos, entrevista 3](assets/Chapter-2/entrevista-3.PNG)
 
 *Nota.* Captura del video de la entrevista de validación. Elaboración propia.
 
@@ -1116,7 +1135,7 @@ Duración completa de la entrevista: 5 minutos 43 segundos
 
 **Figura 15:** *Captura de la entrevista del segmento de colaboradores, entrevista 1*
 
-![Entrevista de colaboradores, entrevista 1](assets\Chapter-2\entrevista-4.PNG)
+![Entrevista de colaboradores, entrevista 1](assets/Chapter-2/entrevista-4.PNG)
 
 *Nota.* Captura del video de la entrevista de validación. Elaboración propia.
 
@@ -1142,7 +1161,7 @@ Duración completa de la entrevista: 3 minutos 29 segundos
 
 **Figura 16:** *Captura de la entrevista del segmento de colaboradores, entrevista 2*
 
-![Entrevista de colaboradores, entrevista 2](assets\Chapter-2\entrevista-5.PNG)
+![Entrevista de colaboradores, entrevista 2](assets/Chapter-2/entrevista-5.PNG)
 
 *Nota.* Captura del video de la entrevista de validación. Elaboración propia.
 
@@ -1168,7 +1187,7 @@ Duración completa de la entrevista: 4 minutos 44 segundos
 
 **Figura 17:** *Captura de la entrevista del segmento de colaboradores, entrevista 3*
 
-![Entrevista de colaboradores, entrevista 3](assets\Chapter-2\entrevista-6.PNG)
+![Entrevista de colaboradores, entrevista 3](assets/Chapter-2/entrevista-6.PNG)
 
 *Nota.* Captura del video de la entrevista de validación. Elaboración propia.
 
@@ -1231,7 +1250,7 @@ Para la construcción de los perfiles se priorizaron los hallazgos con mayor rec
 
 **Figura 18:** *User Persona del personal de Recursos Humanos*
 
-![User Persona del personal de Recursos Humanos](assets\Chapter-2\userpersona-rrhh.png)
+![User Persona del personal de Recursos Humanos](assets/Chapter-2/userpersona-rrhh.png)
 
 *Nota.* Arquetipo construido a partir de los hallazgos del segmento de Recursos Humanos. Elaboración propia.
 
@@ -1241,7 +1260,7 @@ Para la construcción de los perfiles se priorizaron los hallazgos con mayor rec
 
 **Figura 19:** *User Persona de los colaboradores generales*
 
-![User Persona de los colaboradores generales](assets\Chapter-2\userpersona-colaborador.png)
+![User Persona de los colaboradores generales](assets/Chapter-2/userpersona-colaborador.png)
 
 *Nota.* Arquetipo construido a partir de los hallazgos del segmento de colaboradores generales. Elaboración propia.
 
@@ -1277,7 +1296,7 @@ User Person: Carlos (Personal de Recursos Humanos)
 
 **Figura 20:** *User Journey Map de Carlos, personal de Recursos Humanos*
 
-![User Journey Map de Carlos](assets\Chapter-2\journeymap-rrhh.png)
+![User Journey Map de Carlos](assets/Chapter-2/journeymap-rrhh.png)
 
 *Nota.* Recorrido actual del personal de Recursos Humanos para gestionar información laboral. Elaboración propia.
 
@@ -1287,7 +1306,7 @@ User Person: Maria (Colaboradores generales)
 
 **Figura 21:** *User Journey Map de María, colaboradora general*
 
-![User Journey Map de María](assets\Chapter-2\journeymap-colaborador.png)
+![User Journey Map de María](assets/Chapter-2/journeymap-colaborador.png)
 
 *Nota.* Recorrido actual de una colaboradora general para consultar y gestionar su información laboral. Elaboración propia.
 
@@ -1301,7 +1320,7 @@ Empathy Mapping: Carlos (Personal de Recursos Humanos)
 
 **Figura 22:** *Empathy Map de Carlos, personal de Recursos Humanos*
 
-![Empathy Map de Carlos](assets\Chapter-2\empathymap-rrhh.png)
+![Empathy Map de Carlos](assets/Chapter-2/empathymap-rrhh.png)
 
 *Nota.* Pensamientos, necesidades y comportamientos identificados para el segmento de Recursos Humanos. Elaboración propia.
 
@@ -1311,7 +1330,7 @@ Empathy Mapping: Maria (Colaboradores generales)
 
 **Figura 23:** *Empathy Map de María, colaboradora general*
 
-![Empathy Map de María](assets\Chapter-2\empathymap-colaborador.png)
+![Empathy Map de María](assets/Chapter-2/empathymap-colaborador.png)
 
 *Nota.* Pensamientos, necesidades y comportamientos identificados para el segmento de colaboradores generales. Elaboración propia.
 
@@ -1321,31 +1340,31 @@ En esta sección se presenta el proceso de Big Picture Event Storming realizado 
 
 **Figura 24:** *Big Picture Event Storming, identificación inicial de eventos*
 
-![Big Picture Event Storming, identificación inicial de eventos](assets\Chapter-2\bigpicture-1.png)
+![Big Picture Event Storming, identificación inicial de eventos](assets/Chapter-2/bigpicture-1.png)
 
 *Nota.* Primera captura de la sesión de identificación de eventos significativos del dominio. Elaboración propia.
 
 **Figura 25:** *Big Picture Event Storming, organización de eventos*
 
-![Big Picture Event Storming, organización de eventos](assets\Chapter-2\bigpicture-2.png)
+![Big Picture Event Storming, organización de eventos](assets/Chapter-2/bigpicture-2.png)
 
 *Nota.* Organización temporal de los eventos y procesos principales del negocio. Elaboración propia.
 
 **Figura 26:** *Big Picture Event Storming, incorporación de actores y comandos*
 
-![Big Picture Event Storming, incorporación de actores y comandos](assets\Chapter-2\bigpicture-3.png)
+![Big Picture Event Storming, incorporación de actores y comandos](assets/Chapter-2/bigpicture-3.png)
 
 *Nota.* Incorporación de actores, comandos y elementos que participan en cada flujo. Elaboración propia.
 
 **Figura 27:** *Big Picture Event Storming, identificación de reglas y problemas*
 
-![Big Picture Event Storming, identificación de reglas y problemas](assets\Chapter-2\bigpicture-4.png)
+![Big Picture Event Storming, identificación de reglas y problemas](assets/Chapter-2/bigpicture-4.png)
 
 *Nota.* Identificación de políticas, reglas de negocio y puntos de atención del dominio. Elaboración propia.
 
 **Figura 28:** *Big Picture Event Storming, modelo consolidado*
 
-![Big Picture Event Storming, modelo consolidado](assets\Chapter-2\bigpicture-5.png)
+![Big Picture Event Storming, modelo consolidado](assets/Chapter-2/bigpicture-5.png)
 
 *Nota.* Versión consolidada del Big Picture Event Storming elaborado por el equipo. Elaboración propia.
 
@@ -2096,7 +2115,7 @@ En esta sección se presenta el Impact Mapping de Flowboard, utilizado para rela
 
 **Figura 29:** *Impact Mapping de Flowboard*
 
-![Impact Mapping de Flowboard](assets\Chapter-2\impactmapping.png)
+![Impact Mapping de Flowboard](assets/Chapter-2/impactmapping.png)
 
 *Nota.* Relación entre objetivos, actores, impactos y entregables del producto. Elaboración propia.
 
@@ -2106,80 +2125,80 @@ La Figura 30 presenta el Product Backlog de Flowboard, donde se organizan y prio
 
 En esta sección se presenta la lista priorizada de todo el trabajo necesario para construir la solución. Para ordenar los ítems tomamos en cuenta el valor que aportan al usuario y las dependencias entre ellos. Por ejemplo, primero van las historias relacionadas al registro de colaboradores y el orden de la organización, porque casi todos los demás procesos dependen de ellos, también consideramos a las historias relacionadas al landing page ya que nos permite hacer conocer a nuestro público los beneficios de nuestra solución. A cada user story le asignamos Story Points según la serie de Fibonacci para estimar su complejidad y así poder planificar los sprints. El backlog se gestiona en Trello y se irá actualizando durante el proyecto.
 
-| # Orden | User Story Id | Título | Descripción | Story Points (1 / 2 / 3 / 5 / 8\) |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | US52 | Sección principal con propuesta de valor | **Como** visitante, **quiero** entender en pocos segundos qué resuelve Flowboard, **para** decidir si me interesa seguir leyendo. | 2 |
-| 2 | US54 | Presentación de funcionalidades | **Como** visitante, **quiero** conocer qué hace la plataforma, **para** evaluar si cubre lo que mi organización necesita. | 2 |
-| 3 | US53 | Llamados a la acción por segmento | **Como** visitante, **quiero** acceder directamente a la vista que corresponde a mi perfil, **para** no perder tiempo navegando. | 3 |
-| 4 | US57 | Navegación accesible del sitio | **Como** visitante que usa lector de pantalla o navega con teclado, **quiero** recorrer el sitio sin obstáculos, **para** acceder a la misma información que el resto. | 3 |
-| 5 | US55 | Cambio de idioma del sitio | **Como** visitante, **quiero** leer el sitio en mi idioma, **para** comprender la propuesta sin barreras. | 3 |
-| 6 | US56 | Acceso a términos y política de privacidad | **Como** visitante, **quiero** consultar los términos del servicio y la política de privacidad, **para** conocer cómo se tratarán los datos de mi organización. | 2 |
-| 7 | SP05 | Evaluar plataformas para el despliegue de los productos digitales | **Como** Developer, **quiero** evaluar plataformas gratuitas o de bajo costo **para** desplegar el Landing Page, la Web Application y el API, para elegir la opción que se ajuste al proyecto | 1 |
-| 8 | TS06 | Despliegue de los productos digitales | **Como** Developer, **quiero** desplegar el Landing Page, la Web Application y el API en un entorno accesible, **para** que la solución pueda evaluarse en operación. | 5 |
-| 9 | SP03 | Evaluar el almacenamiento de documentos y boletas de pago | **Como** Developer, **quiero** evaluar dónde guardar los documentos del expediente y las boletas de pago, **para** asegurar que los archivos se almacenan de forma segura y sin afectar el rendimiento del API | 1 |
-| 10 | US08 | Registro de un nuevo colaborador | **Como** personal de RRHH, **quiero** registrar el perfil completo de un colaborador, **para** iniciar su ciclo de vida en la organización. | 5 |
-| 11 | US09 | Gestión del catálogo de áreas | **Como** personal de RRHH, **quiero** crear y actualizar las áreas de la organización, **para** reflejar su estructura sin depender de cambios en el sistema. | 3 |
-| 12 | US10 | Asignación de área y posición | **Como** personal de RRHH, **quiero** asignar o actualizar el área y la posición de un colaborador, **para** reflejar sus responsabilidades dentro de la organización. | 3 |
-| 13 | US11 | Asignación del jefe directo | **Como** personal de RRHH, **quiero** asignar un jefe directo a cada colaborador, **para** definir las líneas de reporte y habilitar el ruteo de aprobaciones. | 3 |
-| 14 | US14 | Actualización de datos del colaborador | **Como** personal de RRHH, **quiero** actualizar la información personal y de contacto de un colaborador, **para** mantener el registro al día. | 3 |
-| 15 | US20 | Búsqueda y filtrado de colaboradores | **Como** personal de RRHH, **quiero** buscar colaboradores por distintos criterios, **para** localizar perfiles con rapidez. | 3 |
-| 16 | US12 | Consulta del organigrama general | **Como** usuario del sistema, **quiero** visualizar el organigrama completo de la organización, **para** entender su estructura jerárquica. | 5 |
-| 17 | US13 | Consulta del organigrama por área | **Como** usuario del sistema, **quiero** visualizar el organigrama de un área específica, **para** entender cómo se organiza esa unidad. | 3 |
-| 18 | US17 | Carga de documentos del expediente | **Como** personal de RRHH, **quiero** adjuntar documentos al expediente de un colaborador, **para** mantener su legajo digital completo. | 3 |
-| 19 | US18 | Consulta del expediente documental | **Como** colaborador, **quiero** consultar y descargar los documentos de mi expediente, **para** disponer de mis contratos y constancias sin solicitarlos | 2 |
-| 20 | US15 | Cese de un colaborador | **Como** personal de RRHH, **quiero** registrar el cese de un colaborador con su motivo, **para** que su estado refleje su situación real. | 3 |
-| 21 | US16 | Reincorporación de un colaborador | **Como** personal de RRHH, **quiero** reincorporar a un colaborador cesado, **para** gestionar su retorno a la organización. | 2 |
-| 22 | US19 | Consulta del perfil laboral propio | **Como** colaborador, **quiero** visualizar mi información personal, laboral y de jerarquía, **para** verificar que mis datos estén correctos. | 2 |
-| 23 | SP01 | Investigar el formato de las marcaciones de los relojes de asistencia | **Como** Developer, **quiero** investigar en qué formato llegan las marcaciones de los relojes de asistencia más usados, **para** definir cómo el sistema las convierte en registros de asistencia | 1 |
-| 24 | US21 | Procesamiento de marcaciones | **Como** personal de RRHH, **quiero** que el sistema convierta las marcaciones en registros de asistencia, **para** disponer de información interpretada sin cálculo manual. | 5 |
-| 25 | US23 | Consulta de asistencia por colaborador | **Como** personal de RRHH, **quiero** consultar la asistencia de un colaborador en un rango de fechas, **para** revisar casos específicos. | 3 |
-| 26 | US22 | Consulta del historial de asistencia propio | **Como** colaborador, **quiero** revisar mi historial de asistencia, **para** verificar mis marcaciones y detectar discrepancias | 2 |
-| 27 | US24 | Reporte de asistencia por área | **Como** personal de RRHH, **quiero** consultar la asistencia agregada por área, **para** identificar dónde se concentran las tardanzas e inasistencias. | 3 |
-| 28 | US25 | Reporte de horas trabajadas y sobretiempo | **Como** personal de RRHH, **quiero** consultar las horas trabajadas y el sobretiempo por colaborador y por área, **para** sustentar decisiones sobre carga de trabajo. | 5 |
-| 29 | US26 | Catálogo de tipos de solicitud | **Como** personal de RRHH, **quiero** definir los tipos de solicitud y los campos que cada uno exige, **para** adaptar el sistema a los trámites de la organización. | 3 |
-| 30 | US27 | Creación de una solicitud | **Como** colaborador, **quiero** enviar una solicitud seleccionando su tipo, **para** tramitar vacaciones, licencias o permisos sin recurrir a canales informales. | 5 |
-| 31 | US29 | Ruteo de la solicitud al aprobador | **Como** personal de RRHH, **quiero** que cada solicitud se dirija automáticamente a quien corresponda, **para** que ninguna quede sin responsable asignado. | 3 |
-| 32 | US32 | Bandeja de solicitudes por atender | **Como** encargado de aprobar determinadas solicitudes, **quiero** consultar las solicitudes que me corresponde resolver, **para** priorizar mi atención. | 3 |
-| 33 | US33 | Aprobación de una solicitud | **Como** encargado de aprobar determinadas solicitudes, **quiero** aprobar una solicitud, **para** autorizar el trámite del colaborador. | 3 |
-| 34 | US34 | Rechazo con motivo obligatorio | **Como** encargado de aprobar determinadas solicitudes, **quiero** rechazar una solicitud indicando el motivo, **para** que el colaborador entienda la decisión. | 2 |
-| 35 | US30 | Seguimiento de solicitudes propias | **Como** colaborador, **quiero** consultar el estado de mis solicitudes, **para** saber en qué punto se encuentran sin preguntar a nadie. | 3 |
-| 36 | SP04 | Analizar las reglas de cálculo del saldo de vacaciones | **Como** Developer, **quiero** analizar las reglas legales **para** calcular las vacaciones en Perú, para implementar el cálculo del saldo sin errores. | 1 |
-| 37 | US41 | Cálculo del saldo de vacaciones | **Como** personal de RRHH, **quiero** mantener actualizado el saldo de vacaciones de cada colaborador, **para** eliminar el cálculo manual y las discrepancias. | 5 |
-| 38 | US28 | Validación de saldo al solicitar vacaciones | **Como** personal de RRHH, **quiero** que las solicitudes que descuentan un saldo lo validen antes de registrarse, **para** impedir que se aprueben días que el colaborador no tiene. | 3 |
-| 39 | US36 | Notificación de cambio de estado | **Como** colaborador, **quiero** recibir un aviso cuando cambia el estado de mi solicitud, **para** enterarme sin tener que revisar la plataforma. | 3 |
-| 40 | US35 | Devolución a revisión | **Como** aprobador, **quiero** devolver una solicitud al colaborador pidiéndole información adicional, **para** poder resolverla con sustento suficiente. | 3 |
-| 41 | US31 | Cancelación de una solicitud propia | **Como** colaborador, **quiero** cancelar una solicitud que aún no ha sido resuelta, **para** corregir un envío equivocado. | 2 |
-| 42 | TS03 | Respuesta de error estandarizada | **Como** Developer, **quiero** que todos los errores del API tengan la misma estructura, **para** manejarlos de forma uniforme desde el frontend. | 2 |
-| 43 | TS04 | Paginación, filtrado y ordenamiento | **Como** Developer, **quiero** que los endpoints de listado admitan paginación, filtros y ordenamiento, **para** evitar respuestas de gran volumen y sostener el rendimiento. | 3 |
-| 44 | TS01 | Documentación del API con OpenAPI | **Como** Developer, **quiero** que el API exponga su documentación bajo OpenAPI, **para** que el equipo de frontend conozca los contratos sin consultar el código. | 3 |
-| 45 | US01 | Generación automática de credenciales | **Como** personal de RRHH, **quiero** que el sistema genere las credenciales de acceso al registrar un colaborador, **para** que pueda ingresar sin un trámite adicional. | 3 |
-| 46 | US02 | Inicio de sesión | **Como** usuario del sistema, **quiero** autenticarme con mis credenciales, **para** acceder a los módulos que corresponden a mi rol. | 3 |
-| 47 | US03 | Cambio obligatorio de contraseña temporal | **Como** colaborador que ingresa por primera vez, **quiero** definir mi propia contraseña, **para** que nadie más conozca mi clave de acceso. | 3 |
-| 48 | US05 | Asignación y cambio de rol | **Como** personal de RRHH, **quiero** modificar el rol de una cuenta, **para** otorgar o retirar privilegios administrativos. | 3 |
-| 49 | US07 | Restricción de acceso por rol | **Como** organización sujeta a la Ley de Protección de Datos Personales, **queremos** que cada consulta se restrinja según el rol del solicitante, **para** impedir que un colaborador acceda a información de terceros. | 3 |
-| 50 | TS02 | Autenticación y autorización del API | **Como** Developer, **quiero** proteger los endpoints mediante token, **para** impedir el acceso no autorizado a los recursos. | 5 |
-| 51 | US04 | Cierre de sesión | **Como** usuario del sistema, **quiero** cerrar mi sesión, **para** evitar que otra persona acceda a mi información desde el mismo equipo. | 2 |
-| 52 | US06 | Restablecimiento de contraseña | **Como** personal de RRHH, **quiero** restablecer la contraseña de un colaborador, **para** devolverle el acceso cuando la ha olvidado. | 2 |
-| 53 | US37 | Catálogo de beneficios | **Como** personal de RRHH, **quiero** definir los tipos de beneficio que otorga la organización, **para** administrarlos de forma uniforme. | 3 |
-| 54 | US38 | Asignación de beneficios | **Como** personal de RRHH, **quiero** asignar beneficios a un colaborador o a un área completa, **para** registrar a quién le corresponde cada incentivo. | 3 |
-| 55 | US39 | Registro de entrega de beneficio | **Como** personal de RRHH, **quiero** registrar la entrega efectiva de un beneficio, **para** llevar control de lo que ya se otorgó. | 2 |
-| 56 | US40 | Consulta de beneficios propios | **Como** colaborador, **quiero** ver en un solo lugar los beneficios que me corresponden, **para** saber a qué tengo derecho sin preguntar. | 3 |
-| 57 | US42 | Ajuste manual del saldo de vacaciones | **Como** personal de RRHH, **quiero** ajustar el saldo de vacaciones de un colaborador registrando el motivo, **para** corregir casos que el cálculo automático no contempla | 3 |
-| 58 | US43 | Carga de boletas de pago | **Como** personal de RRHH, **quiero** cargar las boletas de pago de un período, **para** ponerlas a disposición de los colaboradores. | 3 |
-| 59 | US44 | Consulta de boletas propias | **Como** colaborador, **quiero** consultar y descargar mis boletas de pago filtrando por período, **para** disponer de mis comprobantes cuando los necesito. | 3 |
-| 60 | US45 | Control del estado de pago | **Como** personal de RRHH, **quiero** registrar y actualizar el estado de pago de cada boleta, **para** saber qué depósitos siguen pendientes. | 3 |
-| 61 | US46 | Reporte de pagos por área y período | **Como** personal de RRHH, **quiero** consultar el estado de los pagos filtrando por área y período, **para** identificar rápidamente los depósitos pendientes. | 3 |
-| 62 | SP02 | Investigar el envío de mediciones desde dispositivos ambientales | **Como** Developer, **quiero** investigar cómo los dispositivos de medición ambiental envían sus datos al API, **para** elegir la forma de recibirlos antes de implementar los indicadores | 1 |
-| 63 | US47 | Registro de espacios de trabajo | **Como** personal de RRHH, **quiero** registrar los espacios y oficinas de la organización, **para** asociar sus mediciones ambientales. | 2 |
-| 64 | US48 | Registro y asociación de dispositivos ambientales | **Como** personal de RRHH, **quiero** registrar y asociar dispositivos de medición a un espacio de trabajo, **para** comenzar a capturar los datos ambientales de la oficina. | 3 |
-| 65 | US49 | Definición de umbrales por métrica | **Como** personal de RRHH, **quiero** definir los rangos de cada métrica ambiental, **para** que el sistema clasifique las lecturas según criterios propios de la organización. | 3 |
-| 66 | US50 | Consulta de indicadores ambientales | **Como** personal de RRHH, **quiero** consultar el estado ambiental de un espacio, **para** detectar condiciones que afecten a los colaboradores. | 5 |
-| 67 | US51 | Histórico y tendencia por métrica | **Como** personal de RRHH, **quiero** revisar la evolución de una métrica ambiental en el tiempo, **para** distinguir un episodio puntual de un problema persistente. | 3 |
-| 68 | TS05 | Internacionalización de los mensajes del API | **Como** Developer, **quiero** que los mensajes del API respeten el idioma solicitado, **para** que la interfaz los presente en el idioma del usuario. | 3 |
+| # Orden | User Story Id | Título | Descripción | Story Points (1 / 2 / 3 / 5 / 8\) | Sprint |
+| :---- | :---- | :---- | :---- | :---- | :----: |
+| 1 | US52 | Sección principal con propuesta de valor | **Como** visitante, **quiero** entender en pocos segundos qué resuelve Flowboard, **para** decidir si me interesa seguir leyendo. | 2 | Sprint 1 |
+| 2 | US54 | Presentación de funcionalidades | **Como** visitante, **quiero** conocer qué hace la plataforma, **para** evaluar si cubre lo que mi organización necesita. | 2 | Sprint 1 |
+| 3 | US53 | Llamados a la acción por segmento | **Como** visitante, **quiero** acceder directamente a la vista que corresponde a mi perfil, **para** no perder tiempo navegando. | 3 | Sprint 1 |
+| 4 | US57 | Navegación accesible del sitio | **Como** visitante que usa lector de pantalla o navega con teclado, **quiero** recorrer el sitio sin obstáculos, **para** acceder a la misma información que el resto. | 3 | Sprint 1 |
+| 5 | US55 | Cambio de idioma del sitio | **Como** visitante, **quiero** leer el sitio en mi idioma, **para** comprender la propuesta sin barreras. | 3 | Sprint 1 |
+| 6 | US56 | Acceso a términos y política de privacidad | **Como** visitante, **quiero** consultar los términos del servicio y la política de privacidad, **para** conocer cómo se tratarán los datos de mi organización. | 2 | Sprint 1 |
+| 7 | SP05 | Evaluar plataformas para el despliegue de los productos digitales | **Como** Developer, **quiero** evaluar plataformas gratuitas o de bajo costo **para** desplegar el Landing Page, la Web Application y el API, para elegir la opción que se ajuste al proyecto | 1 | Sprint 1 |
+| 8 | TS06 | Despliegue de los productos digitales | **Como** Developer, **quiero** desplegar el Landing Page, la Web Application y el API en un entorno accesible, **para** que la solución pueda evaluarse en operación. | 5 | Sprint 1 |
+| 9 | SP03 | Evaluar el almacenamiento de documentos y boletas de pago | **Como** Developer, **quiero** evaluar dónde guardar los documentos del expediente y las boletas de pago, **para** asegurar que los archivos se almacenan de forma segura y sin afectar el rendimiento del API | 1 | Sprint 1 |
+| 10 | US08 | Registro de un nuevo colaborador | **Como** personal de RRHH, **quiero** registrar el perfil completo de un colaborador, **para** iniciar su ciclo de vida en la organización. | 5 | Sprint 1 |
+| 11 | US09 | Gestión del catálogo de áreas | **Como** personal de RRHH, **quiero** crear y actualizar las áreas de la organización, **para** reflejar su estructura sin depender de cambios en el sistema. | 3 | Sprint 1 |
+| 12 | US10 | Asignación de área y posición | **Como** personal de RRHH, **quiero** asignar o actualizar el área y la posición de un colaborador, **para** reflejar sus responsabilidades dentro de la organización. | 3 | Sprint 1 |
+| 13 | US11 | Asignación del jefe directo | **Como** personal de RRHH, **quiero** asignar un jefe directo a cada colaborador, **para** definir las líneas de reporte y habilitar el ruteo de aprobaciones. | 3 | Sprint 1 |
+| 14 | US14 | Actualización de datos del colaborador | **Como** personal de RRHH, **quiero** actualizar la información personal y de contacto de un colaborador, **para** mantener el registro al día. | 3 | Sprint 1 |
+| 15 | US20 | Búsqueda y filtrado de colaboradores | **Como** personal de RRHH, **quiero** buscar colaboradores por distintos criterios, **para** localizar perfiles con rapidez. | 3 | Sprint 1 |
+| 16 | US12 | Consulta del organigrama general | **Como** usuario del sistema, **quiero** visualizar el organigrama completo de la organización, **para** entender su estructura jerárquica. | 5 | Sprint 1 |
+| 17 | US13 | Consulta del organigrama por área | **Como** usuario del sistema, **quiero** visualizar el organigrama de un área específica, **para** entender cómo se organiza esa unidad. | 3 | Sprint 1 |
+| 18 | US17 | Carga de documentos del expediente | **Como** personal de RRHH, **quiero** adjuntar documentos al expediente de un colaborador, **para** mantener su legajo digital completo. | 3 | Sprint 1 |
+| 19 | US18 | Consulta del expediente documental | **Como** colaborador, **quiero** consultar y descargar los documentos de mi expediente, **para** disponer de mis contratos y constancias sin solicitarlos | 2 | Sprint 1 |
+| 20 | US15 | Cese de un colaborador | **Como** personal de RRHH, **quiero** registrar el cese de un colaborador con su motivo, **para** que su estado refleje su situación real. | 3 | Sprint 1 |
+| 21 | US16 | Reincorporación de un colaborador | **Como** personal de RRHH, **quiero** reincorporar a un colaborador cesado, **para** gestionar su retorno a la organización. | 2 | Sprint 1 |
+| 22 | US19 | Consulta del perfil laboral propio | **Como** colaborador, **quiero** visualizar mi información personal, laboral y de jerarquía, **para** verificar que mis datos estén correctos. | 2 | Sprint 1 |
+| 23 | SP01 | Investigar el formato de las marcaciones de los relojes de asistencia | **Como** Developer, **quiero** investigar en qué formato llegan las marcaciones de los relojes de asistencia más usados, **para** definir cómo el sistema las convierte en registros de asistencia | 1 | Sprint 1 |
+| 24 | US21 | Procesamiento de marcaciones | **Como** personal de RRHH, **quiero** que el sistema convierta las marcaciones en registros de asistencia, **para** disponer de información interpretada sin cálculo manual. | 5 | Sprint 1 |
+| 25 | US23 | Consulta de asistencia por colaborador | **Como** personal de RRHH, **quiero** consultar la asistencia de un colaborador en un rango de fechas, **para** revisar casos específicos. | 3 | Sprint 1 |
+| 26 | US22 | Consulta del historial de asistencia propio | **Como** colaborador, **quiero** revisar mi historial de asistencia, **para** verificar mis marcaciones y detectar discrepancias | 2 | Sprint 1 |
+| 27 | US24 | Reporte de asistencia por área | **Como** personal de RRHH, **quiero** consultar la asistencia agregada por área, **para** identificar dónde se concentran las tardanzas e inasistencias. | 3 | Sprint 1 |
+| 28 | US25 | Reporte de horas trabajadas y sobretiempo | **Como** personal de RRHH, **quiero** consultar las horas trabajadas y el sobretiempo por colaborador y por área, **para** sustentar decisiones sobre carga de trabajo. | 5 | Sprint 1 |
+| 29 | US26 | Catálogo de tipos de solicitud | **Como** personal de RRHH, **quiero** definir los tipos de solicitud y los campos que cada uno exige, **para** adaptar el sistema a los trámites de la organización. | 3 | Sprint 1 |
+| 30 | US27 | Creación de una solicitud | **Como** colaborador, **quiero** enviar una solicitud seleccionando su tipo, **para** tramitar vacaciones, licencias o permisos sin recurrir a canales informales. | 5 | Sprint 1 |
+| 31 | US29 | Ruteo de la solicitud al aprobador | **Como** personal de RRHH, **quiero** que cada solicitud se dirija automáticamente a quien corresponda, **para** que ninguna quede sin responsable asignado. | 3 | Sprint 1 |
+| 32 | US32 | Bandeja de solicitudes por atender | **Como** encargado de aprobar determinadas solicitudes, **quiero** consultar las solicitudes que me corresponde resolver, **para** priorizar mi atención. | 3 | Sprint 1 |
+| 33 | US33 | Aprobación de una solicitud | **Como** encargado de aprobar determinadas solicitudes, **quiero** aprobar una solicitud, **para** autorizar el trámite del colaborador. | 3 | Sprint 1 |
+| 34 | US34 | Rechazo con motivo obligatorio | **Como** encargado de aprobar determinadas solicitudes, **quiero** rechazar una solicitud indicando el motivo, **para** que el colaborador entienda la decisión. | 2 | Sprint 1 |
+| 35 | US30 | Seguimiento de solicitudes propias | **Como** colaborador, **quiero** consultar el estado de mis solicitudes, **para** saber en qué punto se encuentran sin preguntar a nadie. | 3 | Sprint 1 |
+| 36 | SP04 | Analizar las reglas de cálculo del saldo de vacaciones | **Como** Developer, **quiero** analizar las reglas legales **para** calcular las vacaciones en Perú, para implementar el cálculo del saldo sin errores. | 1 | Sprint 1 |
+| 37 | US41 | Cálculo del saldo de vacaciones | **Como** personal de RRHH, **quiero** mantener actualizado el saldo de vacaciones de cada colaborador, **para** eliminar el cálculo manual y las discrepancias. | 5 | Sprint 1 |
+| 38 | US28 | Validación de saldo al solicitar vacaciones | **Como** personal de RRHH, **quiero** que las solicitudes que descuentan un saldo lo validen antes de registrarse, **para** impedir que se aprueben días que el colaborador no tiene. | 3 | Sprint 1 |
+| 39 | US36 | Notificación de cambio de estado | **Como** colaborador, **quiero** recibir un aviso cuando cambia el estado de mi solicitud, **para** enterarme sin tener que revisar la plataforma. | 3 | Sprint 3 |
+| 40 | US35 | Devolución a revisión | **Como** aprobador, **quiero** devolver una solicitud al colaborador pidiéndole información adicional, **para** poder resolverla con sustento suficiente. | 3 | Sprint 1 |
+| 41 | US31 | Cancelación de una solicitud propia | **Como** colaborador, **quiero** cancelar una solicitud que aún no ha sido resuelta, **para** corregir un envío equivocado. | 2 | Sprint 1 |
+| 42 | TS03 | Respuesta de error estandarizada | **Como** Developer, **quiero** que todos los errores del API tengan la misma estructura, **para** manejarlos de forma uniforme desde el frontend. | 2 | Sprint 1 |
+| 43 | TS04 | Paginación, filtrado y ordenamiento | **Como** Developer, **quiero** que los endpoints de listado admitan paginación, filtros y ordenamiento, **para** evitar respuestas de gran volumen y sostener el rendimiento. | 3 | Sprint 2 |
+| 44 | TS01 | Documentación del API con OpenAPI | **Como** Developer, **quiero** que el API exponga su documentación bajo OpenAPI, **para** que el equipo de frontend conozca los contratos sin consultar el código. | 3 | Sprint 1 |
+| 45 | US01 | Generación automática de credenciales | **Como** personal de RRHH, **quiero** que el sistema genere las credenciales de acceso al registrar un colaborador, **para** que pueda ingresar sin un trámite adicional. | 3 | Sprint 2 |
+| 46 | US02 | Inicio de sesión | **Como** usuario del sistema, **quiero** autenticarme con mis credenciales, **para** acceder a los módulos que corresponden a mi rol. | 3 | Sprint 2 |
+| 47 | US03 | Cambio obligatorio de contraseña temporal | **Como** colaborador que ingresa por primera vez, **quiero** definir mi propia contraseña, **para** que nadie más conozca mi clave de acceso. | 3 | Sprint 2 |
+| 48 | US05 | Asignación y cambio de rol | **Como** personal de RRHH, **quiero** modificar el rol de una cuenta, **para** otorgar o retirar privilegios administrativos. | 3 | Sprint 2 |
+| 49 | US07 | Restricción de acceso por rol | **Como** organización sujeta a la Ley de Protección de Datos Personales, **queremos** que cada consulta se restrinja según el rol del solicitante, **para** impedir que un colaborador acceda a información de terceros. | 3 | Sprint 2 |
+| 50 | TS02 | Autenticación y autorización del API | **Como** Developer, **quiero** proteger los endpoints mediante token, **para** impedir el acceso no autorizado a los recursos. | 5 | Sprint 2 |
+| 51 | US04 | Cierre de sesión | **Como** usuario del sistema, **quiero** cerrar mi sesión, **para** evitar que otra persona acceda a mi información desde el mismo equipo. | 2 | Sprint 2 |
+| 52 | US06 | Restablecimiento de contraseña | **Como** personal de RRHH, **quiero** restablecer la contraseña de un colaborador, **para** devolverle el acceso cuando la ha olvidado. | 2 | Sprint 2 |
+| 53 | US37 | Catálogo de beneficios | **Como** personal de RRHH, **quiero** definir los tipos de beneficio que otorga la organización, **para** administrarlos de forma uniforme. | 3 | Sprint 1 |
+| 54 | US38 | Asignación de beneficios | **Como** personal de RRHH, **quiero** asignar beneficios a un colaborador o a un área completa, **para** registrar a quién le corresponde cada incentivo. | 3 | Sprint 1 |
+| 55 | US39 | Registro de entrega de beneficio | **Como** personal de RRHH, **quiero** registrar la entrega efectiva de un beneficio, **para** llevar control de lo que ya se otorgó. | 2 | Sprint 1 |
+| 56 | US40 | Consulta de beneficios propios | **Como** colaborador, **quiero** ver en un solo lugar los beneficios que me corresponden, **para** saber a qué tengo derecho sin preguntar. | 3 | Sprint 1 |
+| 57 | US42 | Ajuste manual del saldo de vacaciones | **Como** personal de RRHH, **quiero** ajustar el saldo de vacaciones de un colaborador registrando el motivo, **para** corregir casos que el cálculo automático no contempla | 3 | Sprint 1 |
+| 58 | US43 | Carga de boletas de pago | **Como** personal de RRHH, **quiero** cargar las boletas de pago de un período, **para** ponerlas a disposición de los colaboradores. | 3 | Sprint 1 |
+| 59 | US44 | Consulta de boletas propias | **Como** colaborador, **quiero** consultar y descargar mis boletas de pago filtrando por período, **para** disponer de mis comprobantes cuando los necesito. | 3 | Sprint 1 |
+| 60 | US45 | Control del estado de pago | **Como** personal de RRHH, **quiero** registrar y actualizar el estado de pago de cada boleta, **para** saber qué depósitos siguen pendientes. | 3 | Sprint 1 |
+| 61 | US46 | Reporte de pagos por área y período | **Como** personal de RRHH, **quiero** consultar el estado de los pagos filtrando por área y período, **para** identificar rápidamente los depósitos pendientes. | 3 | Sprint 1 |
+| 62 | SP02 | Investigar el envío de mediciones desde dispositivos ambientales | **Como** Developer, **quiero** investigar cómo los dispositivos de medición ambiental envían sus datos al API, **para** elegir la forma de recibirlos antes de implementar los indicadores | 1 | Sprint 1 |
+| 63 | US47 | Registro de espacios de trabajo | **Como** personal de RRHH, **quiero** registrar los espacios y oficinas de la organización, **para** asociar sus mediciones ambientales. | 2 | Sprint 1 |
+| 64 | US48 | Registro y asociación de dispositivos ambientales | **Como** personal de RRHH, **quiero** registrar y asociar dispositivos de medición a un espacio de trabajo, **para** comenzar a capturar los datos ambientales de la oficina. | 3 | Sprint 1 |
+| 65 | US49 | Definición de umbrales por métrica | **Como** personal de RRHH, **quiero** definir los rangos de cada métrica ambiental, **para** que el sistema clasifique las lecturas según criterios propios de la organización. | 3 | Sprint 1 |
+| 66 | US50 | Consulta de indicadores ambientales | **Como** personal de RRHH, **quiero** consultar el estado ambiental de un espacio, **para** detectar condiciones que afecten a los colaboradores. | 5 | Sprint 1 |
+| 67 | US51 | Histórico y tendencia por métrica | **Como** personal de RRHH, **quiero** revisar la evolución de una métrica ambiental en el tiempo, **para** distinguir un episodio puntual de un problema persistente. | 3 | Sprint 1 |
+| 68 | TS05 | Internacionalización de los mensajes del API | **Como** Developer, **quiero** que los mensajes del API respeten el idioma solicitado, **para** que la interfaz los presente en el idioma del usuario. | 3 | Sprint 1 |
 
 **Figura 30:** *Product Backlog de Flowboard*
 
-![Product Backlog de Flowboard](assets\Chapter-2\trello-productbacklog.png)
+![Product Backlog de Flowboard](assets/Chapter-2/trello-productbacklog.png)
 
 *Nota.* User Stories priorizadas para el desarrollo de Flowboard. Elaboración propia.
 
@@ -2219,7 +2238,7 @@ Como flujo de incorporación de personal, este escenario gobierna el alta inicia
 
 **Figura 31:** *Domain Message Flow Modeling: creación de colaborador y credenciales*
 
-![Domain Message Flow Modeling: creación de colaborador y credenciales](assets\Chapter-2\creacion-generacion-credenciales.png)
+![Domain Message Flow Modeling: creación de colaborador y credenciales](assets/Chapter-2/creacion-generacion-credenciales.png)
 
 *Nota.* Flujo de mensajes entre Workspace e IAM durante el alta de un colaborador. Elaboración propia.
 
@@ -2229,7 +2248,7 @@ Como proceso central de gestión de trámites, este escenario rige la creación 
 
 **Figura 32:** *Domain Message Flow Modeling: solicitud y aprobación de vacaciones*
 
-![Domain Message Flow Modeling: solicitud y aprobación de vacaciones](assets\Chapter-2\solicitud-aprobacion-vacaciones.png)
+![Domain Message Flow Modeling: solicitud y aprobación de vacaciones](assets/Chapter-2/solicitud-aprobacion-vacaciones.png)
 
 *Nota.* Coordinación entre Request, Benefits y Workspace para resolver una solicitud. Elaboración propia.
 
@@ -2239,7 +2258,7 @@ Como núcleo de soporte operativo de control de tiempo, este escenario gestiona 
 
 **Figura 33:** *Domain Message Flow Modeling: registro y procesamiento de asistencia*
 
-![Domain Message Flow Modeling: registro y procesamiento de asistencia](assets\Chapter-2\registro-procesamiento-asistencia.png)
+![Domain Message Flow Modeling: registro y procesamiento de asistencia](assets/Chapter-2/registro-procesamiento-asistencia.png)
 
 *Nota.* Transformación de marcaciones en registros diarios de asistencia. Elaboración propia.
 
@@ -2249,7 +2268,7 @@ Como mecanismo de repositorio seguro, este escenario coordina la centralización
 
 **Figura 34:** *Domain Message Flow Modeling: carga y consulta de boletas*
 
-![Domain Message Flow Modeling: carga y consulta de boletas](assets\Chapter-2\carga-consultas-pago.png)
+![Domain Message Flow Modeling: carga y consulta de boletas](assets/Chapter-2/carga-consultas-pago.png)
 
 *Nota.* Flujo de almacenamiento y consulta protegida de boletas de pago. Elaboración propia.
 
@@ -2259,7 +2278,7 @@ Como proceso preventivo de soporte, este escenario abarca la captura continua de
 
 **Figura 35:** *Domain Message Flow Modeling: monitoreo ambiental*
 
-![Domain Message Flow Modeling: monitoreo ambiental](assets\Chapter-2\monitoreo-salud.png)
+![Domain Message Flow Modeling: monitoreo ambiental](assets/Chapter-2/monitoreo-salud.png)
 
 *Nota.* Captura de variables ambientales y emisión de alertas del contexto Wellbeing. Elaboración propia.
 
@@ -2269,7 +2288,7 @@ Como protocolo de seguridad ante la salida de un empleado, este escenario coordi
 
 **Figura 36:** *Domain Message Flow Modeling: cese e inhabilitación de acceso*
 
-![Domain Message Flow Modeling: cese e inhabilitación de acceso](assets\Chapter-2\cese-colaborador-inhabilitacion.png)
+![Domain Message Flow Modeling: cese e inhabilitación de acceso](assets/Chapter-2/cese-colaborador-inhabilitacion.png)
 
 *Nota.* Evento de cese y revocación de acceso entre Workspace e IAM. Elaboración propia.
 
@@ -2285,7 +2304,7 @@ Como subdominio de soporte genérico, este contexto administra de manera central
 
 **Figura 37:** *Bounded Context Canvas: IAM*
 
-![Bounded Context Canvas: IAM](assets\Chapter-2\boundedcontext-iam.png)
+![Bounded Context Canvas: IAM](assets/Chapter-2/boundedcontext-iam.png)
 
 *Nota.* Canvas estratégico del bounded context IAM. Elaboración propia.
 
@@ -2295,7 +2314,7 @@ Como núcleo principal (Core Domain) del ecosistema, este contexto gobierna el c
 
 **Figura 38:** *Bounded Context Canvas: Workspace*
 
-![Bounded Context Canvas: Workspace](assets\Chapter-2\boundedcontext-workspace.png)
+![Bounded Context Canvas: Workspace](assets/Chapter-2/boundedcontext-workspace.png)
 
 *Nota.* Canvas estratégico del bounded context Workspace. Elaboración propia.
 
@@ -2305,7 +2324,7 @@ Como núcleo operativo de trámites (*Core Domain*), este contexto administra de
 
 **Figura 39:** *Bounded Context Canvas: Request*
 
-![Bounded Context Canvas: Request](assets\Chapter-2\boundedcontext-request.png)
+![Bounded Context Canvas: Request](assets/Chapter-2/boundedcontext-request.png)
 
 *Nota.* Canvas estratégico del bounded context Request. Elaboración propia.
 
@@ -2315,7 +2334,7 @@ Como subdominio de soporte especializado, este contexto controla de manera autom
 
 **Figura 40:** *Bounded Context Canvas: Benefits*
 
-![Bounded Context Canvas: Benefits](assets\Chapter-2\boundedcontext-benefits.png)
+![Bounded Context Canvas: Benefits](assets/Chapter-2/boundedcontext-benefits.png)
 
 *Nota.* Canvas estratégico del bounded context Benefits. Elaboración propia.
 
@@ -2325,7 +2344,7 @@ Como subdominio de soporte operativo, este contexto se encarga de recibir las ma
 
 **Figura 41:** *Bounded Context Canvas: Attendance*
 
-![Bounded Context Canvas: Attendance](assets\Chapter-2\boundedcontext-attendance.png)
+![Bounded Context Canvas: Attendance](assets/Chapter-2/boundedcontext-attendance.png)
 
 *Nota.* Canvas estratégico del bounded context Attendance. Elaboración propia.
 
@@ -2335,7 +2354,7 @@ Como repositorio seguro de soporte, este contexto actúa como un espacio central
 
 **Figura 42:** *Bounded Context Canvas: Payroll*
 
-![Bounded Context Canvas: Payroll](assets\Chapter-2\boundedcontext-payroll.png)
+![Bounded Context Canvas: Payroll](assets/Chapter-2/boundedcontext-payroll.png)
 
 *Nota.* Canvas estratégico del bounded context Payroll. Elaboración propia.
 
@@ -2345,7 +2364,7 @@ Como subdominio de soporte enfocado en el clima laboral físico, este contexto r
 
 **Figura 43:** *Bounded Context Canvas: Wellbeing*
 
-![Bounded Context Canvas: Wellbeing](assets\Chapter-2\boundedcontext-wellbeing.png)
+![Bounded Context Canvas: Wellbeing](assets/Chapter-2/boundedcontext-wellbeing.png)
 
 *Nota.* Canvas estratégico del bounded context Wellbeing. Elaboración propia.
 
@@ -2379,7 +2398,7 @@ Con esas decisiones, las relaciones del context map quedan así:
 
 **Figura 44:** *Context Mapping de Flowboard*
 
-![Context Mapping de Flowboard](assets\Chapter-2\contextmapping.png)
+![Context Mapping de Flowboard](assets/Chapter-2/contextmapping.png)
 
 *Nota.* Relaciones, integraciones y límites entre los bounded contexts de Flowboard. Elaboración propia.
 Enlace de la figura: https://drive.google.com/file/d/1ktD7dv_auK9fwaGuWSyiViH8veNReKWw/view?usp=sharing 
@@ -2394,7 +2413,7 @@ El diagrama de contexto muestra a Flowboard como un solo sistema y su relación 
 
 **Figura 45:** *Diagrama de contexto de Flowboard*
 
-![Diagrama de contexto de Flowboard](assets\Chapter-2\context-diagram.png)
+![Diagrama de contexto de Flowboard](assets/Chapter-2/context-diagram.png)
 
 *Nota.* Actores, sistema principal y sistemas externos que interactúan con Flowboard. Elaboración propia.
 
@@ -2406,7 +2425,7 @@ El diagrama de contenedores muestra las partes que conforman Flowboard y las tec
 
 **Figura 46:** *Diagrama de contenedores de Flowboard*
 
-![Diagrama de contenedores de Flowboard](assets\Chapter-2\container-level-diagrams.png)
+![Diagrama de contenedores de Flowboard](assets/Chapter-2/container-level-diagrams.png)
 
 *Nota.* Contenedores de software, tecnologías utilizadas y relaciones de comunicación de Flowboard. Elaboración propia.
 
@@ -2419,7 +2438,7 @@ El diagrama tiene cinco nodos. El primero es el dispositivo Android del colabora
 
 **Figura 47:** *Deployment Diagram de Flowboard*
 
-![Deployment Diagram de Flowboard](assets\Chapter-2\deploymentdiagram.png)
+![Deployment Diagram de Flowboard](assets/Chapter-2/deploymentdiagram.png)
 
 *Nota.* Infraestructura de producción, componentes desplegados y protocolos de comunicación de Flowboard. Elaboración propia.
 
@@ -2548,7 +2567,7 @@ En esta sección se presenta el diagrama de clases UML correspondiente al Domain
 
 **Figura 49:** *Domain Layer Class Diagram del bounded context IAM*
 
-![Domain Layer Class Diagram del bounded context IAM](assets\Chapter-2\domainlayerdiagram-iam.png)
+![Domain Layer Class Diagram del bounded context IAM](assets/Chapter-2/domainlayerdiagram-iam.png)
 
 *Nota.* Agregados, entidades y objetos de valor del dominio IAM. Elaboración propia.
 Enlace de la figura: https://drive.google.com/file/d/1J62k1rAa5mILgF6E-m6QOc13bLvpoAYJ/view?usp=sharing
@@ -2567,7 +2586,7 @@ En esta sección se presenta el diagrama de base de datos para la persistencia c
 
 **Figura 50:** *Database Design Diagram del bounded context IAM*
 
-![Database Design Diagram del bounded context IAM](assets\Chapter-2\domaindatabase-iam.png)
+![Database Design Diagram del bounded context IAM](assets/Chapter-2/domaindatabase-iam.png)
 
 *Nota.* Tablas y relaciones de persistencia del bounded context IAM. Elaboración propia.
 Enlace de la figura: https://drive.google.com/file/d/1Pa3Ak4XGjTBNyrgEEYFkQsJQbhgfV5oD/view?usp=sharing
@@ -2669,7 +2688,7 @@ En esta sección se presenta el Component Diagram correspondiente al bounded con
 
 **Figura 51:** *Component Diagram del bounded context Workspace*
 
-![Component Diagram del bounded context Workspace](assets\Chapter-2\ComponentDiagram-workspace.png)
+![Component Diagram del bounded context Workspace](assets/Chapter-2/ComponentDiagram-workspace.png)
 
 *Nota.* Componentes responsables de la gestión de colaboradores y estructura organizacional. Elaboración propia.
 Enlace de la figura: https://drive.google.com/file/d/1snu8Q_Bu7WsscwNjeOy5MF9ciJHw9bFP/view?usp=sharing
@@ -2694,7 +2713,7 @@ En esta sección se presenta el diagrama de clases UML correspondiente al Domain
 
 **Figura 52:** *Domain Layer Class Diagram del bounded context Workspace*
 
-![Domain Layer Class Diagram del bounded context Workspace](assets\Chapter-2\domainlayerdiagram-workspace.png)
+![Domain Layer Class Diagram del bounded context Workspace](assets/Chapter-2/domainlayerdiagram-workspace.png)
 
 *Nota.* Modelo de dominio para colaboradores, áreas, puestos y documentos. Elaboración propia.
 
@@ -2718,7 +2737,7 @@ En esta sección se presenta el Database Design Diagram correspondiente al bound
 
 **Figura 53:** *Database Design Diagram del bounded context Workspace*
 
-![Database Design Diagram del bounded context Workspace](assets\Chapter-2\databasedesigndiagram.png)
+![Database Design Diagram del bounded context Workspace](assets/Chapter-2/databasedesigndiagram.png)
 
 *Nota.* Tablas y relaciones de persistencia del bounded context Workspace. Elaboración propia.
 
@@ -2812,7 +2831,7 @@ En esta sección se presenta el Component Diagram correspondiente al bounded con
 
 **Figura 54:** *Component Diagram del bounded context Attendance*
 
-![Component Diagram del bounded context Attendance](assets\Chapter-2\componentdiagram-attendance.png)
+![Component Diagram del bounded context Attendance](assets/Chapter-2/componentdiagram-attendance.png)
 
 *Nota.* Componentes responsables del registro y procesamiento de asistencia. Elaboración propia.
 
@@ -2839,7 +2858,7 @@ En esta sección se presenta el diagrama de clases UML correspondiente al Domain
 
 **Figura 55:** *Domain Layer Class Diagram del bounded context Attendance*
 
-![Domain Layer Class Diagram del bounded context Attendance](assets\Chapter-2\domainlayerdiagram-attendance.png)
+![Domain Layer Class Diagram del bounded context Attendance](assets/Chapter-2/domainlayerdiagram-attendance.png)
 
 *Nota.* Modelo de dominio para marcaciones, registros diarios y justificaciones. Elaboración propia.
 
@@ -2861,7 +2880,7 @@ En esta sección se presenta el Database Design Diagram correspondiente al bound
 
 **Figura 56:** *Database Design Diagram del bounded context Attendance*
 
-![Database Design Diagram del bounded context Attendance](assets\Chapter-2\databasedesogm-attendance.png)
+![Database Design Diagram del bounded context Attendance](assets/Chapter-2/databasedesogm-attendance.png)
 
 *Nota.* Tablas y relaciones de persistencia del bounded context Attendance. Elaboración propia.
 
@@ -2963,7 +2982,7 @@ En esta sección se presenta el Component Diagram correspondiente al bounded con
 
 **Figura 57:** *Component Diagram del bounded context Request*
 
-![Component Diagram del bounded context Request](assets\Chapter-2\componentdiagram-request.png)
+![Component Diagram del bounded context Request](assets/Chapter-2/componentdiagram-request.png)
 
 *Nota.* Componentes responsables del ciclo de vida y aprobación de solicitudes. Elaboración propia.
 
@@ -2993,7 +3012,7 @@ En esta sección se presenta el diagrama de clases UML correspondiente al Domain
 
 **Figura 58:** *Domain Layer Class Diagram del bounded context Request*
 
-![Domain Layer Class Diagram del bounded context Request](assets\Chapter-2\domainlayerdiagram-request.png)
+![Domain Layer Class Diagram del bounded context Request](assets/Chapter-2/domainlayerdiagram-request.png)
 
 *Nota.* Modelo de dominio para solicitudes y reglas de aprobación. Elaboración propia.
 
@@ -3019,7 +3038,7 @@ En esta sección se presenta el Database Design Diagram correspondiente al bound
 
 **Figura 59:** *Database Design Diagram del bounded context Request*
 
-![Database Design Diagram del bounded context Request](assets\Chapter-2\databasedesigndiagram-request.png)
+![Database Design Diagram del bounded context Request](assets/Chapter-2/databasedesigndiagram-request.png)
 
 *Nota.* Tablas y relaciones de persistencia del bounded context Request. Elaboración propia.
 
@@ -3123,7 +3142,7 @@ En esta sección se presenta el Component Diagram correspondiente al bounded con
 
 **Figura 60:** *Component Diagram del bounded context Benefits*
 
-![Component Diagram del bounded context Benefits](assets\Chapter-2\componentdiagram-benefits.png)
+![Component Diagram del bounded context Benefits](assets/Chapter-2/componentdiagram-benefits.png)
 
 *Nota.* Componentes responsables de beneficios y saldos de vacaciones. Elaboración propia.
 
@@ -3149,7 +3168,7 @@ En esta sección se presenta el diagrama de clases UML correspondiente al Domain
 
 **Figura 61:** *Domain Layer Class Diagram del bounded context Benefits*
 
-![Domain Layer Class Diagram del bounded context Benefits](assets\Chapter-2\domainlayerdiagram-benefits.png)
+![Domain Layer Class Diagram del bounded context Benefits](assets/Chapter-2/domainlayerdiagram-benefits.png)
 
 *Nota.* Modelo de dominio para beneficios y saldos vacacionales. Elaboración propia.
 
@@ -3173,7 +3192,7 @@ En esta sección se presenta el Database Design Diagram correspondiente al bound
 
 **Figura 62:** *Database Design Diagram del bounded context Benefits*
 
-![Database Design Diagram del bounded context Benefits](assets\Chapter-2\databasedesigndiagram-benefits.png)
+![Database Design Diagram del bounded context Benefits](assets/Chapter-2/databasedesigndiagram-benefits.png)
 
 *Nota.* Tablas y relaciones de persistencia del bounded context Benefits. Elaboración propia.
 
@@ -3264,7 +3283,7 @@ En esta sección se presenta el Component Diagram correspondiente al bounded con
 
 **Figura 63:** *Component Diagram del bounded context Payroll*
 
-![Component Diagram del bounded context Payroll](assets\Chapter-2\componentdiagram-payroll.png)
+![Component Diagram del bounded context Payroll](assets/Chapter-2/componentdiagram-payroll.png)
 
 *Nota.* Componentes responsables de boletas y estados de pago. Elaboración propia.
 
@@ -3286,7 +3305,7 @@ En esta sección se presenta el diagrama de clases UML correspondiente al Domain
 
 **Figura 64:** *Domain Layer Class Diagram del bounded context Payroll*
 
-![Domain Layer Class Diagram del bounded context Payroll](assets\Chapter-2\domainlayerdiagram-payroll.png)
+![Domain Layer Class Diagram del bounded context Payroll](assets/Chapter-2/domainlayerdiagram-payroll.png)
 
 *Nota.* Modelo de dominio para periodos, boletas y pagos. Elaboración propia.
 
@@ -3310,7 +3329,7 @@ En esta sección se presenta el Database Design Diagram correspondiente al bound
 
 **Figura 65:** *Database Design Diagram del bounded context Payroll*
 
-![Database Design Diagram del bounded context Payroll](assets\Chapter-2\databasedesigndiagram-payroll.png)
+![Database Design Diagram del bounded context Payroll](assets/Chapter-2/databasedesigndiagram-payroll.png)
 
 *Nota.* Tablas y relaciones de persistencia del bounded context Payroll. Elaboración propia.
 
@@ -3409,7 +3428,7 @@ En esta sección se presenta el Component Diagram correspondiente al bounded con
 
 **Figura 66:** *Component Diagram del bounded context Wellbeing*
 
-![Component Diagram del bounded context Wellbeing](assets\Chapter-2\componentdiagram-wellbeing.png)
+![Component Diagram del bounded context Wellbeing](assets/Chapter-2/componentdiagram-wellbeing.png)
 
 *Nota.* Componentes responsables del monitoreo ambiental y sus indicadores. Elaboración propia.
 
@@ -3437,7 +3456,7 @@ En esta sección se presenta el diagrama de clases UML correspondiente al Domain
 
 **Figura 67:** *Domain Layer Class Diagram del bounded context Wellbeing*
 
-![Domain Layer Class Diagram del bounded context Wellbeing](assets\Chapter-2\domainlayerdiagram-wellbeing.png)
+![Domain Layer Class Diagram del bounded context Wellbeing](assets/Chapter-2/domainlayerdiagram-wellbeing.png)
 
 *Nota.* Modelo de dominio para espacios, métricas y umbrales ambientales. Elaboración propia.
 
@@ -3459,7 +3478,7 @@ En esta sección se presenta el Database Design Diagram correspondiente al bound
 
 **Figura 68:** *Database Design Diagram del bounded context Wellbeing*
 
-![Database Design Diagram del bounded context Wellbeing](assets\Chapter-2\databasedesingdiagram-wellbeing.png)
+![Database Design Diagram del bounded context Wellbeing](assets/Chapter-2/databasedesingdiagram-wellbeing.png)
 
 *Nota.* Tablas y relaciones de persistencia del bounded context Wellbeing. Elaboración propia.
 
@@ -4204,7 +4223,7 @@ En el Sprint 2 el RESTful API incorporó Spring Security con autenticación por 
 | Software Deployment | Docker | Imagen del API para su despliegue | Local | https://www.docker.com/products/docker-desktop |
 | Software Deployment | Render | Hosting del API como Web Service | SaaS | https://render.com |
 | Software Deployment | Aiven for MySQL | Base de datos MySQL gestionada | SaaS | https://aiven.io/mysql |
-| Software Deployment | Firebase App Distribution | Distribución del APK a usuarios de prueba (prevista para el Sprint 3) | SaaS | https://firebase.google.com/products/app-distribution |
+| Software Deployment | Firebase App Distribution | Distribución del APK a usuarios de prueba (desde el Sprint 3) | SaaS | https://firebase.google.com/products/app-distribution |
 | Software Documentation | OpenAPI / springdoc | Documentación del API | Local (dependencia) | https://springdoc.org |
 | Software Documentation | Markdown en GitHub | Informe del proyecto y README de cada repositorio | SaaS | https://github.com/Performily-Mobile/performily-mobile-report |
 
@@ -4305,7 +4324,7 @@ En esta sección se describen los pasos para desplegar cada producto a partir de
 
 ![Deployment Diagram de Flowboard](assets/Chapter-4/deployment-pipeline.png)
 
- *Nota.* Recorrido de despliegue de cada producto, desde su repositorio en GitHub hasta el ambiente de producción. La distribución de las aplicaciones mediante Firebase App Distribution se realizará en el Sprint 3. Elaboración propia.
+ *Nota.* Recorrido de despliegue de cada producto, desde su repositorio en GitHub hasta el ambiente de producción. Desde el Sprint 3 la aplicación Flutter se distribuye a los usuarios de prueba mediante Firebase App Distribution. Elaboración propia.
 
 **Landing Page en GitHub Pages**
 
@@ -4330,7 +4349,10 @@ En esta sección se describen los pasos para desplegar cada producto a partir de
 1. Instalar el Flutter SDK 3.44 o superior y ejecutar `flutter pub get` en la raíz del repositorio `flowboard-mobile-multiplatform-application`.
 2. El cliente HTTP (`lib/core/network/api_client.dart`) apunta por defecto al API desplegado en `https://flowboard-mobile-service.onrender.com/api/v1/`.
 3. Generar el instalable de Android con `flutter build apk --release`; el archivo queda en `build/app/outputs/flutter-apk/`.
-4. En el Sprint 3 el instalable se distribuirá a los usuarios de prueba mediante Firebase App Distribution.
+4. *Firebase App Distribution (desde el Sprint 3):* en la consola de Firebase crear un proyecto, agregar una aplicación Android con el paquete `com.performily.flowboard` (el `applicationId` de `android/app/build.gradle.kts`) y abrir *Release & Monitor › App Distribution*.
+5. Subir el archivo `app-release.apk` generado en el paso 3 y escribir las notas de la versión.
+6. En *Testers & Groups* crear el grupo de testers de la validación, agregar sus correos y distribuir la versión a ese grupo. Cada tester recibe un correo con el enlace para instalar la aplicación en su celular Android.
+7. Para una nueva versión se aumenta `version` en `pubspec.yaml`, se vuelve a ejecutar `flutter build apk --release` y se sube el nuevo APK.
 
 
 ## 4.2. Landing Page & Mobile Application Implementation
@@ -5964,6 +5986,514 @@ En total, el Sprint 2 registró 37 commits en el API, 49 en la aplicación nativ
 
 Los analíticos muestran que la actividad del API se concentró en tres momentos: la optimización de Attendance (23 de octubre), la paginación de Request (29 de octubre y 2 de noviembre) y la implementación de IAM (4 y 5 de noviembre). En la aplicación nativa la mayor actividad ocurrió entre el 3 y el 9 de noviembre, cuando se integró IAM y se completó la vista del colaborador. La aplicación Flutter registra actividad de los cinco integrantes desde el 29 de octubre, cuando se publicó su base, y cada bounded context se concentra en pocos días porque partió de la implementación ya validada en la aplicación nativa. La diferencia en el número de commits responde también al tamaño de cada commit: algunos integrantes registraron una capa completa por commit y otros un archivo por commit.
 
+### 4.2.3. Sprint 3
+
+#### 4.2.3.1. Sprint Planning 3
+
+El Sprint 3 fue el último Sprint del proyecto y tuvo como propósito cerrar la experiencia de las dos aplicaciones antes de la entrega final. En la reunión de planificación el equipo acordó tres frentes: primero, completar en la aplicación Flutter las secciones que en el Sprint 2 todavía mostraban una pantalla de "todavía no integrada" (el inicio del colaborador, Bienestar y las notificaciones); segundo, aplicar mejoras menores de interfaz y de consistencia en ambas aplicaciones a partir de la evaluación heurística del Sprint 2; y tercero, agregar pruebas automatizadas a la aplicación Flutter y distribuirla por Firebase App Distribution para la validación final con usuarios. Como no se agregaron User Stories nuevas al Product Backlog, salvo la notificación de cambio de estado (US36), que venía del Sprint 2, el Sprint se planificó principalmente por horas.
+
+**Tabla 28:** *Sprint Planning 3*
+
+| Sprint # | Sprint 3 |
+| :---- | :---- |
+| **Sprint Planning Background** | |
+| Date | 2026-11-15 |
+| Time | 05:00 PM |
+| Location | Discord (virtual) |
+| Prepared By | Diaz Villalba, Diego Alonso |
+| Attendees (to planning meeting) | Ávila De La Cruz, Darío Fabián / Diaz Villalba, Diego Alonso / Esquicha Alcántara, Diego Alonso / Galvez Meza, Salym Pool / Vasquez Llave, Oscar Lizandro |
+| Sprint 2 Review Summary | El Sprint 2 cerró el alcance funcional del RESTful API con IAM (inicio y cierre de sesión con JWT, cambio de contraseña, restablecimiento, cambio de rol y restricción por rol) y la paginación de solicitudes y asistencia. La aplicación nativa completó la vista del colaborador y la aplicación Flutter implementó IAM, Workspace, Attendance, Request, Benefits y Payroll sobre el mismo API, con 211 commits en los tres repositorios. El AV2 obtuvo 18 de 20 puntos y el docente pidió revisar el encabezado de la tabla del Student Outcome, homologar el tamaño de las fotos de los integrantes, evitar imágenes cortadas entre páginas y depurar un texto de plantilla de la sección del Video About-the-Product. La evaluación heurística de la versión del Sprint 2 encontró seis problemas, entre ellos secciones de Flutter sin integrar y una barra inferior distinta en cada aplicación. |
+| Sprint 2 Retrospective Summary | Construir primero la base de la aplicación Flutter permitió que cada integrante portara su bounded context con la misma estructura. En cambio, los cambios transversales del API (el token y la paginación) obligaron a ajustar ambas aplicaciones a mitad del Sprint. Además, un merge del repositorio del informe dejó un conflicto sin resolver en el Student Outcome. Para el Sprint 3 se acordó revisar los merges del informe antes de publicar en `main`, priorizar las correcciones de la evaluación heurística y dejar evidencia automatizada de las reglas de negocio con pruebas. |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | *Our focus is on* completar en la aplicación Flutter el inicio del colaborador, Bienestar y las notificaciones, aplicar mejoras menores de consistencia en ambas aplicaciones y asegurar con pruebas automatizadas las reglas de Request y Workspace. *We believe it delivers* a los colaboradores y al personal de Recursos Humanos una aplicación sin secciones vacías, igual en las dos plataformas y lista para probarse en sus propios celulares. *This will be confirmed when* un colaborador instale la aplicación desde Firebase App Distribution, revise su inicio, vea el aviso del cambio de estado de su solicitud y abra sus boletas con su huella, un usuario de Recursos Humanos revise Bienestar y atienda una solicitud pendiente desde la campana del panel, y `flutter test` termine sin errores. |
+| Sprint 3 Velocity | 3 Story Points |
+| Sum of Story Points | 3 Story Points de ítems nuevos del Product Backlog (US36), más 135 horas de Engineering Tasks de mejora, pruebas y despliegue estimadas en el Sprint Backlog 3. |
+
+*Nota.* Elaboración propia.
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+Los aspectos del Sprint 3 corresponden a las secciones que faltaban en la aplicación Flutter (Wellbeing, la vista del colaborador y las notificaciones), al sistema de diseño y la apariencia de ambas aplicaciones, a las pruebas automatizadas, al despliegue en Firebase App Distribution y a la validación final. Igual que en los Sprints anteriores, cada aspecto tiene un líder que lo implementa y el resto del equipo colabora con la revisión y la integración en `develop`.
+
+**Tabla 29:** *Leadership-and-Collaboration Matrix del Sprint 3*
+
+| Team Member (Last Name, First Name) | GitHub Username | Wellbeing | Vista del colaborador | Notificaciones | Diseño y apariencia | Testing | Deployment | Validación |
+| :---- | :---- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Ávila De La Cruz, Darío Fabián | Darioout7 | C | C | C | C | C | C | C |
+| Diaz Villalba, Diego Alonso | DiazVillalbaDiego | C | C | C | C | L | L | C |
+| Esquicha Alcántara, Diego Alonso | DiegoEsquich | C | C | C | C | C | C | C |
+| Galvez Meza, Salym Pool | SalymGalvez21 | C | C | C | C | C | C | C |
+| Vasquez Llave, Oscar Lizandro | oscarlizandro / Ixooc | L | L | L | L | C | C | C |
+
+*Nota.* L = Leader, C = Collaborator. El líder de la validación se define al programar las entrevistas (completar). Elaboración propia.
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El objetivo del Sprint 3 fue cerrar la experiencia de las dos aplicaciones: completar las secciones pendientes de Flutter, aplicar las mejoras de la evaluación heurística, agregar pruebas y distribuir la aplicación para la validación final. Las tareas se vinculan a la User Story que mejoran; las que no dependen de una User Story en particular, como el sistema de diseño o el rendimiento del cliente HTTP, se registran como Tarea transversal. Todas las tareas se estimaron entre 4 y 8 horas. El tablero del Sprint se gestionó en Trello.
+
+**Figura 162:** *Tablero del Sprint 3 en Trello*
+
+![Tablero del Sprint 3 en Trello](assets/Chapter-4/sprint3-backlog-trello.png)
+
+*Nota.* Tablero Sprint Backlog 3 - Moviles en Trello con las columnas To Do, In Process, To Review y Done. Elaboración propia.
+
+Enlace del tablero: https://trello.com/b/efn2Lvab/sprint-backlog-3-moviles
+
+**Tabla 30:** *Sprint Backlog 3*
+
+| User Story Id | User Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :----: | :---- | :----: | :---- | :---- | :----: | :---- | :----: |
+| US47-US51 | Wellbeing | T01 | Dominio e infraestructura de Wellbeing en Flutter | Entidades, value objects y casos de uso de oficinas, dispositivos, umbrales y lecturas, con su servicio remoto, mappers y repositorio. | 6 | Oscar | Done |
+| US47-US51 | Wellbeing | T02 | Pantallas de Wellbeing para Recursos Humanos en Flutter | Pantallas de oficinas, dispositivos, umbrales por métrica e historial de lecturas, accesibles desde Más. | 6 | Oscar | Done |
+| US19, US22, US30, US44 | Vista del colaborador | T03 | Inicio del colaborador en Flutter | Pantalla de inicio con la jornada del día, alertas, indicadores, solicitudes recientes y última boleta, con el reloj de días hábiles de Lima. | 7 | Oscar | Done |
+| US36 | Notificación de cambio de estado | T04 | Centro de notificaciones del colaborador en Flutter | Bandeja de avisos del colaborador con contador de no leídos sobre los cambios de estado de sus solicitudes. | 5 | Oscar | Done |
+| US36, US32 | Notificaciones / Bandeja del aprobador | T05 | Avisos de solicitudes pendientes para Recursos Humanos en Flutter | Un aviso por cada solicitud pendiente, apertura directa de la revisión desde el aviso y campana del panel conectada a la bandeja. | 5 | Oscar | Done |
+| US44 | Consulta de boletas propias | T06 | Protección de boletas con contraseña y biometría en Flutter | Interruptor de protección de boletas que pide la contraseña para desactivarse, desbloqueo biométrico corregido, permisos de Android y boletas en tarjetas. | 6 | Oscar | Done |
+| US22, US24 | Asistencia propia / Reporte por área | T07 | Rediseño de Asistencia y resumen de puntualidad en Flutter | Resumen de puntualidad, lista de días agrupada, rediseño de la pantalla y tarjeta de asistencia del día en el panel de Recursos Humanos. | 5 | Oscar | Done |
+| US30, US35 | Seguimiento de solicitudes propias | T08 | Mejoras de Mis solicitudes en Flutter | Íconos por tipo de solicitud, comentario del aprobador visible y acción para responder una solicitud devuelta. | 4 | Oscar | Done |
+| — | Tarea transversal | T09 | Configuración de apariencia en Flutter | Pantalla Apariencia con fondos, paletas, estilo de tarjetas y movimiento, aplicada al iniciar la aplicación. | 8 | Oscar | Done |
+| US02 | Inicio de sesión | T10 | Rediseño del inicio de sesión en Flutter | Login con la marca de Flowboard, campos y botones tipo píldora, intro animada del logo y botón de cierre de sesión alineado. | 5 | Oscar | Done |
+| — | Tarea transversal | T11 | Correcciones de interfaz en Flutter | Pestañas a todo el ancho, selector de área del organigrama, alertas del inicio más sobrias, textos de listas que no se cortan y encabezado colapsable. | 4 | Oscar | Done |
+| TS06 | Despliegue de los productos digitales | T12 | Workflow de compilación del IPA de iOS | Workflow manual de GitHub Actions que compila un IPA sin firmar de la aplicación Flutter. | 4 | Oscar | Done |
+| — | Tarea transversal | T13 | Sistema de diseño compartido en la aplicación nativa | Esquemas de color completos, colores de estado, escala tipográfica y componentes compartidos (tarjetas, filas, badges, chips, estados vacíos y números animados). | 7 | Oscar | Done |
+| US08-US46 | Pantallas de los bounded contexts | T14 | Rediseño de pantallas de la aplicación nativa | Aplicar los componentes compartidos en Workspace, Attendance, Request, Benefits, Payroll, Wellbeing e IAM, con fechas en español y pull to refresh. | 8 | Oscar | Done |
+| US02 | Inicio de sesión | T15 | Ingreso con huella en la aplicación nativa | Inicio de sesión con huella usando credenciales cifradas con una llave ligada a la biometría del dispositivo. | 5 | Oscar | Done |
+| US33, US34 | Aprobación / Rechazo | T16 | Deslizar para aprobar o rechazar en la aplicación nativa | Gestos para aprobar o rechazar desde la bandeja, con opción de deshacer y colores según el tema. | 4 | Oscar | Done |
+| US36 | Notificación de cambio de estado | T17 | Panel y notificaciones en la aplicación nativa | Encabezado con saludo, asistencia del día, campana con no leídos en toda la app y transiciones entre pantallas. | 5 | Oscar | Done |
+| — | Tarea transversal | T18 | Rendimiento del cliente HTTP en la aplicación nativa | Peticiones en paralelo, reutilización de conexiones y caché breve de datos de referencia. | 4 | Oscar | Done |
+| US26-US36 | Request | T19 | Unit Tests del dominio de Request | Pruebas de RequestPeriod, RequestTime, RequestStatus, AttachmentUpload, la entidad Request y RequestEnumMapper. | 4 | Diego Díaz | Done |
+| US27, US31, US33-US35 | Request | T20 | Pruebas de los flujos de Request | Fakes del repositorio y de la sesión, y pruebas de enviar, cancelar, aprobar, rechazar, devolver y reenviar solicitudes. | 6 | Diego Díaz | Done |
+| US08-US20 | Workspace | T21 | Unit Tests del dominio de Workspace | Pruebas de los value objects del colaborador (nombre, documento, contacto, periodo de contrato, cese) y de las entidades. | 4 | Diego Díaz | Done |
+| US08-US20 | Workspace | T22 | Pruebas de los flujos de Workspace | Fakes de los repositorios y pruebas de áreas, posiciones, jefe directo, ciclo de vida, búsqueda y expediente. | 5 | Diego Díaz | Done |
+| US26-US36 | Request | T23 | Criterios de aceptación en Gherkin de Request | Un archivo .feature por User Story de Request con escenarios etiquetados @app o @api. | 4 | Diego Díaz | Done |
+| US08-US20 | Workspace | T24 | Criterios de aceptación en Gherkin de Workspace | Un archivo .feature por User Story de Workspace con escenarios etiquetados @app o @api. | 4 | Diego Díaz | Done |
+| TS06 | Despliegue de los productos digitales | T25 | Distribución en Firebase App Distribution | Compilar el APK de release de la aplicación Flutter, subirlo a Firebase App Distribution e invitar a los testers. | 4 | Diego Díaz | In Process |
+| — | Tarea transversal | T26 | Validación de la versión final con usuarios | Sesiones de validación con usuarios de ambos segmentos sobre la versión instalada desde Firebase App Distribution. | 6 | Equipo | To-do |
+
+*Nota.* La estimación de las tareas terminadas se registró a partir de los commits de cada una. De las 26 tareas, 24 quedaron en Done (125 horas), la distribución en Firebase App Distribution quedó In Process y la validación final quedó en To-do. Elaboración propia.
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+Durante el Sprint 3 el trabajo se concentró en las dos aplicaciones. El RESTful API y el Landing Page no tuvieron cambios en este Sprint y se mantienen desplegados con la versión del Sprint 2.
+
+En la aplicación Flutter se implementó Wellbeing para Recursos Humanos, el inicio del colaborador con su jornada, alertas, indicadores, solicitudes y última boleta, y un centro de notificaciones para el colaborador y para Recursos Humanos, con la campana del panel conectada a la bandeja. También se agregó la protección de boletas con contraseña y biometría, el rediseño de Asistencia y del inicio de sesión, la pantalla Apariencia con paletas y fondos, y un workflow de GitHub Actions que compila la versión de iOS. Además, se agregó la primera suite de pruebas automatizadas de la aplicación, con Unit Tests de Request y Workspace y sus criterios de aceptación en Gherkin.
+
+En la aplicación nativa se completó el sistema de diseño compartido (colores, tipografía, tarjetas, filas, badges, chips y estados vacíos) y se aplicó en las pantallas de todos los bounded contexts. Se agregó el ingreso con huella, la opción de deslizar para aprobar o rechazar solicitudes, el contador de notificaciones no leídas en toda la aplicación y mejoras de rendimiento del cliente HTTP.
+
+A continuación se presentan los commits de cada repositorio, sin contar los merges. El cuerpo de los mensajes se omite cuando el commit no lo tiene.
+
+**Tabla 31:** *Commits del repositorio de la aplicación Flutter en el Sprint 3*
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :---- | :---- | :----: | :---- | :---- | :----: |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | c9635a7 | docs(workspace): add gherkin acceptance criteria for US08 to US20 | Add one feature file per Workspace user story under test/acceptance and explain the combined @app @api tag in the README. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | 688f858 | docs(request): add gherkin acceptance criteria for US26 to US36 | Add one feature file per Request user story under test/acceptance, tagged @app when a unit test covers the scenario and @api when the RESTful API validates it. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | 6dddf45 | test(workspace): add use case tests for areas, direct manager and employee search | Add fake employee, area, position and file storage repositories under test/support and cover the catalog, hierarchy, life cycle, search and record flows. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | f9bd202 | test(workspace): add unit tests for workspace domain value objects and entities | Cover PersonName, PhoneNumber, EmailAddress, Address, IdentityDocument, BirthDate, EmploymentPeriod, TerminationDetails, DocumentUpload and the Employee, Area, Position and organization chart entities. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | 04ee390 | test(request): add use case tests for submit, cancel, reject and review flows | Add fake repository, employee directory and in-memory session store under test/support to check each request flow without calling the API. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | 3118210 | test(request): add unit tests for request domain value objects and entity | Cover RequestPeriod, RequestTime, RequestStatus, AttachmentUpload, the Request entity and RequestEnumMapper with flutter_test. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | b7e56e3 | style(iam): align sign out button with secondary buttons | — | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 1eae64c | style(designsystem): fade collapsing header into glass on scroll and tint tab track | — | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | fa22184 | fix(ui): let list texts wrap instead of cutting information | — | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | a3616cb | feat(dashboard): add today's attendance card to the HR dashboard | — | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 4cff8bb | feat(wellbeing): add offices, devices, thresholds and reading history for HR | — | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | fc4a9b6 | feat(iam): add animated logo intro to the login screen | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | e26f386 | feat(designsystem): let FlowboardLogo draw its bars progressively | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 95e6a10 | ci: add a manual workflow that builds an unsigned iOS IPA | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | a6346cf | feat(dashboard): connect the HR panel bell to the notifications inbox | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | ceba1d2 | feat(notifications): open the review screen from HR notices and adapt the inbox texts | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 76efbff | feat(notifications): request-focused HR feed with one notice per pending request | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 6337869 | feat(app): apply the saved appearance at startup | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 1ff8a3a | feat(settings): add Apariencia screen with background, palette, card style and motion options | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | b7c7f85 | feat(navigation): liquid glass lens for the bottom bar and tab selectors | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | b25a6d8 | feat(designsystem): add optional frosted glass cards | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 7e2da69 | feat(designsystem): paint living backgrounds tinted by the palette and fix the header band | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 4b5bfaa | feat(theme): add selectable palettes, motion page transitions and glass controls | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 9ff8e5c | feat(designsystem): add appearance settings with backgrounds, palettes and glass cards | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | fe4fcc3 | fix(android): add biometric permission and AppCompat themes required by local_auth | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 870cf84 | feat(notifications): add employee notification center with unread badge | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 6b0f123 | feat(workspace): add account section with sign out to the profile | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 16c58f4 | feat(iam): add payslip protection toggle that asks for the Flowboard password to disable | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 253cd61 | style(attendance): redesign the attendance screen with a more professional layout | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | ff0351d | style(dashboard): simplify home alerts with a calmer, less colorful look | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | f95ac68 | style(iam): redesign login with brand mark, pill fields and primary pill button | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 018edd5 | feat(workspace): add account section with payslip protection and sign out to employee profile | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 1f78eb5 | feat(payroll): fix biometric unlock, read payslip protection from IAM and show payslips as cards | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 24b47c4 | feat(iam): let employees turn payslip protection on and off with password confirmation | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 3e3fcee | feat(attendance): add punctuality summary, grouped day list and Lima business day | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 410176f | feat(request): add type icons, approver comment and respond action to own requests | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 7135308 | fix(designsystem): make tabs fill width and replace org chart area field with menu chip | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 9e9c389 | feat(dashboard): add employee home with workday, alerts, indicators, requests and latest payslip | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 9b141b3 | refactor(navigation): expose new request, request detail and my record routes in AppRoutes | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 90b34f1 | refactor(dashboard): extract shared section widgets and extend metric card and skeleton | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 5c0fd5d | feat(core): add Lima business clock to match backend workdays | — | 28/11/2026 |
+
+*Nota.* Elaboración propia a partir del historial de GitHub.
+
+**Tabla 32:** *Commits del repositorio de la aplicación nativa en el Sprint 3*
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :---- | :---- | :----: | :---- | :---- | :----: |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 8eb4ad0 | feat(iam): sign in with fingerprint using credentials encrypted by a biometric-bound key | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | fe337b6 | style(benefits,wellbeing): use illustrated empty states and theme-aware banners | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 7d603fc | style(workspace): add pull to refresh and illustrated empty state to employees | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | a1b2204 | feat(request): swipe to approve or reject with undo and theme-aware colors | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 2a15d82 | style(payroll): use shared chips, tonal upload row and illustrated empty states | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 23b7fef | style(attendance): add report summary card, team section, Spanish dates and pull to refresh | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 2d75087 | feat(dashboard): add greeting header, today attendance hero, unread bell and theme-aware indicators | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 9934048 | fix(notifications): track unread notices app-wide and use tonal cards with theme colors | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 7b97f8a | feat(navigation): add shared axis transitions between screens | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 3b5654c | perf(core): allow parallel requests, reuse connections and cache reference data briefly | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 1f85e77 | feat(designsystem): add period presets, refresh box, animated numbers, illustrated empty states and readable type scale | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | e78ddbd | style(workspace): show position and area on separate lines and use shared menu chips | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 3909795 | style(attendance): replace date and area fields with filter chips | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | f0487f3 | feat(designsystem): add shared filter, menu and date range chips | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 895e3a2 | style(payroll,iam): use shared status badges and taller login buttons | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 9c8342b | style(dashboard): use tonal cards and stack area attendance bars | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 849cdd5 | style(request): use tonal cards and status badges, hide pending count while loading | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 3891ef7 | style(attendance): use shared tabs and rows, format dates in Spanish | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | 332941e | style(workspace): use shared list rows, show status badges only for exceptions | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | aa4334b | fix(core): sort names alphabetically following Spanish collation | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | ee62485 | feat(designsystem): add shared card, list row, status badge and empty state | — | 19/11/2026 |
+| Performily-Mobile/flowboard-mobile-native-application | develop | e331221 | feat(designsystem): complete color schemes, add status colors and full type scale | — | 19/11/2026 |
+
+*Nota.* Elaboración propia a partir del historial de GitHub.
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+En el Sprint 3 se agregó la primera suite de pruebas automatizadas de la aplicación Flutter, centrada en los bounded contexts Request y Workspace, porque concentran los flujos principales del colaborador (enviar y seguir una solicitud) y de Recursos Humanos (registrar y organizar al personal). Las pruebas se escribieron con flutter_test, el paquete de pruebas que ya trae Flutter (Flutter, s. f.), por lo que no fue necesario agregar dependencias al proyecto. Se organizaron en dos niveles. El primero son los Unit Tests del dominio, que comprueban las reglas de los value objects y las entidades, por ejemplo que un DNI tenga 8 dígitos o que una solicitud por horas empiece y termine el mismo día. El segundo son las pruebas de la capa de aplicación, que comprueban un flujo completo de cada caso de uso usando fakes, es decir, repositorios de práctica escritos a mano que guardan lo que reciben en lugar de llamar al API; así se verifica, por ejemplo, que una solicitud sin el adjunto obligatorio se bloquee antes de llegar al repositorio. En total se escribieron 141 pruebas en 19 archivos, y todas pasan con `flutter test`.
+
+**Tabla 33:** *Unit Tests de la aplicación Flutter en el Sprint 3*
+
+| Bounded Context | Capa | Archivo | Clases o casos de uso probados | Comportamientos verificados | N.° de tests | User Stories |
+| :---- | :---- | :---- | :---- | :---- | :----: | :---- |
+| Request | Domain | `request_period_test.dart` | `RequestPeriod` | Fechas invertidas, horas incompletas, permiso por horas en dos días y cálculo de días y horas | 9 | US27, US28 |
+| Request | Domain | `request_time_test.dart` | `RequestTime` | Rangos de hora y minuto, lectura de "HH:mm" y formato | 7 | US27 |
+| Request | Domain | `request_status_test.dart` | `RequestStatus` | Estados finales (aprobada, rechazada y cancelada) | 2 | US30, US31 |
+| Request | Domain | `attachment_upload_test.dart` | `AttachmentUpload` | Tipos permitidos, archivo vacío y límite de 5 MB | 7 | US27 |
+| Request | Domain | `request_test.dart` | `Request` | Estados, nombres del solicitante y del aprobador, historial y campos dinámicos | 11 | US30, US35 |
+| Request | Infrastructure | `request_enum_mapper_test.dart` | `RequestEnumMapper` | Conversión de los enums al formato del API y valor por defecto | 3 | US30 |
+| Request | Application | `submit_request_use_case_test.dart` | `SubmitRequestUseCase` | Envío válido, campos obligatorios, formato, límite de caracteres, saldo por días, adjunto obligatorio y sesión | 9 | US27, US28 |
+| Request | Application | `resolve_request_use_cases_test.dart` | `ApproveRequestUseCase`, `RejectRequestUseCase`, `ReturnRequestForReviewUseCase` | Aprobar, rechazar con motivo obligatorio y devolver con comentario | 8 | US33, US34, US35 |
+| Request | Application | `requester_use_cases_test.dart` | `CancelRequestUseCase`, `ResubmitRequestUseCase` | Cancelar solo lo no resuelto y reenviar solo lo devuelto, validando de nuevo el tipo | 8 | US31, US35 |
+| Request | Application | `request_people_resolver_test.dart` | `RequestPeopleResolver` | Nombres desde Workspace, nombres por defecto si falla y una sola consulta por página | 4 | US30 |
+| Workspace | Domain | `person_name_test.dart` | `PersonName` | Tildes, ñ, apóstrofos y guiones, límites de caracteres e iniciales | 5 | US08, US14 |
+| Workspace | Domain | `contact_values_test.dart` | `PhoneNumber`, `EmailAddress`, `Address` | Formato del teléfono y del correo, y dirección parcial | 9 | US08, US14 |
+| Workspace | Domain | `identity_document_test.dart` | `IdentityDocument` | Formato del DNI, carné de extranjería y pasaporte | 6 | US08 |
+| Workspace | Domain | `employment_values_test.dart` | `BirthDate`, `EmploymentPeriod`, `TerminationDetails` | Fecha de nacimiento futura, contrato a plazo fijo y motivo de cese | 11 | US08, US14, US15 |
+| Workspace | Domain | `document_upload_test.dart` | `DocumentUpload`, `DocumentType` | Tipos y tamaño de los documentos del expediente | 4 | US17 |
+| Workspace | Domain | `workspace_entities_test.dart` | `Employee`, `Area`, `Position`, `OrganizationChart` | Estado del colaborador, jefe directo, desactivación del área y organigrama | 11 | US09, US11, US12, US19 |
+| Workspace | Application | `areas_and_positions_use_cases_test.dart` | Casos de uso de áreas y posiciones | Crear y desactivar áreas, crear posiciones y listados ordenados | 11 | US09, US10 |
+| Workspace | Application | `employee_lifecycle_use_cases_test.dart` | Casos de uso del ciclo de vida | Registro, jefe directo, equipo a cargo, cese, reincorporación y perfil propio | 10 | US08, US11, US15, US16, US19 |
+| Workspace | Application | `employee_search_and_record_use_cases_test.dart` | `GetEmployeesUseCase`, `AttachEmployeeDocumentUseCase` | Búsqueda ordenada y filtros, y registro del documento solo si el archivo se guardó | 6 | US17, US20 |
+| **Total** | | | | | **141** | |
+
+*Nota.* Los archivos están en `test/features/<bounded context>/<capa>/`. Los fakes compartidos están en `test/support/`. Elaboración propia.
+
+**Figura 163:** *Ejecución de la suite de pruebas de la aplicación Flutter*
+
+![Ejecución de la suite de pruebas de la aplicación Flutter](assets/Chapter-4/testing-s3-flutter-test.png)
+
+*Nota.* Resultado de `flutter test` con las 141 pruebas aprobadas. Elaboración propia.
+
+**Figura 164:** *Organización de la carpeta de pruebas de la aplicación Flutter*
+
+![Organización de la carpeta de pruebas de la aplicación Flutter](assets/Chapter-4/testing-s3-test-tree.png)
+
+*Nota.* Carpetas `features`, `support` y `acceptance` dentro de `test/`. Elaboración propia.
+
+**Acceptance Tests en Gherkin**
+
+Los criterios de aceptación de las User Stories de Request (US26 a US36) y de Workspace (US08 a US20) se escribieron en Gherkin, con un archivo `.feature` por User Story en la carpeta `test/acceptance/` (Cucumber, s. f.). Son 24 archivos con 77 escenarios: 31 de Request y 46 de Workspace. Cada escenario lleva una etiqueta que indica quién lo comprueba: `@app` cuando la regla la valida la aplicación y un Unit Test la cubre, con un comentario que indica el archivo de ese test, y `@api` cuando la regla solo la puede validar el RESTful API, por ejemplo un documento de identidad duplicado o un aprobador que no es el asignado. Los archivos sirven como especificación de los Acceptance Tests y no se ejecutan con un runner de Gherkin; los escenarios `@app` se comprueban con las pruebas de la Tabla 33. A continuación se presentan dos de los archivos.
+
+**US27: Creación de una solicitud** (`us27_submit_request.feature`)
+
+```gherkin
+Feature: Submit a request
+  As an employee
+  I want to send a request choosing its type
+  So that I can process vacations, leaves or permissions without informal channels
+
+  # Covered by: test/features/request/application/submit_request_use_case_test.dart
+  @app
+  Scenario: Submit a request with every required field
+    Given a request type is selected
+    And every required field of the type is filled
+    When the employee sends the request
+    Then the request is registered in progress
+    And it is assigned to the corresponding approver
+
+  # Covered by: test/features/request/application/submit_request_use_case_test.dart
+  @app
+  Scenario: Reject a request with missing required fields
+    Given a request type with required fields
+    And one of those fields is left blank
+    When the employee tries to send the request
+    Then the operation is rejected
+    And the missing field is reported
+
+  # Covered by: test/features/request/application/submit_request_use_case_test.dart
+  @app
+  Scenario: Reject a request without the required attachment
+    Given a request type that needs a supporting document
+    When the employee sends the request without an attachment
+    Then the operation is rejected
+```
+
+**US11: Asignación del jefe directo** (`us11_assign_direct_manager.feature`)
+
+```gherkin
+Feature: Assign the direct manager
+  As HR staff
+  I want to assign a direct manager to each employee
+  So that the reporting lines and the approval routing are defined
+
+  # Covered by: test/features/workspace/application/employee_lifecycle_use_cases_test.dart
+  @app
+  Scenario: Assign a direct manager
+    Given two different active employees
+    When the HR staff sets the reporting line
+    Then the profile of the employee refers to its direct manager
+
+  # Covered by: test/features/workspace/application/employee_lifecycle_use_cases_test.dart
+  @app
+  Scenario: Reject an employee as its own manager
+    Given an active employee
+    When the HR staff tries to assign the employee as its own manager
+    Then the operation is rejected
+
+  @api
+  Scenario: Reject a cycle in the hierarchy
+    Given an employee who is already the direct or indirect manager of the chosen person
+    When the HR staff tries to set the inverse relation
+    Then the operation is rejected
+    And it is reported that it would create a cycle
+
+  # Covered by: test/features/workspace/application/employee_lifecycle_use_cases_test.dart
+  @app
+  Scenario: Remove the direct manager
+    Given an employee with a direct manager
+    When the HR staff removes the reporting line
+    Then the employee has no direct manager
+```
+
+**Tabla 34:** *Archivos Gherkin de la aplicación Flutter en el Sprint 3*
+
+| Bounded Context | User Stories | Archivos | Escenarios | Ruta |
+| :---- | :---- | :----: | :----: | :---- |
+| Request | US26 a US36 | 11 | 31 | `test/acceptance/request/` |
+| Workspace | US08 a US20 | 13 | 46 | `test/acceptance/workspace/` |
+| **Total** | | **24** | **77** | |
+
+*Nota.* Elaboración propia.
+
+Repositorio de las pruebas: https://github.com/Performily-Mobile/flowboard-mobile-multiplatform-application/tree/develop/test
+
+**Tabla 35:** *Commits relacionados con Testing en el Sprint 3*
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :---- | :---- | :----: | :---- | :---- | :----: |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | c9635a7 | docs(workspace): add gherkin acceptance criteria for US08 to US20 | Add one feature file per Workspace user story under test/acceptance and explain the combined @app @api tag in the README. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | 688f858 | docs(request): add gherkin acceptance criteria for US26 to US36 | Add one feature file per Request user story under test/acceptance, tagged @app when a unit test covers the scenario and @api when the RESTful API validates it. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | 6dddf45 | test(workspace): add use case tests for areas, direct manager and employee search | Add fake employee, area, position and file storage repositories under test/support and cover the catalog, hierarchy, life cycle, search and record flows. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | f9bd202 | test(workspace): add unit tests for workspace domain value objects and entities | Cover PersonName, PhoneNumber, EmailAddress, Address, IdentityDocument, BirthDate, EmploymentPeriod, TerminationDetails, DocumentUpload and the Employee, Area, Position and organization chart entities. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | 04ee390 | test(request): add use case tests for submit, cancel, reject and review flows | Add fake repository, employee directory and in-memory session store under test/support to check each request flow without calling the API. | 29/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | feature/tests-workspace-request | 3118210 | test(request): add unit tests for request domain value objects and entity | Cover RequestPeriod, RequestTime, RequestStatus, AttachmentUpload, the Request entity and RequestEnumMapper with flutter_test. | 29/11/2026 |
+
+*Nota.* Elaboración propia a partir del historial de GitHub.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+Como resultado del Sprint 3, la aplicación Flutter ya no tiene secciones que lleven a una pantalla vacía: el colaborador tiene su inicio y su centro de notificaciones, y Recursos Humanos tiene Bienestar y avisos de las solicitudes pendientes. Ambas aplicaciones usan ahora la misma barra inferior para el colaborador y permiten ingresar con huella. Las figuras de esta sección muestran las vistas mejoradas en este Sprint.
+
+**Aplicación Flutter**
+
+**Figura 165:** *Inicio del colaborador en la aplicación Flutter*
+
+![Inicio del colaborador en la aplicación Flutter](assets/Chapter-4/sprint3-flutter-employee-home.png)
+
+*Nota.* Jornada del día con marcación, alertas, indicadores, solicitudes recientes y última boleta. Elaboración propia.
+
+**Figura 166:** *Centro de notificaciones del colaborador en la aplicación Flutter*
+
+![Centro de notificaciones del colaborador en la aplicación Flutter](assets/Chapter-4/sprint3-flutter-notifications.png)
+
+*Nota.* Avisos de los cambios de estado de las solicitudes con el contador de no leídos. Elaboración propia.
+
+**Figura 167:** *Avisos de solicitudes pendientes para Recursos Humanos en la aplicación Flutter*
+
+![Avisos de solicitudes pendientes para Recursos Humanos en la aplicación Flutter](assets/Chapter-4/sprint3-flutter-hr-notifications.png)
+
+*Nota.* Campana del panel de Recursos Humanos con un aviso por cada solicitud pendiente. Elaboración propia.
+
+**Figura 168:** *Bienestar para Recursos Humanos en la aplicación Flutter*
+
+![Bienestar para Recursos Humanos en la aplicación Flutter](assets/Chapter-4/sprint3-flutter-wellbeing.png)
+
+*Nota.* Oficinas con su indicador ambiental, dispositivos, umbrales e historial de lecturas. Elaboración propia.
+
+**Figura 169:** *Protección de boletas en la aplicación Flutter*
+
+![Protección de boletas en la aplicación Flutter](assets/Chapter-4/sprint3-flutter-payslip-protection.png)
+
+*Nota.* Interruptor de protección de boletas en el perfil y desbloqueo con huella. Elaboración propia.
+
+**Figura 170:** *Asistencia con resumen de puntualidad en la aplicación Flutter*
+
+![Asistencia con resumen de puntualidad en la aplicación Flutter](assets/Chapter-4/sprint3-flutter-attendance.png)
+
+*Nota.* Resumen de puntualidad y lista de días agrupada. Elaboración propia.
+
+**Figura 171:** *Pantalla Apariencia en la aplicación Flutter*
+
+![Pantalla Apariencia en la aplicación Flutter](assets/Chapter-4/sprint3-flutter-appearance.png)
+
+*Nota.* Opciones de fondo, paleta, estilo de tarjetas y movimiento. Elaboración propia.
+
+**Aplicación nativa**
+
+**Figura 172:** *Panel rediseñado en la aplicación nativa*
+
+![Panel rediseñado en la aplicación nativa](assets/Chapter-4/sprint3-native-dashboard.png)
+
+*Nota.* Encabezado con saludo, asistencia del día y campana con notificaciones no leídas. Elaboración propia.
+
+**Figura 173:** *Deslizar para aprobar o rechazar en la aplicación nativa*
+
+![Deslizar para aprobar o rechazar en la aplicación nativa](assets/Chapter-4/sprint3-native-swipe-approve.png)
+
+*Nota.* Bandeja de solicitudes con el gesto de aprobar y la opción de deshacer. Elaboración propia.
+
+**Figura 174:** *Panel de notificaciones en la aplicación nativa*
+
+![Ingreso con huella en la aplicación nativa](assets/Chapter-4/sprint3-native-fingerprint.png)
+
+*Nota.* Panel de notificaciones. Elaboración propia.
+
+**Aplicación en dispositivo físico**
+
+**Figura 175:** *Aplicación Flutter instalada en un dispositivo físico*
+
+![Aplicación Flutter instalada en un dispositivo físico](assets/Chapter-4/sprint3-physical-device.png)
+
+*Nota.* Aplicación instalada desde Firebase App Distribution en un celular Android. Elaboración propia.
+
+**Concordancia con los User Flows**
+
+**Tabla 36:** *Concordancia de los User Flows con la implementación del Sprint 3*
+
+| User Flow | Aplicación nativa | Aplicación Flutter | Evidencia | Estado |
+| :---- | :---- | :---- | :---- | :----: |
+| UF-01 Consultar saldo de vacaciones y beneficios | Panel del colaborador, Mi saldo de vacaciones y Mis beneficios | Inicio del colaborador con indicadores, Mi saldo de vacaciones y Mis beneficios | Figura 165 | Implementado |
+| UF-02 Solicitar vacaciones y seguir el estado | Nueva solicitud, Mis solicitudes y detalle | Nueva solicitud, Mis solicitudes con comentario del aprobador y aviso del cambio de estado | Figuras 165 y 166 | Implementado |
+| UF-03 Consultar y descargar una boleta | Pestaña de boletas con selector de año y visor | Mis boletas protegidas con contraseña y huella | Figura 169 | Implementado |
+| UF-04 Resolver una solicitud desde la notificación | Bandeja con gesto de aprobar o rechazar y campana de no leídos | Aviso de solicitud pendiente que abre directamente la revisión | Figuras 167 y 173 | Implementado (avisos dentro de la aplicación; las notificaciones push quedan para el roadmap) |
+| UF-05 Registrar un nuevo colaborador | Registro de colaborador | Registro de colaborador | Sprint 2 | Implementado |
+| UF-06 Revisar la asistencia de un área | Asistencia por área | Reporte por área y asistencia del día en el panel | Figura 170 | Implementado |
+
+*Nota.* Elaboración propia.
+
+Enlace del video de navegación: (completar: enlace del video upc-pre-202620-1acc0238-4951-performily-productnavigation-tb2.mp4 en el OneDrive del curso)
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+En el Sprint 3 el RESTful API no tuvo cambios, por lo que su documentación con OpenAPI y Swagger UI se mantiene igual que en el Sprint 2. Las vistas mejoradas en este Sprint consumen endpoints que ya existían: Bienestar usa los endpoints de oficinas, dispositivos, umbrales y lecturas de Wellbeing, y el inicio del colaborador y los avisos se construyen con los endpoints de Request, Attendance, Benefits y Payroll documentados en los Sprints anteriores. La protección de boletas y los avisos leídos se guardan en el dispositivo con almacenamiento seguro, sin endpoints nuevos. La Tabla 37 resume los endpoints de Wellbeing que consume la aplicación Flutter desde este Sprint; los ejemplos de respuesta se tomaron de los DTOs de la aplicación.
+
+- Swagger UI desplegado: https://flowboard-mobile-service.onrender.com/swagger-ui/index.html
+- Repositorio: https://github.com/Performily-Mobile/flowboard-mobile-service
+
+**Tabla 37:** *Endpoints de Wellbeing consumidos por la aplicación Flutter en el Sprint 3*
+
+| Verbo HTTP | Endpoint | Acción | Parámetros | Ejemplo de respuesta |
+| :----: | :---- | :---- | :---- | :---- |
+| GET | `/offices` | Lista las oficinas con su estado ambiental | Header: Authorization | `[{"id": 1, "name": "Oficina central", "area": "Finanzas", "overallIndicator": "OPTIMAL", "upToDate": true, "metrics": [...]}]` |
+| POST | `/offices` | Registra una oficina | Body: name, area, floor, address, reference | `{"id": 2, "name": "Sala 2", "area": "Ventas", "floor": "3", "active": true}` |
+| GET | `/offices/{officeId}/status` | Estado ambiental de una oficina por métrica | Path: officeId | `{"id": 1, "overallIndicator": "ACCEPTABLE", "metrics": [{"metricType": "CO2", "lastValue": 820, "unit": "ppm", "indicator": "ACCEPTABLE"}]}` |
+| POST | `/offices/{officeId}/devices` | Asocia un dispositivo a la oficina | Path: officeId<br>Body: deviceCode | `{"id": 5, "code": "SNS-001", "officeId": 1, "status": "ACTIVE", "supportedMetrics": ["CO2", "TEMPERATURE"]}` |
+| DELETE | `/offices/{officeId}/devices/{deviceCode}` | Desasocia un dispositivo | Path: officeId, deviceCode | `{"id": 5, "code": "SNS-001", "officeId": null, "status": "UNASSIGNED"}` |
+| GET | `/devices` | Lista los dispositivos | Query: status | `[{"id": 5, "code": "SNS-001", "status": "ACTIVE", "lastReadingAt": "2026-11-28T10:15:00"}]` |
+| GET | `/offices/{officeId}/thresholds` | Umbrales definidos por métrica | Path: officeId | `[{"metricType": "CO2", "unit": "ppm", "ranges": [{"minValue": 0, "maxValue": 800, "indicator": "OPTIMAL"}]}]` |
+| PUT | `/offices/{officeId}/thresholds/{metricType}` | Define los rangos de una métrica | Path: officeId, metricType<br>Body: ranges (minValue, maxValue, indicator) | `{"id": 3, "officeId": 1, "metricType": "CO2", "ranges": [...]}` |
+| GET | `/offices/{officeId}/readings` | Historial de una métrica en un periodo | Path: officeId<br>Query: metricType, from, to | `{"metricType": "CO2", "average": 760, "maximum": 1100, "daysAboveAcceptable": 2, "dailyAverages": [...]}` |
+
+*Nota.* Todos los endpoints usan el prefijo `/api/v1` y exigen el token de un usuario de Recursos Humanos. Los valores de los ejemplos son ilustrativos y los nombres de los campos corresponden a los DTOs de la aplicación. Elaboración propia.
+
+**Figura 176:** *Endpoints de Wellbeing en Swagger UI*
+
+![Endpoints de Wellbeing en Swagger UI](assets/Chapter-4/sprint3-swagger-wellbeing.png)
+
+*Nota.* Endpoints de oficinas, dispositivos, umbrales y lecturas en la documentación desplegada. Elaboración propia.
+
+En este Sprint no se registraron commits de documentación de los servicios, porque el API no cambió.
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+En el Sprint 3 se mantuvo el despliegue del Landing Page en GitHub Pages y del RESTful API en Render con la base de datos MySQL en Aiven, sin cambios en su configuración. El cambio de este Sprint fue la distribución de la aplicación Flutter a los usuarios de prueba mediante Firebase App Distribution, un servicio gratuito de Firebase que entrega el instalable a los testers por correo sin publicarlo en una tienda (Google, s. f.). Para ello se registró la aplicación Android con el paquete `com.performily.flowboard` en un proyecto de Firebase, se generó el APK de release con `flutter build apk --release`, se subió el archivo en la sección App Distribution de la consola y se invitó a los testers de la validación final. Los pasos completos están en la sección 4.1.4. Además, se agregó un workflow manual de GitHub Actions que compila un IPA sin firmar de la versión de iOS, como base para una distribución futura en ese sistema.
+
+**Figura 177:** *Versión de la aplicación en Firebase App Distribution*
+
+![Versión de la aplicación en Firebase App Distribution](assets/Chapter-4/sprint3-firebase-release.png)
+
+*Nota.* Release del APK de Flowboard con sus notas de versión en la consola de Firebase. Elaboración propia.
+
+**Figura 178:** *Testers invitados en Firebase App Distribution*
+
+![Testers invitados en Firebase App Distribution](assets/Chapter-4/sprint3-firebase-testers.png)
+
+*Nota.* Grupo de testers de la validación final con el estado de su invitación. Elaboración propia.
+
+Landing Page desplegado: https://performily-mobile.github.io/flowboard-mobile-landing-page/
+
+RESTful API desplegado: https://flowboard-mobile-service.onrender.com
+
+**Tabla 38:** *Commits relacionados con el despliegue en el Sprint 3*
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :---- | :---- | :----: | :---- | :---- | :----: |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | 95e6a10 | ci: add a manual workflow that builds an unsigned iOS IPA | — | 28/11/2026 |
+| Performily-Mobile/flowboard-mobile-multiplatform-application | develop | fe4fcc3 | fix(android): add biometric permission and AppCompat themes required by local_auth | — | 28/11/2026 |
+
+*Nota.* Elaboración propia a partir del historial de GitHub. La subida a Firebase App Distribution se hace desde la consola y no genera commits.
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Durante el Sprint 3 el trabajo de implementación se concentró en dos frentes: las mejoras de ambas aplicaciones y las pruebas automatizadas.
+
+- **Distribución del trabajo:** Vasquez Llave, Oscar Lizandro completó en Flutter Wellbeing, el inicio del colaborador y las notificaciones, agregó la protección de boletas, la pantalla Apariencia y el workflow de iOS, y rediseñó la aplicación nativa con el sistema de diseño compartido y el ingreso con huella. Diaz Villalba, Diego Alonso escribió la suite de pruebas de Request y Workspace con sus criterios de aceptación en Gherkin, preparó la distribución en Firebase App Distribution y elaboró la sección del Sprint 3 del informe. (completar: aportes de Ávila De La Cruz, Darío Fabián, Esquicha Alcántara, Diego Alonso y Galvez Meza, Salym Pool en el Sprint 3, por ejemplo en la validación, los videos o el informe).
+- **Integración:** las mejoras de Flutter se integraron en `develop` y se publicaron en `main` el 29 de noviembre. Las pruebas se trabajaron en la rama `feature/tests-workspace-request`, que solo agrega archivos dentro de `test/`, por lo que no generó conflictos con el código de la aplicación.
+- **Lecciones:** escribir las pruebas después del código obligó a leer con cuidado cada caso de uso y mostró qué reglas valida la aplicación y cuáles solo valida el API. El equipo concluye que las pruebas deben escribirse junto con cada funcionalidad y correr de forma automática en cada Pull Request, para que nadie integre en `develop` un cambio que rompa una regla.
+
+En total, el Sprint 3 registró 41 commits en la aplicación Flutter y 22 en la aplicación nativa, sin contar los merges. El RESTful API y el Landing Page no registraron commits en este Sprint.
+
+**Tabla 39:** *Commits por integrante en el Sprint 3*
+
+| Integrante | GitHub Username | RESTful API | Aplicación nativa | Aplicación Flutter | Total |
+| :---- | :---- | :---: | :---: | :---: | :---: |
+| Ávila De La Cruz, Darío Fabián | Darioout7 | 0 | 0 | 0 | 0 |
+| Diaz Villalba, Diego Alonso | DiazVillalbaDiego | 0 | 0 | 6 | 6 |
+| Esquicha Alcántara, Diego Alonso | DiegoEsquich | 0 | 0 | 0 | 0 |
+| Galvez Meza, Salym Pool | SalymGalvez21 | 0 | 0 | 0 | 0 |
+| Vasquez Llave, Oscar Lizandro | oscarlizandro / Ixooc | 0 | 22 | 35 | 57 |
+| **Total** | | **0** | **22** | **41** | **63** |
+
+*Nota.* Elaboración propia a partir del historial de GitHub al 29 de noviembre de 2026, sin contar merges. Los commits de las cuentas oscarlizandro e Ixooc se suman para Vasquez Llave, Oscar Lizandro.
+
+**Figura 179:** *Analíticos de colaboración del repositorio de la aplicación Flutter en el Sprint 3*
+
+![Analíticos de colaboración del repositorio de la aplicación Flutter en el Sprint 3](assets/Chapter-4/sprint3-insights-flutter.png)
+
+*Nota.* GitHub Insights › Contributors. Elaboración propia.
+
+**Figura 180:** *Analíticos de colaboración del repositorio de la aplicación nativa en el Sprint 3*
+
+![Analíticos de colaboración del repositorio de la aplicación nativa en el Sprint 3](assets/Chapter-4/sprint3-insights-native.png)
+
+*Nota.* GitHub Insights › Contributors. Elaboración propia.
+
+Los analíticos muestran que la actividad del Sprint 3 se concentró en dos momentos: el 19 de noviembre, cuando se rediseñó la aplicación nativa, y entre el 28 y el 29 de noviembre, cuando se completaron las secciones de Flutter y se agregaron las pruebas. La actividad se concentró en dos integrantes, lo que el equipo reconoce como una oportunidad de mejora en la distribución del trabajo de implementación del último Sprint.
+
+<div style="page-break-after: always;"></div>
+
 ## 4.3. Validation Interviews
 
 ### 4.3.1. Diseño de Entrevistas
@@ -6030,10 +6560,19 @@ Las entrevistas se organizan en cuatro etapas: introducción, integración, inte
 - ¿Te sentiste seguro al interactuar con información sensible, como registros de asistencia o datos personales?
 - ¿Recomendarías esta aplicación móvil en tu lugar de trabajo? ¿Por qué?
 
+**Validación de la versión final (TB2)**
+
+Para la entrega final se programa una nueva ronda de entrevistas de validación sobre la versión del Sprint 3 de la aplicación Flutter, instalada desde Firebase App Distribution en el celular de cada participante, de modo que la prueba se haga en un dispositivo físico y no en un emulador. Se mantienen los dos segmentos objetivo y la estructura de las sesiones anteriores, y las tareas de validación se centran en los flujos que se completaron o mejoraron en el Sprint 3:
+
+- *Segmento Colaboradores:* revisar el inicio y marcar la entrada, enviar una solicitud de vacaciones y ver el aviso cuando cambia su estado, y abrir una boleta con la huella.
+- *Segmento Recursos Humanos:* atender una solicitud pendiente desde la campana del panel, revisar el estado ambiental de una oficina en Bienestar y buscar a un colaborador.
+
+Al final de cada sesión se aplican las mismas preguntas de usabilidad, arquitectura de información y diseño inclusivo, y las preguntas de cierre de esta sección. (completar: fechas de las entrevistas y número de participantes por segmento)
+
 
 ### 4.3.2. Registro de Entrevistas
 
-Las Figuras 162 a 166 presentan el registro visual de las entrevistas de validación realizadas a los segmentos de Recursos Humanos y colaboradores.
+Las Figuras 181 a 185 presentan el registro visual de las entrevistas de validación realizadas a los segmentos de Recursos Humanos y colaboradores.
 
 Para recursos humanos se realizaron tres entrevistas, para los colaboradores se realizaron dos entrevistas, cinco en total. Por cada una se registra el nombre, la edad, el distrito, una captura del video, el enlace al video en el OneDrive del curso con el minuto de inicio y la duración, y un resumen de las apreciaciones del entrevistado sobre el Landing Page y la aplicación móvil en Android.
 
@@ -6054,7 +6593,7 @@ Timing donde inicia la entrevista: 0:00
 
 Duración completa de la entrevista: 4 minutos 50 segundos
 
-**Figura 162:** *Captura de la entrevista de validación al segmento de Recursos Humanos, entrevista 1*
+**Figura 181:** *Captura de la entrevista de validación al segmento de Recursos Humanos, entrevista 1*
 
 ![Entrevista de validación 1 - de Recursos Humanos](assets/Chapter-4/validacion-s1-01.png)
 
@@ -6080,7 +6619,7 @@ Timing donde inicia la entrevista: 4:50
 
 Duración completa de la entrevista: 5 minutos
 
-**Figura 163:** *Captura de la entrevista de validación al segmento de Recursos Humanos, entrevista 2*
+**Figura 182:** *Captura de la entrevista de validación al segmento de Recursos Humanos, entrevista 2*
 
 ![Entrevista de validación 1 - de Recursos Humanos](assets/Chapter-4/validacion-s1-02.png)
 
@@ -6107,7 +6646,7 @@ Timing donde inicia la entrevista: 9:45
 
 Duración completa de la entrevista: 4 minutos 41 segundos
 
-**Figura 164:** *Captura de la entrevista de validación al segmento de Recursos Humanos, entrevista 3*
+**Figura 183:** *Captura de la entrevista de validación al segmento de Recursos Humanos, entrevista 3*
 
 ![Entrevista de validación 2 - de Recursos Humanos](assets/Chapter-4/validacion-s1-03.png)
 
@@ -6136,7 +6675,7 @@ Timing donde inicia la entrevista: 14:26
 
 Duración completa de la entrevista: 5 minutos 16 segundos
 
-**Figura 165:** *Captura de la entrevista de validación al segmento de colaboradores, entrevista 1*
+**Figura 184:** *Captura de la entrevista de validación al segmento de colaboradores, entrevista 1*
 
 ![Entrevista de validación 1 - de colaboradores](assets/Chapter-4/validacion-s1-04.png)
 
@@ -6163,7 +6702,7 @@ Timing donde inicia la entrevista: 15:08
 
 Duración completa de la entrevista: 4 minutos 51 segundos
 
-**Figura 166:** *Captura de la entrevista de validación al segmento de colaboradores, entrevista 2*
+**Figura 185:** *Captura de la entrevista de validación al segmento de colaboradores, entrevista 2*
 
 ![Entrevista de validación 2 - de colaboradores](assets/Chapter-4/validacion-s1-05.png)
 
@@ -6175,9 +6714,14 @@ El entrevistado, Gustavo Adolfo Arreglasebo Mozongo, de 26 años y residente del
 Durante la validación de la aplicación móvil de Flowboard, exploró las funcionalidades relacionadas con vacaciones, boletas de pago y perfil del colaborador. En el módulo de vacaciones, destacó la organización de la información, la visualización de fechas y movimientos, así como la posibilidad de consultar el saldo disponible. Consideró especialmente útil el botón para solicitar vacaciones, ya que permitiría realizar este procedimiento sin necesidad de acudir presencialmente al supervisor. Respecto al módulo de boletas, valoró la organización por años y meses, además de los indicadores visuales que permiten identificar los diferentes estados. Sin embargo, inicialmente interpretó las boletas como recibos de servicios, por lo que fue necesario aclarar que correspondían a documentos de pago laboral.
 En la sección de perfil, destacó positivamente la presentación de los datos personales y laborales, especialmente las medidas visuales de protección de información sensible, como el ocultamiento parcial del documento de identidad y la restricción de visualización del sueldo. Consideró que estas características generan mayor confianza en la aplicación. No obstante, señaló que la ubicación del perfil dentro del apartado "Más" podría resultar confusa para algunos usuarios, quienes podrían esperar encontrar un acceso directo en la barra de navegación inferior. Asimismo, sugirió que las tarjetas informativas de la pantalla de inicio incluyan indicadores más visibles para reconocer que pueden presionarse y acceder a otras secciones.
 
+
+**Entrevistas de validación de la versión final (TB2)**
+
+(completar después de las entrevistas: por cada entrevista, el nombre, la edad, el distrito, el segmento, una captura del video con el nombre `validacion-tb2-NN.png` en `assets/Chapter-4/`, el enlace al video en el OneDrive del curso con el minuto de inicio y la duración, y un resumen de las apreciaciones del entrevistado sobre las tareas de la versión final)
+
 ### 4.3.3. Evaluaciones según heurísticas
 
-Las Figuras 166 a 169 presentan las evidencias visuales utilizadas para evaluar la solución según las heurísticas de usabilidad seleccionadas.
+Las Figuras 186 a 189 presentan las evidencias visuales utilizadas para evaluar la solución según las heurísticas de usabilidad seleccionadas.
 
 **UX Heuristics & Principles Evaluation**
 **Usability - Inclusive Design - Information Architecture**
@@ -6242,7 +6786,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Problema:** La aplicación toma el usuario y el rol de valores fijos, porque el bounded context IAM se implementa en el Sprint 2. El dispositivo siempre abre con el mismo usuario de Recursos Humanos, no es posible cambiar de usuario y ninguna información está protegida por credenciales.
 
-**Figura 166:** *Aplicación abierta directamente en la vista de Recursos Humanos*
+**Figura 186:** *Aplicación abierta directamente en la vista de Recursos Humanos*
 
 ![Problema 1](assets/Chapter-4/heuristica-p3.png)
 
@@ -6257,7 +6801,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Problema:** Para asignar un beneficio o revisar un espacio de trabajo, el usuario de Recursos Humanos debe abrir “Más” y luego la opción correspondiente. Es una tarea recurrente que queda a dos niveles de profundidad y que el usuario no descubre si no explora el menú.
 
-**Figura 167:** *Menú Más de Recursos Humanos*
+**Figura 187:** *Menú Más de Recursos Humanos*
 
 ![Problema 2](assets/Chapter-4/heuristica-p4.png)
 
@@ -6272,7 +6816,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Problema:** Cuando el API no responde, la mayoría de pantallas muestra “No se pudo conectar con el servidor” con un botón Reintentar, sin explicar si el problema es la conexión del celular o el servicio. Solo el saldo de vacaciones conserva los últimos datos sincronizados; el resto de pantallas queda vacío.
 
-**Figura 168:** *Mensaje de error de conexión*
+**Figura 188:** *Mensaje de error de conexión*
 
 ![Problema 3](assets/Chapter-4/heuristica-p5.png)
 
@@ -6287,7 +6831,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Problema:** En el gráfico del histórico, los días con nivel deficiente o peligroso se pintan de otro color. La leyenda indica el significado, pero una persona con dificultad para distinguir colores no puede saber qué barra corresponde a cada nivel.
 
-**Figura 169:** *Gráfico del histórico ambiental*
+**Figura 189:** *Gráfico del histórico ambiental*
 
 ![Problema 4](assets/Chapter-4/heuristica-p7.png)
 
@@ -6297,7 +6841,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 **Evaluación de la versión del Sprint 2**
 
-La evaluación anterior se realizó sobre la versión del Sprint 1. Con la entrega del Sprint 2, que incorporó el inicio de sesión, la vista del colaborador y la aplicación Flutter, el equipo repitió la evaluación según heurísticas sobre ambas aplicaciones. Las Figuras 170 a 177 presentan las evidencias visuales de esta segunda evaluación.
+La evaluación anterior se realizó sobre la versión del Sprint 1. Con la entrega del Sprint 2, que incorporó el inicio de sesión, la vista del colaborador y la aplicación Flutter, el equipo repitió la evaluación según heurísticas sobre ambas aplicaciones. Las Figuras 190 a 195 presentan las evidencias visuales de esta segunda evaluación.
 
 **UX Heuristics & Principles Evaluation**
 **Usability - Inclusive Design - Information Architecture**
@@ -6368,7 +6912,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 **Problema:**
 En la app Flutter, tres opciones que aparecen en la navegación llevan a una pantalla que solo dice "Esta sección todavía no está integrada en la app". Estas opciones son la pestaña "Inicio" del colaborador, la opción "Bienestar" del menú "Más" de Recursos Humanos y el botón de notificaciones del panel de Recursos Humanos. En la app nativa estas mismas secciones sí funcionan. El usuario ve la opción y la toca, pero no puede hacer nada con ella, y en el caso del colaborador "Inicio" es la primera pestaña que ve al ingresar.
 
-**Figura 170:** *Pantalla "todavía no integrada" en la app Flutter*
+**Figura 190:** *Pantalla "todavía no integrada" en la app Flutter*
 
 ![Pantalla "todavía no integrada" en la app Flutter](assets/Chapter-4/heuristica-s2-p1.png)
 
@@ -6385,7 +6929,7 @@ Terminar estas tres pantallas en Flutter siguiendo lo que ya existe en la app na
 **Problema:**
 Al tocar "Olvidé mi contraseña", las dos apps explican que Recursos Humanos genera una contraseña temporal y que llega al correo corporativo. Pero el recuadro "Contacto de Recursos Humanos" solo dice "Solicita el contacto oficial a tu organización", sin correo, teléfono ni botón para escribir. Un colaborador que no puede ingresar no sabe a quién pedir la contraseña temporal, así que no puede resolver el problema por sí solo.
 
-**Figura 171:** *Pantalla Recuperar acceso*
+**Figura 191:** *Pantalla Recuperar acceso*
 
 ![Pantalla Recuperar acceso](assets/Chapter-4/heuristica-s2-p2.png)
 
@@ -6402,7 +6946,7 @@ Mostrar un contacto real configurable por organización, por ejemplo un correo d
 **Problema:**
 En el pie del inicio de sesión aparece "ES / EN", que se ve como un selector de idioma. En la app nativa es solo un texto con un ícono: no se puede tocar y no pasa nada. En la app Flutter sí se puede tocar, pero abre un aviso que dice que la traducción al inglés todavía no está disponible. Algo que parece una función y no lo es hace dudar al usuario de si la app funciona bien.
 
-**Figura 172:** *Selector ES / EN del inicio de sesión*
+**Figura 192:** *Selector ES / EN del inicio de sesión*
 
 ![Selector ES / EN del inicio de sesión](assets/Chapter-4/heuristica-s2-p3.png)
 
@@ -6419,7 +6963,7 @@ Mientras no exista la traducción, quitar el selector del login y dejar el idiom
 **Problema:**
 En el inicio de sesión de las dos apps hay un botón "Ingresar con huella digital" que está deshabilitado, y en "Cuenta y seguridad" hay un interruptor "Desbloqueo con huella" también deshabilitado (con el texto "Disponible cuando se integre la autenticación biométrica"). En la app Flutter el botón del login explica esto en un tooltip, pero en la nativa no hay ninguna explicación. Son controles que ocupan espacio y no se pueden usar. La verificación biométrica sí funciona en la app Flutter, pero solo para abrir las boletas propias, por lo que el usuario encuentra la huella habilitada en una pantalla y deshabilitada en otras.
 
-**Figura 173:** *Opción de huella digital deshabilitada*
+**Figura 193:** *Opción de huella digital deshabilitada*
 
 ![Opción de huella digital deshabilitada](assets/Chapter-4/heuristica-s2-p4.png)
 
@@ -6436,7 +6980,7 @@ Ocultar el botón del login y el interruptor de "Cuenta y seguridad" hasta imple
 **Problema:**
 La app nativa le da al colaborador las pestañas Inicio, Solicitudes, Asistencia, Boletas y Más. La app Flutter le da Inicio, Solicitudes, Asistencia, Boletas y Perfil. El README de la app Flutter dice que tiene las mismas funciones y el mismo diseño que la nativa, pero la última pestaña es distinta. En la nativa, el perfil, los beneficios, el saldo de vacaciones, el organigrama y las notificaciones están dentro de "Más", y en Flutter no queda claro dónde encontrarlos. Un usuario que cambia de una app a la otra tiene que volver a aprender dónde está cada cosa.
 
-**Figura 174:** *Barra inferior del colaborador en ambas aplicaciones*
+**Figura 194:** *Barra inferior del colaborador en ambas aplicaciones*
 
 ![Barra inferior del colaborador en ambas aplicaciones](assets/Chapter-4/heuristica-s2-p5-1.png)
 
@@ -6455,7 +6999,7 @@ Dejar la misma barra en las dos apps. Lo más simple es que Flutter use "Más" c
 **Problema:**
 El personal de Recursos Humanos también es colaborador y debe marcar su entrada y salida. Pero la pestaña "Asistencia" de su barra inferior es la del equipo, y su asistencia personal está en "Más › Mi asistencia" (sección "Mi cuenta"). Es una acción que se hace todos los días y necesita entrar a un segundo nivel para hacerla. Además, el nombre "Asistencia" en la barra no deja claro que no es la propia.
 
-**Figura 175:** *Opción Mi asistencia dentro de Más*
+**Figura 195:** *Opción Mi asistencia dentro de Más*
 
 ![Opción Mi asistencia dentro de Más](assets/Chapter-4/heuristica-s2-p6-1.png)
 ![Opción Mi asistencia dentro de Más](assets/Chapter-4/heuristica-s2-p6-2.png)
@@ -6468,6 +7012,25 @@ Agregar un acceso directo para marcar entrada y salida en el panel de Recursos H
 ---
 
 *Nota de la evaluación.* Los hallazgos se basan en la revisión de las dos aplicaciones y de su código fuente (versión local de la rama `develop` de la app Flutter y de la app nativa). La app Flutter sigue en desarrollo, por lo que el problema #1 puede dejar de aplicar cuando se terminen esas pantallas.
+
+**Seguimiento de los problemas de la evaluación del Sprint 2**
+
+Antes de la validación final, el equipo revisó en qué estado quedaron al cierre del Sprint 3 los seis problemas de la evaluación de la versión del Sprint 2. La revisión se hizo sobre el código de la aplicación Flutter de la rama `main` y sobre el historial de commits de la aplicación nativa. La Tabla 40 muestra que tres problemas quedaron corregidos, uno quedó parcialmente corregido y dos siguen pendientes, y estos últimos pasan al roadmap de las conclusiones.
+
+**Tabla 40:** *Estado de los problemas de la evaluación heurística del Sprint 2 al cierre del Sprint 3*
+
+| # | Problema | Severidad | Estado | Evidencia |
+| :----: | :---- | :----: | :----: | :---- |
+| 1 | Secciones de la app Flutter que muestran una pantalla de "todavía no integrada" | 4 | Corregido | El inicio del colaborador (9e9c389), Bienestar (4cff8bb) y las notificaciones (870cf84 y a6346cf) ya tienen sus pantallas; la pantalla temporal solo queda como respaldo para rutas no registradas. |
+| 2 | La pantalla "Recuperar acceso" no da ningún contacto ni acción | 3 | Pendiente | El recuadro de contacto sigue mostrando "Solicita el contacto oficial a tu organización" en `login_screen.dart`. |
+| 3 | El selector "ES / EN" no cambia el idioma de la aplicación | 2 | Parcial | En Flutter el selector ya no aparece en el login y el idioma se muestra como información en Cuenta y seguridad; la traducción al inglés sigue pendiente. En la aplicación nativa no hubo cambios sobre este punto. |
+| 4 | La opción de huella digital aparece siempre deshabilitada | 2 | Corregido | El ingreso con huella funciona en Flutter (`biometric_sign_in_use_case.dart`) y en la aplicación nativa (8eb4ad0). |
+| 5 | La barra inferior del colaborador no es igual en las dos apps | 2 | Corregido | La app Flutter usa ahora Inicio, Solicitudes, Asistencia, Boletas y Más, igual que la nativa (`top_level_destination.dart`). |
+| 6 | El personal de RR. HH. marca su propia asistencia desde "Más" | 2 | Pendiente | La opción sigue en Más › Mi asistencia; el panel de Recursos Humanos solo agregó la asistencia del equipo del día (a3616cb). |
+
+*Nota.* Elaboración propia.
+
+
 
 <div style="page-break-after: always;"></div>
 
@@ -6491,17 +7054,49 @@ Agregar un acceso directo para marcar entrada y salida en el panel de Recursos H
 
 * El Sprint 2 llevó la solución a una segunda plataforma con la aplicación cross-platform en Flutter, que implementa IAM, Workspace, Attendance, Request, Benefits y Payroll, además del panel de Recursos Humanos, sobre la misma arquitectura por capas de la aplicación nativa y consumiendo el mismo API desplegado. En la aplicación nativa se completó la vista del colaborador, y la consulta de boletas en Flutter incorporó la verificación de identidad con huella, rostro o el bloqueo del dispositivo. El equipo registró 211 commits en los tres repositorios de software (Tabla 27).
 
-* La revisión de la calificación del TB1 mostró que la evidencia en dispositivo físico y la concordancia con los User Flows son tan importantes como el código. El Sprint 2 atendió las recomendaciones del Sprint 1 de priorizar IAM, la vista del colaborador con la consulta de boletas (US44) y la aplicación en Flutter. La evaluación heurística de la versión del Sprint 2 encontró ocho problemas de severidad 1 a 4, entre ellos secciones de la aplicación Flutter que todavía no están integradas, una pantalla de recuperación de acceso sin un contacto real y diferencias de navegación entre ambas aplicaciones (sección 4.3.3).
+* La revisión de la calificación del TB1 mostró que la evidencia en dispositivo físico y la concordancia con los User Flows son tan importantes como el código. El Sprint 2 atendió las recomendaciones del Sprint 1 de priorizar IAM, la vista del colaborador con la consulta de boletas (US44) y la aplicación en Flutter. La evaluación heurística de la versión del Sprint 2 encontró seis problemas de severidad 2 a 4, entre ellos secciones de la aplicación Flutter que todavía no están integradas, una pantalla de recuperación de acceso sin un contacto real y diferencias de navegación entre ambas aplicaciones (sección 4.3.3).
 
 * Para el Sprint 3 se recomienda implementar Wellbeing y las secciones pendientes de la aplicación Flutter, la notificación de cambio de estado de las solicitudes (US36) y la distribución de ambas aplicaciones a los testers mediante Firebase App Distribution. También se recomienda corregir los problemas de la evaluación heurística del Sprint 2, unificar la barra inferior del colaborador en ambas aplicaciones, agregar Unit Tests para IAM y para la aplicación Flutter, y repetir la validación con usuarios sobre la versión del Sprint 2 en dispositivos físicos.
+
+* En el Sprint 3 la aplicación Flutter completó las secciones que faltaban, el inicio del colaborador, Bienestar y las notificaciones, y ambas aplicaciones quedaron con la misma barra inferior para el colaborador, el ingreso con huella y un diseño más consistente. El equipo registró 63 commits en las dos aplicaciones (Tabla 39). La aplicación Flutter incorporó además su primera suite de pruebas, con 141 Unit Tests de Request y Workspace y 77 escenarios de aceptación en Gherkin (Tablas 33 y 34).
+
+* De los seis problemas de la evaluación heurística del Sprint 2, tres quedaron corregidos, uno parcialmente y dos siguen pendientes: el contacto en la pantalla de recuperación de acceso y el acceso directo para que Recursos Humanos marque su asistencia (Tabla 40).
+
+* En relación con el Problem Statement, la solución ya ofrece lo que el equipo planteó como condición de éxito: el colaborador consulta desde su celular su saldo de vacaciones, sus beneficios, sus boletas y el estado de sus solicitudes, y cada solicitud queda registrada con su estado y su responsable. Sin embargo, los criterios medibles, como que el 70% de las consultas se resuelva en autoservicio, que el 60% de los colaboradores instale la aplicación o que las solicitudes se resuelvan en menos de 24 horas, no se pueden medir dentro del ciclo académico, porque requieren que una organización use la plataforma durante varios meses. 
+
+* Respecto a los assumptions, la validación con usuarios reales confirmó que ambos segmentos entienden que Flowboard centraliza su información laboral y que valoran consultarla desde el celular, lo que apoya los User Assumptions del colaborador y del analista de Recursos Humanos. El feature assumption F5 se cumplió solo en parte, porque los avisos de cambio de estado se implementaron dentro de la aplicación y no como notificaciones push con Firebase Cloud Messaging. El assumption de que Firebase App Distribution basta para conseguir usuarios de prueba se pone a prueba en la validación final. 
+
+* Como recomendaciones para el roadmap de los productos de Flowboard, en primer lugar se recomienda implementar las notificaciones push con Firebase Cloud Messaging, para que el aprobador resuelva desde la notificación y se pueda medir el criterio de menos de 24 horas. En segundo lugar, completar la internacionalización en inglés y español en ambas aplicaciones y corregir los dos problemas heurísticos pendientes. Luego, agregar un workflow de integración continua que ejecute `flutter test` en cada Pull Request, y extender las pruebas a los demás bounded contexts, a la aplicación nativa y al RESTful API. Después, realizar un piloto con una organización de 50 a 500 colaboradores para medir los criterios de éxito del proceso Lean UX. Finalmente, publicar las aplicaciones en Google Play y en App Store, firmando la versión de iOS que ya se compila con GitHub Actions.
+
+<div style="page-break-after: always;"></div>
+
+# Video App Validation
+
+El Video App Validation documenta las sesiones de prueba de las aplicaciones con usuarios de los dos segmentos objetivo, personal de Recursos Humanos y colaboradores. En cada sesión el usuario realiza las tareas definidas en la sección 4.3.1 sobre la versión del Sprint 2 y comenta su experiencia; los hallazgos se evalúan con el formato de evaluación según heurísticas de la sección 4.3.3.
+
+**Figura 196:** *Cuadro representativo del Video App Validation*
+
+![Video App Validation](assets/Chapter-4/app-validation-av2.png)
+
+*Nota.* Elaboración propia.
+
+- Archivo: upc-pre-202620-1acc0238-4951-performily-validation-av2.mp4
+- URL de OneDrive: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPcnM8nRyoRoK1Wm8upqf-AWqoJEBb4hrBLkkAjoxgOSI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wFLg8d
+- Duración: 24:35 min
+
+**Versión final (TB2):**
+
+- Archivo: upc-pre-202620-1acc0238-4951-performily-validation-tb2.mp4
+- URL de OneDrive: (completar)
+- Duración: (completar)
 
 <div style="page-break-after: always;"></div>
 
 # Video About-the-Product
 
-El Video About-the-Product está dirigido a los visitantes del Landing Page que quieren conocer el modelo de negocio y las características principales de Flowboard, y a los usuarios de las aplicaciones que quieren saber qué tareas pueden resolver con ellas. Presenta el problema de la gestión de recursos humanos en organizaciones en crecimiento, la propuesta de valor para el personal de Recursos Humanos y para los colaboradores, y un recorrido por las funcionalidades principales de la aplicación. Incluye el testimonio de [COMPLETAR: nombre del usuario entrevistado en la validación, por cada User Persona].
+El Video About-the-Product está dirigido a los visitantes del Landing Page que quieren conocer el modelo de negocio y las características principales de Flowboard, y a los usuarios de las aplicaciones que quieren saber qué tareas pueden resolver con ellas. Presenta el problema de la gestión de recursos humanos en organizaciones en crecimiento, la propuesta de valor para el personal de Recursos Humanos y para los colaboradores, y un recorrido por las funcionalidades principales de la aplicación. Incluye el testimonio de (completar: nombre y segmento de cada entrevistado cuyo testimonio aparece en el video).
 
-**Figura 178:** *Cuadro representativo del Video About-the-Product*
+**Figura 197:** *Cuadro representativo del Video About-the-Product*
 
 ![Video About-the-Product](assets/Chapter-4/about-the-product-av2.png)
 
@@ -6512,21 +7107,12 @@ El Video About-the-Product está dirigido a los visitantes del Landing Page que 
 - URL de YouTube: https://youtu.be/ahgtxH866cE
 - Duración: 02:19 min
 
-<div style="page-break-after: always;"></div>
+**Versión final (TB2):**
 
-# Video App Validation
-
-El Video App Validation documenta las sesiones de prueba de las aplicaciones con usuarios de los dos segmentos objetivo, personal de Recursos Humanos y colaboradores. En cada sesión el usuario realiza las tareas definidas en la sección 4.3.1 sobre la versión del Sprint 2 y comenta su experiencia; los hallazgos se evalúan con el formato de evaluación según heurísticas de la sección 4.3.3.
-
-**Figura 179:** *Cuadro representativo del Video App Validation*
-
-![Video App Validation](assets/Chapter-4/app-validation-av2.png)
-
-*Nota.* Elaboración propia.
-
-- Archivo: upc-pre-202620-1acc0238-4951-performily-validation-av2.mp4
-- URL de OneDrive: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412270_upc_edu_pe/IQDPcnM8nRyoRoK1Wm8upqf-AWqoJEBb4hrBLkkAjoxgOSI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wFLg8d
-- Duración: 24:35 min
+- Archivo: upc-pre-202620-1acc0238-4951-performily-about-the-product-tb2.mp4
+- URL de OneDrive: (completar)
+- URL de YouTube: (completar)
+- Duración: (completar)
 
 <div style="page-break-after: always;"></div>
 
@@ -6536,7 +7122,7 @@ El Video About-the-Team resume el proceso de trabajo del equipo Performily duran
 
 
 
-**Figura 180:** *Cuadro representativo del Video About-the-Team*
+**Figura 198:** *Cuadro representativo del Video About-the-Team*
 
 ![Video About-the-Team](assets/Chapter-4/about-the-team-av2.png)
 
@@ -6547,61 +7133,102 @@ El Video About-the-Team resume el proceso de trabajo del equipo Performily duran
 - URL de YouTube: https://youtu.be/xWKk9SYIjGg
 - Duración: 04:53 min
 
+**Versión final (TB2):**
+
+- Archivo: upc-pre-202620-1acc0238-4951-performily-about-the-team-tb2.mp4
+- URL de Microsoft Stream: (completar)
+- URL de YouTube: (completar)
+- Duración: (completar)
+
+<div style="page-break-after: always;"></div>
+
+# Glosario
+
+En este glosario se definen los términos técnicos y las siglas que se usan en el informe. Los términos del dominio del negocio se definen en el Ubiquitous Language de la sección 2.3.6.
+
+| Término | Definición |
+| :---- | :---- |
+| Aggregate | Grupo de entidades y value objects que se modifican juntos y se guardan como una unidad, con una entidad raíz que controla sus reglas. |
+| APK | Archivo instalable de una aplicación Android. |
+| Bounded Context | Parte del sistema con su propio modelo y lenguaje, como Request o Workspace. |
+| BDD (Behavior-Driven Development) | Forma de trabajo en la que el comportamiento esperado se describe con escenarios Given-When-Then antes de implementarlo. |
+| C4 Model | Forma de diagramar la arquitectura de software en cuatro niveles: contexto, contenedores, componentes y código. |
+| CI (Integración Continua) | Práctica de compilar y probar el código de forma automática cada vez que se sube un cambio. |
+| Conventional Commits | Convención para escribir los mensajes de commit con un tipo y un alcance, por ejemplo `feat(request): ...`. |
+| Domain-Driven Design (DDD) | Enfoque de diseño que organiza el software alrededor del dominio del negocio y sus reglas. |
+| Fake | Implementación de práctica de una interfaz que se usa en las pruebas en lugar del servicio real. |
+| Firebase App Distribution | Servicio de Firebase que entrega versiones de prueba de una aplicación a testers sin publicarla en una tienda. |
+| Flutter | Framework de Google para desarrollar aplicaciones multiplataforma con el lenguaje Dart. |
+| Flyway | Herramienta que versiona los cambios del esquema de la base de datos mediante migraciones. |
+| Gherkin | Lenguaje para escribir criterios de aceptación con la estructura Given-When-Then en archivos `.feature`. |
+| GitFlow | Modelo de ramas de Git con `main`, `develop` y ramas de feature, release y hotfix. |
+| i18n | Abreviatura de internacionalización: preparar un producto para mostrarse en varios idiomas. |
+| a11y | Abreviatura de accesibilidad: diseñar para que personas con distintas capacidades puedan usar el producto. |
+| IPA | Archivo instalable de una aplicación iOS. |
+| JWT (JSON Web Token) | Token firmado que el API entrega al iniciar sesión y que identifica al usuario en cada petición. |
+| Jetpack Compose | Kit de Android para construir interfaces nativas con Kotlin. |
+| Kotlin | Lenguaje de programación usado para la aplicación nativa de Android. |
+| Lean UX | Proceso de diseño que formula assumptions e hipótesis y las valida con usuarios reales. |
+| OpenAPI | Especificación estándar para describir los endpoints de un RESTful API. |
+| RESTful API | Servicio web que expone recursos mediante URLs y verbos HTTP como GET, POST, PUT y DELETE. |
+| Semantic Versioning | Forma de numerar versiones como MAJOR.MINOR.PATCH según el tipo de cambio. |
+| Sprint | Iteración de tiempo fijo de Scrum en la que el equipo entrega un incremento del producto. |
+| Story Point | Unidad relativa con la que se estima el esfuerzo de una User Story. |
+| Swagger UI | Interfaz web que muestra y permite probar la documentación OpenAPI del API. |
+| Unit Test | Prueba automatizada que comprueba una clase o un caso de uso de forma aislada. |
+| Value Object | Objeto del dominio definido por sus valores y que valida sus propias reglas, como un DNI o un periodo de fechas. |
+| Wireframe | Esquema de baja fidelidad que muestra la estructura de una pantalla sin su diseño visual final. |
+
 <div style="page-break-after: always;"></div>
 
 # Bibliografía
 
-Anggoro, Y., Aminullah, A., Lazuardi, B., Setyorini, E. E. D., & Chin, J. (2026). The role of HRIS (human resource information system) in improving HR management efficiency. Dinasti International Journal of Management Science, 7(3), 609–622. https://doi.org/10.38035/dijms.v7i3.6175
+Las referencias se organizan en las tres categorías del Anexo G del enunciado del trabajo final.
 
-Conventional Commits. (s. f.). Conventional Commits 1.0.0. https://www.conventionalcommits.org/es/v1.0.0/
+**Dominio de negocio**
 
-Escudero, F. (2025, enero 7). Madurez digital: ¿cuál es el panorama de las empresas en el Perú? Www.ey.com. https://www.ey.com/es_pe/insights/revista-execution/disrupcion/madurez-digital 
+Anggoro, Y., Aminullah, A., Lazuardi, B., Setyorini, E. E. D., & Chin, J. (2026). The role of HRIS (human resource information system) in improving HR management efficiency. *Dinasti International Journal of Management Science, 7*(3), 609–622. https://doi.org/10.38035/dijms.v7i3.6175
 
-Driessen, V. (2010, 5 de enero). A successful Git branching model. nvie.com. https://nvie.com/posts/a-successful-git-branching-model/
+Escudero, F. (2025, 7 de enero). *Madurez digital: ¿cuál es el panorama de las empresas en el Perú?* EY Perú. https://www.ey.com/es_pe/insights/revista-execution/disrupcion/madurez-digital
 
-Feriandy. (2025). Analysis of the role of human resource information system (HRIS) in improving work efficiency and effectiveness in modern organizations. International Journal of Asian Business and Management, 4(5), 1211–1222. https://doi.org/10.55927/ijabm.v4i5.619
+Feriandy. (2025). Analysis of the role of human resource information system (HRIS) in improving work efficiency and effectiveness in modern organizations. *International Journal of Asian Business and Management, 4*(5), 1211–1222. https://doi.org/10.55927/ijabm.v4i5.619
 
-Gestión de recursos humanos en el sector público de América latina, 2017-2021: revisión sistemática. (2022). 2, 6(2), 3965–4000. https://doi.org/10.37811/cl_rcm.v6i2.2141 
+Instituto Nacional de Estadística e Informática. (2025a). *Perú: Estructura empresarial 2024*. INEI.
 
-Google. (s. f.). Material Design 3. https://m3.material.io/
+Instituto Nacional de Estadística e Informática. (2025b). *Estadísticas de las Tecnologías de Información y Comunicación en los Hogares* (Informe Técnico N.° 03, II Trimestre 2025). INEI. https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf
 
-Pérez, E. (2024). Transformación digital en la gestión de recursos humanos. REVISTA CIENTIFICA GLOBAL NEGOTIUM, 7(1), 27–43. https://doi.org/10.53485/rgn.v7i1.423 
+Pérez, E. (2024). Transformación digital en la gestión de recursos humanos. *Revista Científica Global Negotium, 7*(1), 27–43. https://doi.org/10.53485/rgn.v7i1.423
 
-Preston-Werner, T. (s. f.). Semantic Versioning 2.0.0. https://semver.org/lang/es/
+Pérez Panduro, S., & Flores, E. (2022). Gestión de recursos humanos en el sector público de América Latina, 2017-2021: revisión sistemática. *Ciencia Latina Revista Científica Multidisciplinar, 6*(2), 3965–4000. https://doi.org/10.37811/cl_rcm.v6i2.2141
 
-Tejada Ramos, A. A. (2025). Análisis sistemático de la gestión del desempeño en las entidades públicas: herramientas de las oficinas de recursos humanos. https://doi.org/10.5281/ZENODO.16933151 
+Tejada Ramos, A. A. (2025). Análisis sistemático de la gestión del desempeño en las entidades públicas: herramientas de las oficinas de recursos humanos. *Aula Virtual, 6*(13), 1027–1066. https://doi.org/10.5281/zenodo.16933151
 
-View of analysis of the role of human resource information system (HRIS) in improving work efficiency and effectiveness in modern organizations. (s/f). Mryformosapublisher.org. Recuperado el 26 de abril de 2026, de https://mryformosapublisher.org/index.php/ijabm/article/view/619/1107 
+**Métodos y técnicas de ingeniería de software**
 
-(S/f). Dinastipub.org. Recuperado el 26 de abril de 2026, de https://dinastipub.org/DIJMS/article/view/6175/4115
+Conventional Commits. (s. f.). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/es/v1.0.0/
 
-Instituto Nacional de Estadística e Informática. (2025a). Perú: Estructura empresarial 2024. INEI.
+Cucumber. (s. f.). *Gherkin reference*. https://cucumber.io/docs/gherkin/reference/
 
-Instituto Nacional de Estadística e Informática. (2025b). Estadísticas de las Tecnologías de Información y Comunicación en los Hogares (Informe Técnico N.° 03, II Trimestre 2025). INEI. https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf
+Driessen, V. (2010, 5 de enero). *A successful Git branching model*. nvie.com. https://nvie.com/posts/a-successful-git-branching-model/
 
-Hasan, S. S. U., Ghani, A., Daud, A., Akbar, H., & Khan, M. F. (2025). A review on secure authentication mechanisms for mobile security. Sensors, 25(3), 700. https://doi.org/10.3390/s25030700
+Hasan, S. S. U., Ghani, A., Daud, A., Akbar, H., & Khan, M. F. (2025). A review on secure authentication mechanisms for mobile security. *Sensors, 25*(3), 700. https://doi.org/10.3390/s25030700
 
-Jošt, G., & Taneski, V. (2025). State-of-the-art cross-platform mobile application development frameworks: A comparative study of market and developer trends. Informatics, 12(2), 45. https://doi.org/10.3390/informatics12020045
+OWASP Foundation. (s. f.). *OWASP Mobile Application Security Verification Standard (MASVS)*. https://mas.owasp.org/MASVS/
 
-OWASP Foundation. (s. f.). OWASP Mobile Application Security Verification Standard (MASVS). https://mas.owasp.org/MASVS/ 
+Preston-Werner, T. (s. f.). *Semantic Versioning 2.0.0*. https://semver.org/lang/es/
 
-Pérez Panduro, S., & Flores, E. (2022). Gestión de recursos humanos en el sector público de América Latina, 2017-2021: revisión sistemática. Ciencia Latina Revista Científica Multidisciplinar, 6(2), 3965–4000. https://doi.org/10.37811/cl_rcm.v6i2.2141
+World Wide Web Consortium. (2018, 5 de junio). *Web Content Accessibility Guidelines (WCAG) 2.1*. https://www.w3.org/TR/WCAG21/
 
-Tejada Ramos, A. A. (2025). Análisis sistemático de la gestión del desempeño en las entidades públicas: herramientas de las oficinas de recursos humanos. Aula Virtual, 6(13), 1027–1066. https://doi.org/10.5281/zenodo.16933151
+**Lenguajes, frameworks y herramientas**
 
-World Wide Web Consortium. (2018, 5 de junio). Web Content Accessibility Guidelines (WCAG) 2.1. https://www.w3.org/TR/WCAG21/
+Flutter. (s. f.). *Testing Flutter apps*. https://docs.flutter.dev/testing/overview
+
+Google. (s. f.). *Firebase App Distribution*. https://firebase.google.com/docs/app-distribution
+
+Google. (s. f.). *Material Design 3*. https://m3.material.io/
+
+Jošt, G., & Taneski, V. (2025). State-of-the-art cross-platform mobile application development frameworks: A comparative study of market and developer trends. *Informatics, 12*(2), 45. https://doi.org/10.3390/informatics12020045
 
 <div style="page-break-after: always;"></div>
 
-# Anexos
 
-## Anexo A. Videos de Exposiciones
-
-**Tabla 29:** *Videos de exposición por entrega*
-
-| Entrega | Enlace del video de exposición |
-| :---- | :---- |
-| About The Team | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410478_upc_edu_pe/IQDpWmzRoQCVQpoRD7IY4l4_AYqNNqpdQj9mzMJMGf0PNBU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YBFRma |
-
-
-*Nota.* Elaboración propia.
